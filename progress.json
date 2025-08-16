@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:04:54.397Z",
+  "generated_at": "2026-12-19T10:41:59.013Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1445,6 +1445,45 @@
       "last_pushed_at": "2026-12-06T13:04:53.397Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:1": {
+      "kind": "problem",
+      "id": "1",
+      "title": "Matrix-Vector Dot Product",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1",
+      "path": "problems/0001-matrix-vector-dot-product",
+      "first_solved_at": "2025-08-16T06:44:06.832Z",
+      "last_pushed_at": "2025-08-16T06:44:06.832Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:2": {
+      "kind": "problem",
+      "id": "2",
+      "title": "Transpose of a Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/2",
+      "path": "problems/0002-transpose-of-a-matrix",
+      "first_solved_at": "2025-08-16T06:46:09.898Z",
+      "last_pushed_at": "2025-08-16T06:46:09.898Z",
+      "language": "python",
+      "lines": 5
+    },
+    "problem:3": {
+      "kind": "problem",
+      "id": "3",
+      "title": "Reshape Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/3",
+      "path": "problems/0003-reshape-matrix",
+      "first_solved_at": "2025-08-16T06:54:06.979Z",
+      "last_pushed_at": "2025-08-16T06:54:06.979Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
