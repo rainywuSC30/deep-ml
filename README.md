@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**122** solved · 69 problems · 1 labs · 51 math · 1 intuition
+**130** solved · 77 problems · 1 labs · 51 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -15,6 +15,9 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Apply Dropout to Attention Weights](https://www.deep-ml.com/problems/956) | easy | 2026-12-06 | [solution](problems/0956-apply-dropout-to-attention-weights) |
 | [Build Attention Mask from Pad Tokens](https://www.deep-ml.com/problems/1064) | easy | 2026-12-05 | [solution](problems/1064-build-attention-mask-from-pad-tokens) |
 | [Build Vocabulary from Token List](https://www.deep-ml.com/problems/941) | easy | 2026-12-06 | [solution](problems/0941-build-vocabulary-from-token-list) |
+| [Calculate 2x2 Matrix Inverse](https://www.deep-ml.com/problems/8) | easy | 2025-09-01 | [solution](problems/0008-calculate-2x2-matrix-inverse) |
+| [Calculate Covariance Matrix](https://www.deep-ml.com/problems/10) | easy | 2025-09-01 | [solution](problems/0010-calculate-covariance-matrix) |
+| [Calculate Mean by Row or Column](https://www.deep-ml.com/problems/4) | easy | 2025-09-01 | [solution](problems/0004-calculate-mean-by-row-or-column) |
 | [Compare Naive vs Stable Softmax for Attention Scores](https://www.deep-ml.com/problems/962) | easy | 2026-12-04 | [solution](problems/0962-compare-naive-vs-stable-softmax-for-attention-scores) |
 | [Construct Causal Attention Mask via tril and triu Methods](https://www.deep-ml.com/problems/965) | easy | 2026-12-04 | [solution](problems/0965-construct-causal-attention-mask-via-tril-and-triu-methods) |
 | [Create and Inspect a Tensor](https://www.deep-ml.com/problems/1220) | easy | 2026-12-03 | [solution](problems/1220-create-and-inspect-a-tensor) |
@@ -29,6 +32,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Replace Token Pair in BPE Sequences](https://www.deep-ml.com/problems/949) | easy | 2026-12-06 | [solution](problems/0949-replace-token-pair-in-bpe-sequences) |
 | [Reshape and Transpose a Tensor](https://www.deep-ml.com/problems/1221) | easy | 2026-12-03 | [solution](problems/1221-reshape-and-transpose-a-tensor) |
 | [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2025-08-16 | [solution](problems/0003-reshape-matrix) |
+| [Scalar Multiplication of a Matrix](https://www.deep-ml.com/problems/5) | easy | 2025-09-01 | [solution](problems/0005-scalar-multiplication-of-a-matrix) |
 | [Scale Attention Scores by sqrt(d_k)](https://www.deep-ml.com/problems/963) | easy | 2026-12-04 | [solution](problems/0963-scale-attention-scores-by-sqrt-d-k) |
 | [Scaled Token Embedding Lookup](https://www.deep-ml.com/problems/1052) | easy | 2026-12-06 | [solution](problems/1052-scaled-token-embedding-lookup) |
 | [Simple Self-Attention Without Trainable Weights](https://www.deep-ml.com/problems/955) | easy | 2026-12-04 | [solution](problems/0955-simple-self-attention-without-trainable-weights) |
@@ -47,6 +51,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Build Scaled Dot-Product Attention](https://www.deep-ml.com/problems/490) | medium | 2026-12-04 | [solution](problems/0490-build-scaled-dot-product-attention) |
 | [Byte Pair Encoding (BPE) Tokenizer](https://www.deep-ml.com/problems/380) | medium | 2026-12-06 | [solution](problems/0380-byte-pair-encoding-bpe-tokenizer) |
 | [Calculate BIC/AIC for Model Selection](https://www.deep-ml.com/problems/368) | medium | 2026-12-03 | [solution](problems/0368-calculate-bic-aic-for-model-selection) |
+| [Calculate Eigenvalues of a Matrix](https://www.deep-ml.com/problems/6) | medium | 2025-09-01 | [solution](problems/0006-calculate-eigenvalues-of-a-matrix) |
 | [Confidence Intervals versus Prediction Intervals](https://www.deep-ml.com/problems/1362) | medium | 2026-12-01 | [solution](problems/1362-confidence-intervals-versus-prediction-intervals) |
 | [Cross-Validated Prediction with K-Fold Linear Regression](https://www.deep-ml.com/problems/839) | medium | 2026-12-02 | [solution](problems/0839-cross-validated-prediction-with-k-fold-linear-regression) |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-12-06 | [solution](problems/0151-dropout-layer) |
@@ -63,6 +68,8 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implementing a Simple RNN](https://www.deep-ml.com/problems/54) | medium | 2026-11-30 | [solution](problems/0054-implementing-a-simple-rnn) |
 | [Learning Curve Generator for Bias-Variance Diagnosis](https://www.deep-ml.com/problems/800) | medium | 2026-12-01 | [solution](problems/0800-learning-curve-generator-for-bias-variance-diagnosis) |
 | [Linear Discriminant Analysis (LDA) Binary Classifier](https://www.deep-ml.com/problems/798) | medium | 2026-12-02 | [solution](problems/0798-linear-discriminant-analysis-lda-binary-classifier) |
+| [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2025-09-01 | [solution](problems/0009-matrix-times-matrix) |
+| [Matrix Transformation ](https://www.deep-ml.com/problems/7) | medium | 2025-09-01 | [solution](problems/0007-matrix-transformation) |
 | [Multi-Head Attention via Head Stacking](https://www.deep-ml.com/problems/958) | medium | 2026-12-04 | [solution](problems/0958-multi-head-attention-via-head-stacking) |
 | [Multi-Head Attention with Combined QKV Weight Matrix](https://www.deep-ml.com/problems/959) | medium | 2026-12-04 | [solution](problems/0959-multi-head-attention-with-combined-qkv-weight-matrix) |
 | [Multinomial Logistic Regression with a Baseline Category](https://www.deep-ml.com/problems/1368) | medium | 2026-12-02 | [solution](problems/1368-multinomial-logistic-regression-with-a-baseline-category) |
@@ -72,6 +79,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Pre-Norm vs Post-Norm Transformer Block](https://www.deep-ml.com/problems/408) | medium | 2026-12-05 | [solution](problems/0408-pre-norm-vs-post-norm-transformer-block) |
 | [Quadratic Discriminant Analysis (QDA) Classifier](https://www.deep-ml.com/problems/799) | medium | 2026-12-02 | [solution](problems/0799-quadratic-discriminant-analysis-qda-classifier) |
 | [RSE, R-Squared and the F-Statistic](https://www.deep-ml.com/problems/1361) | medium | 2026-12-01 | [solution](problems/1361-rse-r-squared-and-the-f-statistic) |
+| [Solve Linear Equations using Jacobi Method](https://www.deep-ml.com/problems/11) | medium | 2025-09-01 | [solution](problems/0011-solve-linear-equations-using-jacobi-method) |
 | [Variance Inflation Factors](https://www.deep-ml.com/problems/1364) | medium | 2026-12-01 | [solution](problems/1364-variance-inflation-factors) |
 | [Causal and Padding Masks with scaled_dot_product_attention](https://www.deep-ml.com/problems/1346) | hard | 2026-12-05 | [solution](problems/1346-causal-and-padding-masks-with-scaled-dot-product-attention) |
 | [Coefficient Standard Errors, t-Statistics and p-Values](https://www.deep-ml.com/problems/1360) | hard | 2026-12-01 | [solution](problems/1360-coefficient-standard-errors-t-statistics-and-p-values) |
