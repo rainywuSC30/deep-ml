@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**130** solved · 77 problems · 1 labs · 51 math · 1 intuition
+**137** solved · 80 problems · 1 labs · 55 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -21,6 +21,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Compare Naive vs Stable Softmax for Attention Scores](https://www.deep-ml.com/problems/962) | easy | 2026-12-04 | [solution](problems/0962-compare-naive-vs-stable-softmax-for-attention-scores) |
 | [Construct Causal Attention Mask via tril and triu Methods](https://www.deep-ml.com/problems/965) | easy | 2026-12-04 | [solution](problems/0965-construct-causal-attention-mask-via-tril-and-triu-methods) |
 | [Create and Inspect a Tensor](https://www.deep-ml.com/problems/1220) | easy | 2026-12-03 | [solution](problems/1220-create-and-inspect-a-tensor) |
+| [Dot Product Calculator](https://www.deep-ml.com/problems/83) | easy | 2026-09-24 | [solution](problems/0083-dot-product-calculator) |
 | [Find Most Frequent Token Pair for BPE](https://www.deep-ml.com/problems/948) | easy | 2026-12-06 | [solution](problems/0948-find-most-frequent-token-pair-for-bpe) |
 | [Gradient of a Square with Autograd](https://www.deep-ml.com/problems/1222) | easy | 2026-12-03 | [solution](problems/1222-gradient-of-a-square-with-autograd) |
 | [Implement a Simple Residual Block with Shortcut Connection](https://www.deep-ml.com/problems/113) | easy | 2026-12-05 | [solution](problems/0113-implement-a-simple-residual-block-with-shortcut-connection) |
@@ -45,6 +46,8 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Token Embedding Lookup Table](https://www.deep-ml.com/problems/945) | easy | 2026-12-06 | [solution](problems/0945-token-embedding-lookup-table) |
 | [Transformer Warmup Learning-Rate Schedule](https://www.deep-ml.com/problems/1532) | easy | 2026-12-06 | [solution](problems/1532-transformer-warmup-learning-rate-schedule) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2025-08-16 | [solution](problems/0002-transpose-of-a-matrix) |
+| [Vector Element-wise Sum](https://www.deep-ml.com/problems/121) | easy | 2026-09-24 | [solution](problems/0121-vector-element-wise-sum) |
+| [Vector Norms (L1/L2/L-inf) and the Frobenius Norm](https://www.deep-ml.com/problems/328) | easy | 2026-09-24 | [solution](problems/0328-vector-norms-l1-l2-l-inf-and-the-frobenius-norm) |
 | [Bahdanau Additive Attention](https://www.deep-ml.com/problems/1383) | medium | 2026-12-04 | [solution](problems/1383-bahdanau-additive-attention) |
 | [Batched Attention Score Computation for Multiple Heads](https://www.deep-ml.com/problems/966) | medium | 2026-12-04 | [solution](problems/0966-batched-attention-score-computation-for-multiple-heads) |
 | [Bias-Variance Decomposition from Bootstrap](https://www.deep-ml.com/problems/804) | medium | 2026-12-01 | [solution](problems/0804-bias-variance-decomposition-from-bootstrap) |
@@ -106,6 +109,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-12-02 | [solution](math/0001-derivatives-and-gradients) |
 | [Descriptive Statistics](https://www.deep-ml.com/math-problems/18) | easy | 2026-12-02 | [solution](math/0018-descriptive-statistics) |
 | [Expectation and Variance Algebra](https://www.deep-ml.com/math-problems/33) | easy | 2026-12-02 | [solution](math/0033-expectation-and-variance-algebra) |
+| [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-09-24 | [solution](math/0009-matrix-basics) |
 | [Model Selection: CV, AIC, and BIC](https://www.deep-ml.com/math-problems/43) | easy | 2026-12-03 | [solution](math/0043-model-selection-cv-aic-and-bic) |
 | [Odds, Log-Odds, and Reading Logistic Coefficients](https://www.deep-ml.com/math-problems/90) | easy | 2026-12-02 | [solution](math/0090-odds-log-odds-and-reading-logistic-coefficients) |
 | [Precision and Recall at a Threshold](https://www.deep-ml.com/math-problems/127) | easy | 2026-11-30 | [solution](math/0127-precision-and-recall-at-a-threshold) |
@@ -113,6 +117,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Simpson's Paradox and Confounding](https://www.deep-ml.com/math-problems/101) | easy | 2026-11-30 | [solution](math/0101-simpson-s-paradox-and-confounding) |
 | [Standard Error and the Sampling Distribution of an Estimator](https://www.deep-ml.com/math-problems/73) | easy | 2026-12-03 | [solution](math/0073-standard-error-and-the-sampling-distribution-of-an-estimator) |
 | [The Transformer Learning-Rate Schedule](https://www.deep-ml.com/math-problems/234) | easy | 2026-12-06 | [solution](math/0234-the-transformer-learning-rate-schedule) |
+| [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-09-24 | [solution](math/0007-vector-operations) |
 | [$C_p$, AIC, BIC, and Adjusted $R^2$](https://www.deep-ml.com/math-problems/93) | medium | 2026-12-03 | [solution](math/0093-c-p-aic-bic-and-adjusted-r-2) |
 | [AUC as the Probability of Ranking a Positive Above a Negative](https://www.deep-ml.com/math-problems/128) | medium | 2026-12-02 | [solution](math/0128-auc-as-the-probability-of-ranking-a-positive-above-a-negative) |
 | [Bayes' Theorem](https://www.deep-ml.com/math-problems/20) | medium | 2026-12-02 | [solution](math/0020-bayes-theorem) |
@@ -132,6 +137,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Leverage, Outliers, and Cook's Distance](https://www.deep-ml.com/math-problems/78) | medium | 2026-12-01 | [solution](math/0078-leverage-outliers-and-cook-s-distance) |
 | [Logistic Regression as Maximum Likelihood](https://www.deep-ml.com/math-problems/40) | medium | 2026-12-02 | [solution](math/0040-logistic-regression-as-maximum-likelihood) |
 | [LOOCV vs $k$-Fold: the Bias-Variance of $k$](https://www.deep-ml.com/math-problems/80) | medium | 2026-12-02 | [solution](math/0080-loocv-vs-k-fold-the-bias-variance-of-k) |
+| [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-09-24 | [solution](math/0010-matrix-multiplication) |
 | [Multi-Head Attention: Parameters and FLOPs per Layer](https://www.deep-ml.com/math-problems/231) | medium | 2026-12-06 | [solution](math/0231-multi-head-attention-parameters-and-flops-per-layer) |
 | [Multicollinearity and the Variance Inflation Factor](https://www.deep-ml.com/math-problems/79) | medium | 2026-12-01 | [solution](math/0079-multicollinearity-and-the-variance-inflation-factor) |
 | [Multivariate Calculus](https://www.deep-ml.com/math-problems/2) | medium | 2026-12-02 | [solution](math/0002-multivariate-calculus) |
@@ -146,6 +152,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-12-03 | [solution](math/0027-statistical-inference) |
 | [The Bootstrap: a Standard Error Without a Formula](https://www.deep-ml.com/math-problems/81) | medium | 2026-12-02 | [solution](math/0081-the-bootstrap-a-standard-error-without-a-formula) |
 | [Training Error, Test Error and the Bayes Rate](https://www.deep-ml.com/math-problems/104) | medium | 2026-11-30 | [solution](math/0104-training-error-test-error-and-the-bayes-rate) |
+| [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-09-24 | [solution](math/0008-vector-norms-and-linear-independence) |
 | [Why Attention Needs Position: Permutation Equivariance and What the Causal Mask Adds](https://www.deep-ml.com/math-problems/663) | medium | 2026-12-06 | [solution](math/0663-why-attention-needs-position-permutation-equivariance-and-what-the-causal-mask-adds) |
 | [Why Scale by sqrt(d_k)](https://www.deep-ml.com/math-problems/230) | medium | 2026-12-04 | [solution](math/0230-why-scale-by-sqrt-d-k) |
 | [Interpolation and Double Descent](https://www.deep-ml.com/math-problems/118) | hard | 2026-12-01 | [solution](math/0118-interpolation-and-double-descent) |

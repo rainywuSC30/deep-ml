@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:42:01.570Z",
+  "generated_at": "2026-12-19T10:42:03.968Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1588,6 +1588,89 @@
       "last_pushed_at": "2025-09-01T09:46:34.873Z",
       "language": "python",
       "lines": 12
+    },
+    "math:7": {
+      "kind": "math",
+      "id": "7",
+      "title": "Vector Operations",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/7",
+      "path": "math/0007-vector-operations",
+      "first_solved_at": "2026-09-24T07:26:01.931Z",
+      "last_pushed_at": "2026-09-24T07:26:01.931Z"
+    },
+    "math:9": {
+      "kind": "math",
+      "id": "9",
+      "title": "Matrix Basics",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/9",
+      "path": "math/0009-matrix-basics",
+      "first_solved_at": "2026-09-24T07:35:27.045Z",
+      "last_pushed_at": "2026-09-24T07:35:27.045Z"
+    },
+    "math:10": {
+      "kind": "math",
+      "id": "10",
+      "title": "Matrix Multiplication",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/10",
+      "path": "math/0010-matrix-multiplication",
+      "first_solved_at": "2026-09-24T07:36:13.267Z",
+      "last_pushed_at": "2026-09-24T07:36:13.267Z"
+    },
+    "math:8": {
+      "kind": "math",
+      "id": "8",
+      "title": "Vector Norms and Linear Independence",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/8",
+      "path": "math/0008-vector-norms-and-linear-independence",
+      "first_solved_at": "2026-09-24T07:38:03.627Z",
+      "last_pushed_at": "2026-09-24T07:38:03.627Z"
+    },
+    "problem:121": {
+      "kind": "problem",
+      "id": "121",
+      "title": "Vector Element-wise Sum",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/121",
+      "path": "problems/0121-vector-element-wise-sum",
+      "first_solved_at": "2026-09-24T07:42:20.235Z",
+      "last_pushed_at": "2026-09-24T07:42:20.235Z",
+      "language": "python",
+      "lines": 5
+    },
+    "problem:83": {
+      "kind": "problem",
+      "id": "83",
+      "title": "Dot Product Calculator",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/83",
+      "path": "problems/0083-dot-product-calculator",
+      "first_solved_at": "2026-09-24T07:44:37.082Z",
+      "last_pushed_at": "2026-09-24T07:44:37.082Z",
+      "language": "python",
+      "lines": 13
+    },
+    "problem:328": {
+      "kind": "problem",
+      "id": "328",
+      "title": "Vector Norms (L1/L2/L-inf) and the Frobenius Norm",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/328",
+      "path": "problems/0328-vector-norms-l1-l2-l-inf-and-the-frobenius-norm",
+      "first_solved_at": "2026-09-24T07:56:44.120Z",
+      "last_pushed_at": "2026-09-24T07:56:44.120Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
