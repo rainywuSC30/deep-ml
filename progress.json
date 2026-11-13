@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:42:03.968Z",
+  "generated_at": "2026-12-19T10:42:06.284Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1671,6 +1671,19 @@
       "last_pushed_at": "2026-09-24T07:56:44.120Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:133": {
+      "kind": "problem",
+      "id": "133",
+      "title": "Implement Q-Learning Algorithm for MDPs",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/133",
+      "path": "problems/0133-implement-q-learning-algorithm-for-mdps",
+      "first_solved_at": "2026-11-13T14:15:58.715Z",
+      "last_pushed_at": "2026-11-13T14:15:58.715Z",
+      "language": "python",
+      "lines": 33
     }
   }
 }
