@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:42:06.284Z",
+  "generated_at": "2026-12-19T10:42:08.350Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1684,6 +1684,58 @@
       "last_pushed_at": "2026-11-13T14:15:58.715Z",
       "language": "python",
       "lines": 33
+    },
+    "problem:17": {
+      "kind": "problem",
+      "id": "17",
+      "title": "K-Means Clustering",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/17",
+      "path": "problems/0017-k-means-clustering",
+      "first_solved_at": "2026-11-15T08:29:18.130Z",
+      "last_pushed_at": "2026-11-15T08:29:18.130Z",
+      "language": "python",
+      "lines": 20
+    },
+    "problem:362": {
+      "kind": "problem",
+      "id": "362",
+      "title": "Implement K-Means++ Initialization",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/362",
+      "path": "problems/0362-implement-k-means-initialization",
+      "first_solved_at": "2026-11-15T09:30:11.645Z",
+      "last_pushed_at": "2026-11-15T09:30:11.645Z",
+      "language": "python",
+      "lines": 25
+    },
+    "problem:363": {
+      "kind": "problem",
+      "id": "363",
+      "title": "Implement Mini-Batch K-Means",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/363",
+      "path": "problems/0363-implement-mini-batch-k-means",
+      "first_solved_at": "2026-11-15T10:19:43.369Z",
+      "last_pushed_at": "2026-11-15T10:19:43.369Z",
+      "language": "python",
+      "lines": 34
+    },
+    "problem:827": {
+      "kind": "problem",
+      "id": "827",
+      "title": "Elbow Method for K-Means",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/827",
+      "path": "problems/0827-elbow-method-for-k-means",
+      "first_solved_at": "2026-11-15T14:17:04.226Z",
+      "last_pushed_at": "2026-11-15T14:17:04.226Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**138** solved · 81 problems · 1 labs · 55 math · 1 intuition
+**142** solved · 85 problems · 1 labs · 55 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -58,18 +58,22 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Confidence Intervals versus Prediction Intervals](https://www.deep-ml.com/problems/1362) | medium | 2026-12-01 | [solution](problems/1362-confidence-intervals-versus-prediction-intervals) |
 | [Cross-Validated Prediction with K-Fold Linear Regression](https://www.deep-ml.com/problems/839) | medium | 2026-12-02 | [solution](problems/0839-cross-validated-prediction-with-k-fold-linear-regression) |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-12-06 | [solution](problems/0151-dropout-layer) |
+| [Elbow Method for K-Means](https://www.deep-ml.com/problems/827) | medium | 2026-11-15 | [solution](problems/0827-elbow-method-for-k-means) |
 | [Encoder-Decoder Cross-Attention](https://www.deep-ml.com/problems/1531) | medium | 2026-12-05 | [solution](problems/1531-encoder-decoder-cross-attention) |
 | [Forward Stepwise Selection Scored by Cp, AIC and BIC](https://www.deep-ml.com/problems/1415) | medium | 2026-12-03 | [solution](problems/1415-forward-stepwise-selection-scored-by-cp-aic-and-bic) |
 | [Gradient of a Weighted Sum of Squares](https://www.deep-ml.com/problems/1223) | medium | 2026-12-03 | [solution](problems/1223-gradient-of-a-weighted-sum-of-squares) |
 | [Implement a Transformer Encoder Block](https://www.deep-ml.com/problems/905) | medium | 2026-12-05 | [solution](problems/0905-implement-a-transformer-encoder-block) |
 | [Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49) | medium | 2026-11-30 | [solution](problems/0049-implement-adam-optimization-algorithm) |
 | [Implement Batched Causal Self-Attention](https://www.deep-ml.com/problems/957) | medium | 2026-12-05 | [solution](problems/0957-implement-batched-causal-self-attention) |
+| [Implement K-Means++ Initialization](https://www.deep-ml.com/problems/362) | medium | 2026-11-15 | [solution](problems/0362-implement-k-means-initialization) |
 | [Implement Masked Self-Attention](https://www.deep-ml.com/problems/107) | medium | 2026-12-05 | [solution](problems/0107-implement-masked-self-attention) |
+| [Implement Mini-Batch K-Means](https://www.deep-ml.com/problems/363) | medium | 2026-11-15 | [solution](problems/0363-implement-mini-batch-k-means) |
 | [Implement Position-wise Feed-Forward Block with Residual and Dropout](https://www.deep-ml.com/problems/178) | medium | 2026-12-05 | [solution](problems/0178-implement-position-wise-feed-forward-block-with-residual-and-dropout) |
 | [Implement Q-Learning Algorithm for MDPs](https://www.deep-ml.com/problems/133) | medium | 2026-11-13 | [solution](problems/0133-implement-q-learning-algorithm-for-mdps) |
 | [Implement Self-Attention Mechanism](https://www.deep-ml.com/problems/53) | medium | 2026-12-04 | [solution](problems/0053-implement-self-attention-mechanism) |
 | [Implement Stratified K-Fold Cross-Validation](https://www.deep-ml.com/problems/840) | medium | 2026-12-02 | [solution](problems/0840-implement-stratified-k-fold-cross-validation) |
 | [Implementing a Simple RNN](https://www.deep-ml.com/problems/54) | medium | 2026-11-30 | [solution](problems/0054-implementing-a-simple-rnn) |
+| [K-Means Clustering](https://www.deep-ml.com/problems/17) | medium | 2026-11-15 | [solution](problems/0017-k-means-clustering) |
 | [Learning Curve Generator for Bias-Variance Diagnosis](https://www.deep-ml.com/problems/800) | medium | 2026-12-01 | [solution](problems/0800-learning-curve-generator-for-bias-variance-diagnosis) |
 | [Linear Discriminant Analysis (LDA) Binary Classifier](https://www.deep-ml.com/problems/798) | medium | 2026-12-02 | [solution](problems/0798-linear-discriminant-analysis-lda-binary-classifier) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2025-09-01 | [solution](problems/0009-matrix-times-matrix) |
