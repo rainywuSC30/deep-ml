@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**142** solved · 85 problems · 1 labs · 55 math · 1 intuition
+**148** solved · 91 problems · 1 labs · 55 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -58,10 +58,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Confidence Intervals versus Prediction Intervals](https://www.deep-ml.com/problems/1362) | medium | 2026-12-01 | [solution](problems/1362-confidence-intervals-versus-prediction-intervals) |
 | [Cross-Validated Prediction with K-Fold Linear Regression](https://www.deep-ml.com/problems/839) | medium | 2026-12-02 | [solution](problems/0839-cross-validated-prediction-with-k-fold-linear-regression) |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-12-06 | [solution](problems/0151-dropout-layer) |
+| [e-means: Mini-Batch k-Means with EMA Centroids](https://www.deep-ml.com/problems/2055) | medium | 2026-11-16 | [solution](problems/2055-e-means-mini-batch-k-means-with-ema-centroids) |
 | [Elbow Method for K-Means](https://www.deep-ml.com/problems/827) | medium | 2026-11-15 | [solution](problems/0827-elbow-method-for-k-means) |
 | [Encoder-Decoder Cross-Attention](https://www.deep-ml.com/problems/1531) | medium | 2026-12-05 | [solution](problems/1531-encoder-decoder-cross-attention) |
 | [Forward Stepwise Selection Scored by Cp, AIC and BIC](https://www.deep-ml.com/problems/1415) | medium | 2026-12-03 | [solution](problems/1415-forward-stepwise-selection-scored-by-cp-aic-and-bic) |
 | [Gradient of a Weighted Sum of Squares](https://www.deep-ml.com/problems/1223) | medium | 2026-12-03 | [solution](problems/1223-gradient-of-a-weighted-sum-of-squares) |
+| [Image Segmentation via K-Means Clustering](https://www.deep-ml.com/problems/832) | medium | 2026-11-16 | [solution](problems/0832-image-segmentation-via-k-means-clustering) |
 | [Implement a Transformer Encoder Block](https://www.deep-ml.com/problems/905) | medium | 2026-12-05 | [solution](problems/0905-implement-a-transformer-encoder-block) |
 | [Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49) | medium | 2026-11-30 | [solution](problems/0049-implement-adam-optimization-algorithm) |
 | [Implement Batched Causal Self-Attention](https://www.deep-ml.com/problems/957) | medium | 2026-12-05 | [solution](problems/0957-implement-batched-causal-self-attention) |
@@ -83,12 +85,16 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Multinomial Logistic Regression with a Baseline Category](https://www.deep-ml.com/problems/1368) | medium | 2026-12-02 | [solution](problems/1368-multinomial-logistic-regression-with-a-baseline-category) |
 | [Numerically Stable Softmax](https://www.deep-ml.com/problems/1227) | medium | 2026-12-05 | [solution](problems/1227-numerically-stable-softmax) |
 | [Omitted-Variable Bias](https://www.deep-ml.com/problems/1358) | medium | 2026-12-01 | [solution](problems/1358-omitted-variable-bias) |
+| [Order-n Polynomial Basis for Value Prediction](https://www.deep-ml.com/problems/1690) | medium | 2026-11-16 | [solution](problems/1690-order-n-polynomial-basis-for-value-prediction) |
+| [Parallel K-Means with Map-Reduce Assignment](https://www.deep-ml.com/problems/1396) | medium | 2026-11-16 | [solution](problems/1396-parallel-k-means-with-map-reduce-assignment) |
 | [Poisson Deviance and Overdispersion](https://www.deep-ml.com/problems/1367) | medium | 2026-12-02 | [solution](problems/1367-poisson-deviance-and-overdispersion) |
+| [Pooled Mean and Pooled Standard Deviation from Summary Stats](https://www.deep-ml.com/problems/1244) | medium | 2026-11-16 | [solution](problems/1244-pooled-mean-and-pooled-standard-deviation-from-summary-stats) |
 | [Pre-Norm vs Post-Norm Transformer Block](https://www.deep-ml.com/problems/408) | medium | 2026-12-05 | [solution](problems/0408-pre-norm-vs-post-norm-transformer-block) |
 | [Quadratic Discriminant Analysis (QDA) Classifier](https://www.deep-ml.com/problems/799) | medium | 2026-12-02 | [solution](problems/0799-quadratic-discriminant-analysis-qda-classifier) |
 | [RSE, R-Squared and the F-Statistic](https://www.deep-ml.com/problems/1361) | medium | 2026-12-01 | [solution](problems/1361-rse-r-squared-and-the-f-statistic) |
 | [Solve Linear Equations using Jacobi Method](https://www.deep-ml.com/problems/11) | medium | 2025-09-01 | [solution](problems/0011-solve-linear-equations-using-jacobi-method) |
 | [Variance Inflation Factors](https://www.deep-ml.com/problems/1364) | medium | 2026-12-01 | [solution](problems/1364-variance-inflation-factors) |
+| [Vectorized K-Means with Broadcasting](https://www.deep-ml.com/problems/1465) | medium | 2026-11-16 | [solution](problems/1465-vectorized-k-means-with-broadcasting) |
 | [Causal and Padding Masks with scaled_dot_product_attention](https://www.deep-ml.com/problems/1346) | hard | 2026-12-05 | [solution](problems/1346-causal-and-padding-masks-with-scaled-dot-product-attention) |
 | [Coefficient Standard Errors, t-Statistics and p-Values](https://www.deep-ml.com/problems/1360) | hard | 2026-12-01 | [solution](problems/1360-coefficient-standard-errors-t-statistics-and-p-values) |
 | [Implement Multi-Head Attention](https://www.deep-ml.com/problems/94) | hard | 2026-12-04 | [solution](problems/0094-implement-multi-head-attention) |

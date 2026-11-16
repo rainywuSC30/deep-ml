@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:42:08.350Z",
+  "generated_at": "2026-12-19T10:42:10.686Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1736,6 +1736,84 @@
       "last_pushed_at": "2026-11-15T14:17:04.226Z",
       "language": "python",
       "lines": 34
+    },
+    "problem:832": {
+      "kind": "problem",
+      "id": "832",
+      "title": "Image Segmentation via K-Means Clustering",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/832",
+      "path": "problems/0832-image-segmentation-via-k-means-clustering",
+      "first_solved_at": "2026-11-16T04:34:17.012Z",
+      "last_pushed_at": "2026-11-16T04:34:17.012Z",
+      "language": "python",
+      "lines": 34
+    },
+    "problem:1396": {
+      "kind": "problem",
+      "id": "1396",
+      "title": "Parallel K-Means with Map-Reduce Assignment",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1396",
+      "path": "problems/1396-parallel-k-means-with-map-reduce-assignment",
+      "first_solved_at": "2026-11-16T07:47:15.064Z",
+      "last_pushed_at": "2026-11-16T07:47:15.064Z",
+      "language": "python",
+      "lines": 30
+    },
+    "problem:1465": {
+      "kind": "problem",
+      "id": "1465",
+      "title": "Vectorized K-Means with Broadcasting",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1465",
+      "path": "problems/1465-vectorized-k-means-with-broadcasting",
+      "first_solved_at": "2026-11-16T09:08:20.532Z",
+      "last_pushed_at": "2026-11-16T09:08:20.532Z",
+      "language": "python",
+      "lines": 54
+    },
+    "problem:2055": {
+      "kind": "problem",
+      "id": "2055",
+      "title": "e-means: Mini-Batch k-Means with EMA Centroids",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/2055",
+      "path": "problems/2055-e-means-mini-batch-k-means-with-ema-centroids",
+      "first_solved_at": "2026-11-16T10:29:14.648Z",
+      "last_pushed_at": "2026-11-16T10:29:14.648Z",
+      "language": "python",
+      "lines": 56
+    },
+    "problem:1244": {
+      "kind": "problem",
+      "id": "1244",
+      "title": "Pooled Mean and Pooled Standard Deviation from Summary Stats",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1244",
+      "path": "problems/1244-pooled-mean-and-pooled-standard-deviation-from-summary-stats",
+      "first_solved_at": "2026-11-16T12:17:46.806Z",
+      "last_pushed_at": "2026-11-16T12:17:46.806Z",
+      "language": "python",
+      "lines": 10
+    },
+    "problem:1690": {
+      "kind": "problem",
+      "id": "1690",
+      "title": "Order-n Polynomial Basis for Value Prediction",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/1690",
+      "path": "problems/1690-order-n-polynomial-basis-for-value-prediction",
+      "first_solved_at": "2026-11-16T13:34:17.983Z",
+      "last_pushed_at": "2026-11-16T13:34:17.983Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
