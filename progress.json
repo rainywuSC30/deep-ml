@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:06:26.418Z",
+  "generated_at": "2026-12-25T08:06:30.439Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -2940,6 +2940,97 @@
       "last_pushed_at": "2026-11-18T14:15:19.962Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:188": {
+      "kind": "problem",
+      "id": "188",
+      "title": "Gradient Checkpointing",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/188",
+      "path": "problems/0188-gradient-checkpointing",
+      "first_solved_at": "2026-11-19T02:34:13.122Z",
+      "last_pushed_at": "2026-11-19T02:34:13.122Z",
+      "language": "python",
+      "lines": 17
+    },
+    "problem:199": {
+      "kind": "problem",
+      "id": "199",
+      "title": "Early Stopping Based on Validation Loss Plateau",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/199",
+      "path": "problems/0199-early-stopping-based-on-validation-loss-plateau",
+      "first_solved_at": "2026-11-19T03:11:58.511Z",
+      "last_pushed_at": "2026-11-19T03:11:58.511Z",
+      "language": "python",
+      "lines": 28
+    },
+    "problem:281": {
+      "kind": "problem",
+      "id": "281",
+      "title": "Implement Polynomial Kernel Function",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/281",
+      "path": "problems/0281-implement-polynomial-kernel-function",
+      "first_solved_at": "2026-11-19T03:30:05.113Z",
+      "last_pushed_at": "2026-11-19T03:30:05.113Z",
+      "language": "python",
+      "lines": 17
+    },
+    "problem:282": {
+      "kind": "problem",
+      "id": "282",
+      "title": "Calculate SVM Margin Width",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/282",
+      "path": "problems/0282-calculate-svm-margin-width",
+      "first_solved_at": "2026-11-19T03:52:33.584Z",
+      "last_pushed_at": "2026-11-19T03:52:33.584Z",
+      "language": "python",
+      "lines": 13
+    },
+    "problem:283": {
+      "kind": "problem",
+      "id": "283",
+      "title": "Implement Hinge Loss for SVM",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/283",
+      "path": "problems/0283-implement-hinge-loss-for-svm",
+      "first_solved_at": "2026-11-19T04:10:36.867Z",
+      "last_pushed_at": "2026-11-19T04:10:36.867Z",
+      "language": "python",
+      "lines": 14
+    },
+    "problem:305": {
+      "kind": "problem",
+      "id": "305",
+      "title": "Implement Hard Voting Classifier",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/305",
+      "path": "problems/0305-implement-hard-voting-classifier",
+      "first_solved_at": "2026-11-19T04:35:04.736Z",
+      "last_pushed_at": "2026-11-19T04:35:04.736Z",
+      "language": "python",
+      "lines": 17
+    },
+    "problem:308": {
+      "kind": "problem",
+      "id": "308",
+      "title": "Gradient Direction and Magnitude",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/308",
+      "path": "problems/0308-gradient-direction-and-magnitude",
+      "first_solved_at": "2026-11-19T04:46:46.050Z",
+      "last_pushed_at": "2026-11-19T04:46:46.050Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
