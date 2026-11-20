@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:06:30.439Z",
+  "generated_at": "2026-12-25T08:06:32.710Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -3031,6 +3031,123 @@
       "last_pushed_at": "2026-11-19T04:46:46.050Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:310": {
+      "kind": "problem",
+      "id": "310",
+      "title": "Taylor Series Approximation",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/310",
+      "path": "problems/0310-taylor-series-approximation",
+      "first_solved_at": "2026-11-20T03:52:20.433Z",
+      "last_pushed_at": "2026-11-20T03:52:20.433Z",
+      "language": "python",
+      "lines": 32
+    },
+    "problem:377": {
+      "kind": "problem",
+      "id": "377",
+      "title": "Linear Learning Rate Decay",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/377",
+      "path": "problems/0377-linear-learning-rate-decay",
+      "first_solved_at": "2026-11-20T07:18:06.063Z",
+      "last_pushed_at": "2026-11-20T07:18:06.063Z",
+      "language": "python",
+      "lines": 18
+    },
+    "problem:18": {
+      "kind": "problem",
+      "id": "18",
+      "title": "Implement K-Fold Cross-Validation",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/18",
+      "path": "problems/0018-implement-k-fold-cross-validation",
+      "first_solved_at": "2026-11-20T07:46:14.077Z",
+      "last_pushed_at": "2026-11-20T07:46:14.077Z",
+      "language": "python",
+      "lines": 27
+    },
+    "problem:19": {
+      "kind": "problem",
+      "id": "19",
+      "title": "Principal Component Analysis (PCA) Implementation",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/19",
+      "path": "problems/0019-principal-component-analysis-pca-implementation",
+      "first_solved_at": "2026-11-20T08:21:55.285Z",
+      "last_pushed_at": "2026-11-20T08:21:55.285Z",
+      "language": "python",
+      "lines": 29
+    },
+    "problem:20": {
+      "kind": "problem",
+      "id": "20",
+      "title": "Decision Tree Learning",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/20",
+      "path": "problems/0020-decision-tree-learning",
+      "first_solved_at": "2026-11-20T10:01:01.580Z",
+      "last_pushed_at": "2026-11-20T10:01:01.580Z",
+      "language": "python",
+      "lines": 68
+    },
+    "problem:21": {
+      "kind": "problem",
+      "id": "21",
+      "title": "Pegasos Kernel SVM Implementation",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/21",
+      "path": "problems/0021-pegasos-kernel-svm-implementation",
+      "first_solved_at": "2026-11-20T10:54:50.225Z",
+      "last_pushed_at": "2026-11-20T10:54:50.225Z",
+      "language": "python",
+      "lines": 43
+    },
+    "problem:31": {
+      "kind": "problem",
+      "id": "31",
+      "title": "Divide Dataset Based on Feature Threshold",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/31",
+      "path": "problems/0031-divide-dataset-based-on-feature-threshold",
+      "first_solved_at": "2026-11-20T11:02:12.792Z",
+      "last_pushed_at": "2026-11-20T11:02:12.792Z",
+      "language": "python",
+      "lines": 5
+    },
+    "problem:32": {
+      "kind": "problem",
+      "id": "32",
+      "title": "Generate Sorted Polynomial Features",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/32",
+      "path": "problems/0032-generate-sorted-polynomial-features",
+      "first_solved_at": "2026-11-20T11:20:59.574Z",
+      "last_pushed_at": "2026-11-20T11:20:59.574Z",
+      "language": "python",
+      "lines": 11
+    },
+    "problem:33": {
+      "kind": "problem",
+      "id": "33",
+      "title": "Generate Random Subsets of a Dataset",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/33",
+      "path": "problems/0033-generate-random-subsets-of-a-dataset",
+      "first_solved_at": "2026-11-20T11:29:03.867Z",
+      "last_pushed_at": "2026-11-20T11:29:03.867Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
