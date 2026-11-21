@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:06:32.710Z",
+  "generated_at": "2026-12-25T08:06:35.079Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -3148,6 +3148,71 @@
       "last_pushed_at": "2026-11-20T11:29:03.867Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:38": {
+      "kind": "problem",
+      "id": "38",
+      "title": "Implement AdaBoost Fit Method",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/38",
+      "path": "problems/0038-implement-adaboost-fit-method",
+      "first_solved_at": "2026-11-21T09:00:25.795Z",
+      "last_pushed_at": "2026-11-21T09:00:25.795Z",
+      "language": "python",
+      "lines": 39
+    },
+    "problem:47": {
+      "kind": "problem",
+      "id": "47",
+      "title": "Implement Gradient Descent Variants with MSE Loss",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/47",
+      "path": "problems/0047-implement-gradient-descent-variants-with-mse-loss",
+      "first_solved_at": "2026-11-21T09:39:12.077Z",
+      "last_pushed_at": "2026-11-21T09:39:12.077Z",
+      "language": "python",
+      "lines": 35
+    },
+    "problem:50": {
+      "kind": "problem",
+      "id": "50",
+      "title": "Implement Lasso Regression using ISTA",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/50",
+      "path": "problems/0050-implement-lasso-regression-using-ista",
+      "first_solved_at": "2026-11-21T10:14:13.184Z",
+      "last_pushed_at": "2026-11-21T10:14:13.184Z",
+      "language": "python",
+      "lines": 54
+    },
+    "problem:77": {
+      "kind": "problem",
+      "id": "77",
+      "title": "Calculate Performance Metrics for a Classification Model",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/77",
+      "path": "problems/0077-calculate-performance-metrics-for-a-classification-model",
+      "first_solved_at": "2026-11-21T10:21:16.827Z",
+      "last_pushed_at": "2026-11-21T10:21:16.827Z",
+      "language": "python",
+      "lines": 21
+    },
+    "problem:92": {
+      "kind": "problem",
+      "id": "92",
+      "title": "Linear Regression - Power Grid Optimization",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/92",
+      "path": "problems/0092-linear-regression-power-grid-optimization",
+      "first_solved_at": "2026-11-21T10:44:45.186Z",
+      "last_pushed_at": "2026-11-21T10:44:45.186Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
