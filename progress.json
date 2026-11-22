@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:06:35.079Z",
+  "generated_at": "2026-12-25T08:06:37.373Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -3213,6 +3213,84 @@
       "last_pushed_at": "2026-11-21T10:44:45.186Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:105": {
+      "kind": "problem",
+      "id": "105",
+      "title": "Train Softmax Regression with Gradient Descent",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/105",
+      "path": "problems/0105-train-softmax-regression-with-gradient-descent",
+      "first_solved_at": "2026-11-22T03:55:49.367Z",
+      "last_pushed_at": "2026-11-22T03:55:49.367Z",
+      "language": "python",
+      "lines": 26
+    },
+    "problem:106": {
+      "kind": "problem",
+      "id": "106",
+      "title": "Train Logistic Regression with Gradient Descent",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/106",
+      "path": "problems/0106-train-logistic-regression-with-gradient-descent",
+      "first_solved_at": "2026-11-22T08:17:29.244Z",
+      "last_pushed_at": "2026-11-22T08:17:29.244Z",
+      "language": "python",
+      "lines": 22
+    },
+    "problem:491": {
+      "kind": "problem",
+      "id": "491",
+      "title": "Build a Transformer Encoder Layer",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/491",
+      "path": "problems/0491-build-a-transformer-encoder-layer",
+      "first_solved_at": "2026-11-22T10:09:51.620Z",
+      "last_pushed_at": "2026-11-22T10:09:51.620Z",
+      "language": "python",
+      "lines": 48
+    },
+    "problem:138": {
+      "kind": "problem",
+      "id": "138",
+      "title": "Find the Best Gini-Based Split for a Binary Decision Tree",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/138",
+      "path": "problems/0138-find-the-best-gini-based-split-for-a-binary-decision-tree",
+      "first_solved_at": "2026-11-22T12:24:59.294Z",
+      "last_pushed_at": "2026-11-22T12:24:59.294Z",
+      "language": "python",
+      "lines": 32
+    },
+    "problem:139": {
+      "kind": "problem",
+      "id": "139",
+      "title": "Elastic Net Regression via Gradient Descent",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/139",
+      "path": "problems/0139-elastic-net-regression-via-gradient-descent",
+      "first_solved_at": "2026-11-22T12:57:21.078Z",
+      "last_pushed_at": "2026-11-22T12:57:21.078Z",
+      "language": "python",
+      "lines": 23
+    },
+    "problem:140": {
+      "kind": "problem",
+      "id": "140",
+      "title": "Bernoulli Naive Bayes Classifier",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/140",
+      "path": "problems/0140-bernoulli-naive-bayes-classifier",
+      "first_solved_at": "2026-11-22T16:33:30.774Z",
+      "last_pushed_at": "2026-11-22T16:33:30.774Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
