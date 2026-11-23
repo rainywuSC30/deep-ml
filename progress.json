@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:06:37.373Z",
+  "generated_at": "2026-12-25T08:06:39.696Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -3291,6 +3291,71 @@
       "last_pushed_at": "2026-11-22T16:33:30.774Z",
       "language": "python",
       "lines": 22
+    },
+    "problem:109": {
+      "kind": "problem",
+      "id": "109",
+      "title": "Implement Layer Normalization for Sequence Data",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/109",
+      "path": "problems/0109-implement-layer-normalization-for-sequence-data",
+      "first_solved_at": "2026-11-23T02:36:03.845Z",
+      "last_pushed_at": "2026-11-23T02:36:03.845Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:131": {
+      "kind": "problem",
+      "id": "131",
+      "title": "Implement Efficient Sparse Window Attention",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/131",
+      "path": "problems/0131-implement-efficient-sparse-window-attention",
+      "first_solved_at": "2026-11-23T03:10:10.029Z",
+      "last_pushed_at": "2026-11-23T03:10:10.029Z",
+      "language": "python",
+      "lines": 16
+    },
+    "problem:144": {
+      "kind": "problem",
+      "id": "144",
+      "title": "Apriori Frequent Itemset Mining",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/144",
+      "path": "problems/0144-apriori-frequent-itemset-mining",
+      "first_solved_at": "2026-11-23T04:14:26.136Z",
+      "last_pushed_at": "2026-11-23T04:14:26.136Z",
+      "language": "python",
+      "lines": 37
+    },
+    "problem:1755": {
+      "kind": "problem",
+      "id": "1755",
+      "title": "Optimal Policy from a Loss Matrix",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1755",
+      "path": "problems/1755-optimal-policy-from-a-loss-matrix",
+      "first_solved_at": "2026-11-23T07:53:08.006Z",
+      "last_pushed_at": "2026-11-23T07:53:08.006Z",
+      "language": "python",
+      "lines": 28
+    },
+    "problem:152": {
+      "kind": "problem",
+      "id": "152",
+      "title": "Implementing ROUGE Score",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/152",
+      "path": "problems/0152-implementing-rouge-score",
+      "first_solved_at": "2026-11-23T08:40:08.635Z",
+      "last_pushed_at": "2026-11-23T08:40:08.635Z",
+      "language": "python",
+      "lines": 24
     }
   }
 }
