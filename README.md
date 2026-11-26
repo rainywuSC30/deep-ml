@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**296** solved · 229 problems · 2 labs · 64 math · 1 intuition
+**304** solved · 237 problems · 2 labs · 64 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -148,9 +148,11 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Calinski-Harabasz Index for Clustering Evaluation](https://www.deep-ml.com/problems/258) | medium | 2026-11-24 | [solution](problems/0258-calinski-harabasz-index-for-clustering-evaluation) |
 | [Comprehensive Bandit Algorithm Comparison](https://www.deep-ml.com/problems/544) | medium | 2026-12-21 | [solution](problems/0544-comprehensive-bandit-algorithm-comparison) |
 | [Compute Confusion Matrix with Normalization](https://www.deep-ml.com/problems/193) | medium | 2026-11-24 | [solution](problems/0193-compute-confusion-matrix-with-normalization) |
+| [Confidence Interval for Population Mean](https://www.deep-ml.com/problems/212) | medium | 2026-11-26 | [solution](problems/0212-confidence-interval-for-population-mean) |
 | [Confidence Intervals versus Prediction Intervals](https://www.deep-ml.com/problems/1362) | medium | 2026-12-01 | [solution](problems/1362-confidence-intervals-versus-prediction-intervals) |
 | [CosineAnnealingLR Learning Rate Scheduler](https://www.deep-ml.com/problems/155) | medium | 2026-11-24 | [solution](problems/0155-cosineannealinglr-learning-rate-scheduler) |
 | [Cross-Validated Prediction with K-Fold Linear Regression](https://www.deep-ml.com/problems/839) | medium | 2026-12-02 | [solution](problems/0839-cross-validated-prediction-with-k-fold-linear-regression) |
+| [Decision Tree Pruning with Cost-Complexity](https://www.deep-ml.com/problems/285) | medium | 2026-11-26 | [solution](problems/0285-decision-tree-pruning-with-cost-complexity) |
 | [Divide Dataset Based on Feature Threshold](https://www.deep-ml.com/problems/31) | medium | 2026-11-20 | [solution](problems/0031-divide-dataset-based-on-feature-threshold) |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-12-06 | [solution](problems/0151-dropout-layer) |
 | [e-means: Mini-Batch k-Means with EMA Centroids](https://www.deep-ml.com/problems/2055) | medium | 2026-11-16 | [solution](problems/2055-e-means-mini-batch-k-means-with-ema-centroids) |
@@ -173,6 +175,8 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49) | medium | 2026-11-30 | [solution](problems/0049-implement-adam-optimization-algorithm) |
 | [Implement Batched Causal Self-Attention](https://www.deep-ml.com/problems/957) | medium | 2026-12-05 | [solution](problems/0957-implement-batched-causal-self-attention) |
 | [Implement DBSCAN Clustering Algorithm](https://www.deep-ml.com/problems/259) | medium | 2026-11-24 | [solution](problems/0259-implement-dbscan-clustering-algorithm) |
+| [Implement Decision Tree for Regression](https://www.deep-ml.com/problems/286) | medium | 2026-11-26 | [solution](problems/0286-implement-decision-tree-for-regression) |
+| [Implement Dollar Bars Sampling](https://www.deep-ml.com/problems/301) | medium | 2026-11-26 | [solution](problems/0301-implement-dollar-bars-sampling) |
 | [Implement Efficient Sparse Window Attention](https://www.deep-ml.com/problems/131) | medium | 2026-11-23 | [solution](problems/0131-implement-efficient-sparse-window-attention) |
 | [Implement Entropy-based Split Selection](https://www.deep-ml.com/problems/284) | medium | 2026-11-25 | [solution](problems/0284-implement-entropy-based-split-selection) |
 | [Implement Focal Loss for Imbalanced Classification](https://www.deep-ml.com/problems/255) | medium | 2026-11-24 | [solution](problems/0255-implement-focal-loss-for-imbalanced-classification) |
@@ -192,9 +196,11 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement RBF (Gaussian) Kernel Function](https://www.deep-ml.com/problems/280) | medium | 2026-11-25 | [solution](problems/0280-implement-rbf-gaussian-kernel-function) |
 | [Implement ROC Curve Calculation](https://www.deep-ml.com/problems/276) | medium | 2026-11-25 | [solution](problems/0276-implement-roc-curve-calculation) |
 | [Implement Self-Attention Mechanism](https://www.deep-ml.com/problems/53) | medium | 2026-12-04 | [solution](problems/0053-implement-self-attention-mechanism) |
+| [Implement Soft Voting Classifier](https://www.deep-ml.com/problems/306) | medium | 2026-11-26 | [solution](problems/0306-implement-soft-voting-classifier) |
 | [Implement Stratified K-Fold Cross-Validation](https://www.deep-ml.com/problems/840) | medium | 2026-12-02 | [solution](problems/0840-implement-stratified-k-fold-cross-validation) |
 | [Implement Stratified Train-Test Split](https://www.deep-ml.com/problems/275) | medium | 2026-11-25 | [solution](problems/0275-implement-stratified-train-test-split) |
 | [Implement the Huber Loss Function](https://www.deep-ml.com/problems/192) | medium | 2026-11-24 | [solution](problems/0192-implement-the-huber-loss-function) |
+| [Implement Volume Bars Sampling](https://www.deep-ml.com/problems/300) | medium | 2026-11-26 | [solution](problems/0300-implement-volume-bars-sampling) |
 | [Implementing a Simple RNN](https://www.deep-ml.com/problems/54) | medium | 2026-11-30 | [solution](problems/0054-implementing-a-simple-rnn) |
 | [Implementing ROUGE Score](https://www.deep-ml.com/problems/152) | medium | 2026-11-23 | [solution](problems/0152-implementing-rouge-score) |
 | [K-Means Clustering](https://www.deep-ml.com/problems/17) | medium | 2026-11-15 | [solution](problems/0017-k-means-clustering) |
@@ -208,6 +214,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Multi-Head Attention via Head Stacking](https://www.deep-ml.com/problems/958) | medium | 2026-12-04 | [solution](problems/0958-multi-head-attention-via-head-stacking) |
 | [Multi-Head Attention with Combined QKV Weight Matrix](https://www.deep-ml.com/problems/959) | medium | 2026-12-04 | [solution](problems/0959-multi-head-attention-with-combined-qkv-weight-matrix) |
 | [Multinomial Logistic Regression with a Baseline Category](https://www.deep-ml.com/problems/1368) | medium | 2026-12-02 | [solution](problems/1368-multinomial-logistic-regression-with-a-baseline-category) |
+| [Newton's Method for Optimization](https://www.deep-ml.com/problems/221) | medium | 2026-11-26 | [solution](problems/0221-newton-s-method-for-optimization) |
 | [Numerically Stable Softmax](https://www.deep-ml.com/problems/1227) | medium | 2026-12-05 | [solution](problems/1227-numerically-stable-softmax) |
 | [Omitted-Variable Bias](https://www.deep-ml.com/problems/1358) | medium | 2026-12-01 | [solution](problems/1358-omitted-variable-bias) |
 | [Order-n Polynomial Basis for Value Prediction](https://www.deep-ml.com/problems/1690) | medium | 2026-11-16 | [solution](problems/1690-order-n-polynomial-basis-for-value-prediction) |
@@ -231,6 +238,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Multi-Head Attention](https://www.deep-ml.com/problems/94) | hard | 2026-12-04 | [solution](problems/0094-implement-multi-head-attention) |
 | [Implement Multi-Head Attention Using Einsum](https://www.deep-ml.com/problems/960) | hard | 2026-12-04 | [solution](problems/0960-implement-multi-head-attention-using-einsum) |
 | [Implement Multi-Head Self-Attention](https://www.deep-ml.com/problems/904) | hard | 2026-12-04 | [solution](problems/0904-implement-multi-head-self-attention) |
+| [Laplace-Approximate Bayesian Logistic Regression: Monte Carlo and Probit Predictives](https://www.deep-ml.com/problems/1809) | hard | 2026-11-26 | [solution](problems/1809-laplace-approximate-bayesian-logistic-regression-monte-carlo-and-probit-predictives) |
 | [Leverage, Studentized Residuals and Cook's Distance](https://www.deep-ml.com/problems/1363) | hard | 2026-12-01 | [solution](problems/1363-leverage-studentized-residuals-and-cook-s-distance) |
 | [Pegasos Kernel SVM Implementation](https://www.deep-ml.com/problems/21) | hard | 2026-11-20 | [solution](problems/0021-pegasos-kernel-svm-implementation) |
 | [Poisson Regression by Iteratively Reweighted Least Squares](https://www.deep-ml.com/problems/1365) | hard | 2026-12-02 | [solution](problems/1365-poisson-regression-by-iteratively-reweighted-least-squares) |

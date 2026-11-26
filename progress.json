@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:06:45.528Z",
+  "generated_at": "2026-12-25T08:06:48.702Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -3720,6 +3720,110 @@
       "last_pushed_at": "2026-11-25T14:07:23.517Z",
       "language": "python",
       "lines": 4
+    },
+    "problem:285": {
+      "kind": "problem",
+      "id": "285",
+      "title": "Decision Tree Pruning with Cost-Complexity",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/285",
+      "path": "problems/0285-decision-tree-pruning-with-cost-complexity",
+      "first_solved_at": "2026-11-26T03:11:55.472Z",
+      "last_pushed_at": "2026-11-26T03:11:55.472Z",
+      "language": "python",
+      "lines": 39
+    },
+    "problem:286": {
+      "kind": "problem",
+      "id": "286",
+      "title": "Implement Decision Tree for Regression",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/286",
+      "path": "problems/0286-implement-decision-tree-for-regression",
+      "first_solved_at": "2026-11-26T03:58:18.734Z",
+      "last_pushed_at": "2026-11-26T03:58:18.734Z",
+      "language": "python",
+      "lines": 71
+    },
+    "problem:300": {
+      "kind": "problem",
+      "id": "300",
+      "title": "Implement Volume Bars Sampling",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/300",
+      "path": "problems/0300-implement-volume-bars-sampling",
+      "first_solved_at": "2026-11-26T04:52:15.343Z",
+      "last_pushed_at": "2026-11-26T04:52:15.343Z",
+      "language": "python",
+      "lines": 34
+    },
+    "problem:301": {
+      "kind": "problem",
+      "id": "301",
+      "title": "Implement Dollar Bars Sampling",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/301",
+      "path": "problems/0301-implement-dollar-bars-sampling",
+      "first_solved_at": "2026-11-26T12:12:55.569Z",
+      "last_pushed_at": "2026-11-26T12:12:55.569Z",
+      "language": "python",
+      "lines": 29
+    },
+    "problem:306": {
+      "kind": "problem",
+      "id": "306",
+      "title": "Implement Soft Voting Classifier",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/306",
+      "path": "problems/0306-implement-soft-voting-classifier",
+      "first_solved_at": "2026-11-26T12:35:25.079Z",
+      "last_pushed_at": "2026-11-26T12:35:25.079Z",
+      "language": "python",
+      "lines": 23
+    },
+    "problem:1809": {
+      "kind": "problem",
+      "id": "1809",
+      "title": "Laplace-Approximate Bayesian Logistic Regression: Monte Carlo and Probit Predictives",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1809",
+      "path": "problems/1809-laplace-approximate-bayesian-logistic-regression-monte-carlo-and-probit-predictives",
+      "first_solved_at": "2026-11-26T13:21:23.066Z",
+      "last_pushed_at": "2026-11-26T13:21:23.066Z",
+      "language": "python",
+      "lines": 59
+    },
+    "problem:221": {
+      "kind": "problem",
+      "id": "221",
+      "title": "Newton's Method for Optimization",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/221",
+      "path": "problems/0221-newton-s-method-for-optimization",
+      "first_solved_at": "2026-11-26T13:55:53.298Z",
+      "last_pushed_at": "2026-11-26T13:55:53.298Z",
+      "language": "python",
+      "lines": 29
+    },
+    "problem:212": {
+      "kind": "problem",
+      "id": "212",
+      "title": "Confidence Interval for Population Mean",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/212",
+      "path": "problems/0212-confidence-interval-for-population-mean",
+      "first_solved_at": "2026-11-26T14:33:45.275Z",
+      "last_pushed_at": "2026-11-26T14:33:45.275Z",
+      "language": "python",
+      "lines": 51
     }
   }
 }
