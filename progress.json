@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:25:49.597Z",
+  "generated_at": "2026-11-30T07:38:00.197Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -96,6 +96,17 @@
       "path": "math/0104-training-error-test-error-and-the-bayes-rate",
       "first_solved_at": "2026-11-30T07:25:48.325Z",
       "last_pushed_at": "2026-11-30T07:25:48.325Z"
+    },
+    "math:39": {
+      "kind": "math",
+      "id": "39",
+      "title": "Bias–Variance Decomposition",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/39",
+      "path": "math/0039-bias-variance-decomposition",
+      "first_solved_at": "2026-11-30T07:37:59.485Z",
+      "last_pushed_at": "2026-11-30T07:37:59.485Z"
     }
   }
 }
