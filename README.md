@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**1** solved · 0 problems · 1 labs · 0 math
+**2** solved · 0 problems · 1 labs · 1 math
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Dimensionality Reduction with Sklearn](https://www.deep-ml.com/labs/15) | easy | 2026-11-29 | [solution](labs/0015-dimensionality-reduction-with-sklearn) |
+
+## Math
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Simpson's Paradox and Confounding](https://www.deep-ml.com/math-problems/101) | easy | 2026-11-30 | [solution](math/0101-simpson-s-paradox-and-confounding) |
 
 ---
 
