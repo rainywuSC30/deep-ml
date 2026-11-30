@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**7** solved · 3 problems · 1 labs · 3 math
+**8** solved · 3 problems · 1 labs · 4 math
 
 ![Coverage](./coverage.svg)
 
@@ -29,6 +29,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Precision and Recall at a Threshold](https://www.deep-ml.com/math-problems/127) | easy | 2026-11-30 | [solution](math/0127-precision-and-recall-at-a-threshold) |
 | [Simpson's Paradox and Confounding](https://www.deep-ml.com/math-problems/101) | easy | 2026-11-30 | [solution](math/0101-simpson-s-paradox-and-confounding) |
 | [Instrumental Variables and the Wald Estimator](https://www.deep-ml.com/math-problems/177) | medium | 2026-11-30 | [solution](math/0177-instrumental-variables-and-the-wald-estimator) |
+| [Training Error, Test Error and the Bayes Rate](https://www.deep-ml.com/math-problems/104) | medium | 2026-11-30 | [solution](math/0104-training-error-test-error-and-the-bayes-rate) |
 
 ---
 

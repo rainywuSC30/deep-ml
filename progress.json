@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:08:20.561Z",
+  "generated_at": "2026-11-30T07:25:49.597Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -85,6 +85,17 @@
       "path": "math/0127-precision-and-recall-at-a-threshold",
       "first_solved_at": "2026-11-30T07:08:19.840Z",
       "last_pushed_at": "2026-11-30T07:08:19.840Z"
+    },
+    "math:104": {
+      "kind": "math",
+      "id": "104",
+      "title": "Training Error, Test Error and the Bayes Rate",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/104",
+      "path": "math/0104-training-error-test-error-and-the-bayes-rate",
+      "first_solved_at": "2026-11-30T07:25:48.325Z",
+      "last_pushed_at": "2026-11-30T07:25:48.325Z"
     }
   }
 }
