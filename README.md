@@ -2,11 +2,17 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**3** solved · 0 problems · 1 labs · 2 math
+**4** solved · 1 problems · 1 labs · 2 math
 
 ![Coverage](./coverage.svg)
 
 [**Browse the interactive portfolio**](https://rainywuSC30.github.io/deep-ml/) to replay this filling in over time.
+
+## Problems
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Implementing a Simple RNN](https://www.deep-ml.com/problems/54) | medium | 2026-11-30 | [solution](problems/0054-implementing-a-simple-rnn) |
 
 ## Labs
 

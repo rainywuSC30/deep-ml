@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:15:07.453Z",
+  "generated_at": "2026-11-30T03:32:58.795Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -35,6 +35,19 @@
       "path": "math/0177-instrumental-variables-and-the-wald-estimator",
       "first_solved_at": "2026-11-30T03:15:06.806Z",
       "last_pushed_at": "2026-11-30T03:15:06.806Z"
+    },
+    "problem:54": {
+      "kind": "problem",
+      "id": "54",
+      "title": "Implementing a Simple RNN",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/54",
+      "path": "problems/0054-implementing-a-simple-rnn",
+      "first_solved_at": "2026-11-30T03:32:58.169Z",
+      "last_pushed_at": "2026-11-30T03:32:58.169Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
