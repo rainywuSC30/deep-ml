@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:06:53.928Z",
+  "generated_at": "2026-12-25T08:06:56.465Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -4266,6 +4266,45 @@
       "last_pushed_at": "2026-11-28T12:18:32.598Z",
       "language": "python",
       "lines": 46
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-11-30T02:48:32.523Z",
+      "last_pushed_at": "2026-11-30T02:48:32.523Z",
+      "language": "python",
+      "lines": 9
+    },
+    "intuition:which-sum-comes-up-most": {
+      "kind": "intuition",
+      "id": "which-sum-comes-up-most",
+      "title": "Which sum comes up most?",
+      "difficulty": "easy",
+      "category": "Counting chances",
+      "url": "https://www.deep-ml.com/intuition/which-sum-comes-up-most",
+      "path": "intuition/which-sum-comes-up-most-which-sum-comes-up-most",
+      "first_solved_at": "2026-11-30T02:53:44.675Z",
+      "last_pushed_at": "2026-11-30T02:53:44.675Z",
+      "language": "python",
+      "lines": 12
+    },
+    "intuition:same-birthday": {
+      "kind": "intuition",
+      "id": "same-birthday",
+      "title": "Same birthday in the room",
+      "difficulty": "easy",
+      "category": "Counting chances",
+      "url": "https://www.deep-ml.com/intuition/same-birthday",
+      "path": "intuition/same-birthday-same-birthday-in-the-room",
+      "first_solved_at": "2026-11-30T02:59:34.487Z",
+      "last_pushed_at": "2026-11-30T02:59:34.487Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
