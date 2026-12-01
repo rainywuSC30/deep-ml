@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**17** solved · 7 problems · 1 labs · 9 math · 0 intuition
+**18** solved · 7 problems · 1 labs · 10 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -34,6 +34,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Simpson's Paradox and Confounding](https://www.deep-ml.com/math-problems/101) | easy | 2026-11-30 | [solution](math/0101-simpson-s-paradox-and-confounding) |
 | [Bias–Variance Decomposition](https://www.deep-ml.com/math-problems/39) | medium | 2026-11-30 | [solution](math/0039-bias-variance-decomposition) |
 | [Coefficient Standard Errors, t-Statistics, and p-Values](https://www.deep-ml.com/math-problems/75) | medium | 2026-12-01 | [solution](math/0075-coefficient-standard-errors-t-statistics-and-p-values) |
+| [Confidence Intervals vs Prediction Intervals](https://www.deep-ml.com/math-problems/77) | medium | 2026-12-01 | [solution](math/0077-confidence-intervals-vs-prediction-intervals) |
 | [Instrumental Variables and the Wald Estimator](https://www.deep-ml.com/math-problems/177) | medium | 2026-11-30 | [solution](math/0177-instrumental-variables-and-the-wald-estimator) |
 | [Least Squares and the Normal Equations](https://www.deep-ml.com/math-problems/34) | medium | 2026-12-01 | [solution](math/0034-least-squares-and-the-normal-equations) |
 | [RSE, $R^2$, and the F-Statistic for Overall Significance](https://www.deep-ml.com/math-problems/76) | medium | 2026-12-01 | [solution](math/0076-rse-r-2-and-the-f-statistic-for-overall-significance) |
