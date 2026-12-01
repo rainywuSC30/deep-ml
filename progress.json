@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:40:24.193Z",
+  "generated_at": "2026-12-01T11:04:29.286Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -227,6 +227,17 @@
       "last_pushed_at": "2026-12-01T10:40:23.163Z",
       "language": "python",
       "lines": 28
+    },
+    "math:105": {
+      "kind": "math",
+      "id": "105",
+      "title": "Qualitative Predictors, Dummy Coding and Interactions",
+      "difficulty": "medium",
+      "category": "Statistical Modeling",
+      "url": "https://www.deep-ml.com/math-problems/105",
+      "path": "math/0105-qualitative-predictors-dummy-coding-and-interactions",
+      "first_solved_at": "2026-12-01T11:04:28.506Z",
+      "last_pushed_at": "2026-12-01T11:04:28.506Z"
     }
   }
 }
