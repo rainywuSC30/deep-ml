@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:34:55.579Z",
+  "generated_at": "2026-12-01T14:05:37.928Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -286,6 +286,19 @@
       "last_pushed_at": "2026-12-01T13:34:54.834Z",
       "language": "python",
       "lines": 31
+    },
+    "problem:1358": {
+      "kind": "problem",
+      "id": "1358",
+      "title": "Omitted-Variable Bias",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1358",
+      "path": "problems/1358-omitted-variable-bias",
+      "first_solved_at": "2026-12-01T14:05:36.657Z",
+      "last_pushed_at": "2026-12-01T14:05:36.657Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
