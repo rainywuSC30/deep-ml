@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:05:00.527Z",
+  "generated_at": "2026-12-01T13:17:42.672Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -262,6 +262,17 @@
       "last_pushed_at": "2026-12-01T13:04:59.798Z",
       "language": "python",
       "lines": 27
+    },
+    "math:79": {
+      "kind": "math",
+      "id": "79",
+      "title": "Multicollinearity and the Variance Inflation Factor",
+      "difficulty": "medium",
+      "category": "Statistical Inference",
+      "url": "https://www.deep-ml.com/math-problems/79",
+      "path": "math/0079-multicollinearity-and-the-variance-inflation-factor",
+      "first_solved_at": "2026-12-01T13:17:40.088Z",
+      "last_pushed_at": "2026-12-01T13:17:40.088Z"
     }
   }
 }
