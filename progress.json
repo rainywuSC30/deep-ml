@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:38:00.197Z",
+  "generated_at": "2026-12-01T03:41:45.747Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -107,6 +107,17 @@
       "path": "math/0039-bias-variance-decomposition",
       "first_solved_at": "2026-11-30T07:37:59.485Z",
       "last_pushed_at": "2026-11-30T07:37:59.485Z"
+    },
+    "math:118": {
+      "kind": "math",
+      "id": "118",
+      "title": "Interpolation and Double Descent",
+      "difficulty": "hard",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/118",
+      "path": "math/0118-interpolation-and-double-descent",
+      "first_solved_at": "2026-12-01T03:41:43.929Z",
+      "last_pushed_at": "2026-12-01T03:41:43.929Z"
     }
   }
 }
