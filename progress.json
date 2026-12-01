@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:44:48.318Z",
+  "generated_at": "2026-12-01T08:05:15.713Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -155,6 +155,17 @@
       "path": "math/0034-least-squares-and-the-normal-equations",
       "first_solved_at": "2026-12-01T07:44:47.627Z",
       "last_pushed_at": "2026-12-01T07:44:47.627Z"
+    },
+    "math:75": {
+      "kind": "math",
+      "id": "75",
+      "title": "Coefficient Standard Errors, t-Statistics, and p-Values",
+      "difficulty": "medium",
+      "category": "Statistical Inference",
+      "url": "https://www.deep-ml.com/math-problems/75",
+      "path": "math/0075-coefficient-standard-errors-t-statistics-and-p-values",
+      "first_solved_at": "2026-12-01T08:05:14.963Z",
+      "last_pushed_at": "2026-12-01T08:05:14.963Z"
     }
   }
 }
