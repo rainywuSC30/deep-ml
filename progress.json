@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:51:42.763Z",
+  "generated_at": "2026-12-01T13:05:00.527Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -249,6 +249,19 @@
       "path": "math/0078-leverage-outliers-and-cook-s-distance",
       "first_solved_at": "2026-12-01T12:51:40.533Z",
       "last_pushed_at": "2026-12-01T12:51:40.533Z"
+    },
+    "problem:1363": {
+      "kind": "problem",
+      "id": "1363",
+      "title": "Leverage, Studentized Residuals and Cook's Distance",
+      "difficulty": "hard",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1363",
+      "path": "problems/1363-leverage-studentized-residuals-and-cook-s-distance",
+      "first_solved_at": "2026-12-01T13:04:59.798Z",
+      "last_pushed_at": "2026-12-01T13:04:59.798Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }
