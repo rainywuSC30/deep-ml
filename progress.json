@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:04:29.286Z",
+  "generated_at": "2026-12-01T12:51:42.763Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -238,6 +238,17 @@
       "path": "math/0105-qualitative-predictors-dummy-coding-and-interactions",
       "first_solved_at": "2026-12-01T11:04:28.506Z",
       "last_pushed_at": "2026-12-01T11:04:28.506Z"
+    },
+    "math:78": {
+      "kind": "math",
+      "id": "78",
+      "title": "Leverage, Outliers, and Cook's Distance",
+      "difficulty": "medium",
+      "category": "Statistical Inference",
+      "url": "https://www.deep-ml.com/math-problems/78",
+      "path": "math/0078-leverage-outliers-and-cook-s-distance",
+      "first_solved_at": "2026-12-01T12:51:40.533Z",
+      "last_pushed_at": "2026-12-01T12:51:40.533Z"
     }
   }
 }
