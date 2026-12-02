@@ -20,8 +20,8 @@ def qda_predict(X_train, y_train, X_test):
         
         diff = X_test - mu_k
         
-        mahalanobis_sq = mahalanobis_sq = np.diag(diff @ np.linalg.inv(cov_k) @ diff.T)
-
+        solved = np.linalg.solve(cov_k, diff.T).T
+        mahalanobis_sq = np.sum(diff * solved, axis=1)
         scores[:, j] = (
             -0.5 * log_det
             - 0.5 * mahalanobis_sq
