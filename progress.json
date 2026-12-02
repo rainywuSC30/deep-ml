@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:16:04.808Z",
+  "generated_at": "2026-12-02T09:47:36.288Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -417,6 +417,19 @@
       "path": "math/0032-softmax-and-cross-entropy",
       "first_solved_at": "2026-12-02T09:16:03.227Z",
       "last_pushed_at": "2026-12-02T09:16:03.227Z"
+    },
+    "problem:1368": {
+      "kind": "problem",
+      "id": "1368",
+      "title": "Multinomial Logistic Regression with a Baseline Category",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1368",
+      "path": "problems/1368-multinomial-logistic-regression-with-a-baseline-category",
+      "first_solved_at": "2026-12-02T09:47:35.497Z",
+      "last_pushed_at": "2026-12-02T09:47:35.497Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
