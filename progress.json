@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:39:31.558Z",
+  "generated_at": "2026-12-02T03:04:48.125Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -332,6 +332,19 @@
       "path": "math/0091-lda-and-qda-derived-from-bayes-theorem",
       "first_solved_at": "2026-12-02T02:39:29.405Z",
       "last_pushed_at": "2026-12-02T02:39:29.405Z"
+    },
+    "problem:798": {
+      "kind": "problem",
+      "id": "798",
+      "title": "Linear Discriminant Analysis (LDA) Binary Classifier",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/798",
+      "path": "problems/0798-linear-discriminant-analysis-lda-binary-classifier",
+      "first_solved_at": "2026-12-02T03:04:47.359Z",
+      "last_pushed_at": "2026-12-02T03:04:47.359Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
