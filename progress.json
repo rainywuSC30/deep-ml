@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:02:16.266Z",
+  "generated_at": "2026-12-02T12:17:16.007Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -441,6 +441,17 @@
       "path": "math/0128-auc-as-the-probability-of-ranking-a-positive-above-a-negative",
       "first_solved_at": "2026-12-02T10:02:15.558Z",
       "last_pushed_at": "2026-12-02T10:02:15.558Z"
+    },
+    "math:80": {
+      "kind": "math",
+      "id": "80",
+      "title": "LOOCV vs $k$-Fold: the Bias-Variance of $k$",
+      "difficulty": "medium",
+      "category": "Statistical Inference",
+      "url": "https://www.deep-ml.com/math-problems/80",
+      "path": "math/0080-loocv-vs-k-fold-the-bias-variance-of-k",
+      "first_solved_at": "2026-12-02T12:17:11.661Z",
+      "last_pushed_at": "2026-12-02T12:17:11.661Z"
     }
   }
 }

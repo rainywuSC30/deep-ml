@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**37** solved · 16 problems · 1 labs · 20 math · 0 intuition
+**38** solved · 16 problems · 1 labs · 21 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -51,6 +51,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Least Squares and the Normal Equations](https://www.deep-ml.com/math-problems/34) | medium | 2026-12-01 | [solution](math/0034-least-squares-and-the-normal-equations) |
 | [Leverage, Outliers, and Cook's Distance](https://www.deep-ml.com/math-problems/78) | medium | 2026-12-01 | [solution](math/0078-leverage-outliers-and-cook-s-distance) |
 | [Logistic Regression as Maximum Likelihood](https://www.deep-ml.com/math-problems/40) | medium | 2026-12-02 | [solution](math/0040-logistic-regression-as-maximum-likelihood) |
+| [LOOCV vs $k$-Fold: the Bias-Variance of $k$](https://www.deep-ml.com/math-problems/80) | medium | 2026-12-02 | [solution](math/0080-loocv-vs-k-fold-the-bias-variance-of-k) |
 | [Multicollinearity and the Variance Inflation Factor](https://www.deep-ml.com/math-problems/79) | medium | 2026-12-01 | [solution](math/0079-multicollinearity-and-the-variance-inflation-factor) |
 | [Naive Bayes and the Conditional Independence Assumption](https://www.deep-ml.com/math-problems/106) | medium | 2026-12-02 | [solution](math/0106-naive-bayes-and-the-conditional-independence-assumption) |
 | [Poisson Regression and the GLM Link Function](https://www.deep-ml.com/math-problems/92) | medium | 2026-12-02 | [solution](math/0092-poisson-regression-and-the-glm-link-function) |
