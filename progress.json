@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:47:36.288Z",
+  "generated_at": "2026-12-02T10:02:16.266Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -430,6 +430,17 @@
       "last_pushed_at": "2026-12-02T09:47:35.497Z",
       "language": "python",
       "lines": 19
+    },
+    "math:128": {
+      "kind": "math",
+      "id": "128",
+      "title": "AUC as the Probability of Ranking a Positive Above a Negative",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/128",
+      "path": "math/0128-auc-as-the-probability-of-ranking-a-positive-above-a-negative",
+      "first_solved_at": "2026-12-02T10:02:15.558Z",
+      "last_pushed_at": "2026-12-02T10:02:15.558Z"
     }
   }
 }
