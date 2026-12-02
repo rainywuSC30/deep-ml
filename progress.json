@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:39:21.637Z",
+  "generated_at": "2026-12-02T13:44:34.406Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -476,6 +476,17 @@
       "path": "math/0081-the-bootstrap-a-standard-error-without-a-formula",
       "first_solved_at": "2026-12-02T13:39:20.958Z",
       "last_pushed_at": "2026-12-02T13:39:20.958Z"
+    },
+    "math:82": {
+      "kind": "math",
+      "id": "82",
+      "title": "Bootstrap Resampling: $(1-1/n)^n$ and Out-of-Bag Points",
+      "difficulty": "easy",
+      "category": "Statistical Inference",
+      "url": "https://www.deep-ml.com/math-problems/82",
+      "path": "math/0082-bootstrap-resampling-1-1-n-n-and-out-of-bag-points",
+      "first_solved_at": "2026-12-02T13:44:33.782Z",
+      "last_pushed_at": "2026-12-02T13:44:33.782Z"
     }
   }
 }
