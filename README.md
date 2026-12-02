@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**27** solved · 11 problems · 1 labs · 15 math · 0 intuition
+**28** solved · 11 problems · 1 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -41,6 +41,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Coefficient Standard Errors, t-Statistics, and p-Values](https://www.deep-ml.com/math-problems/75) | medium | 2026-12-01 | [solution](math/0075-coefficient-standard-errors-t-statistics-and-p-values) |
 | [Confidence Intervals vs Prediction Intervals](https://www.deep-ml.com/math-problems/77) | medium | 2026-12-01 | [solution](math/0077-confidence-intervals-vs-prediction-intervals) |
 | [Instrumental Variables and the Wald Estimator](https://www.deep-ml.com/math-problems/177) | medium | 2026-11-30 | [solution](math/0177-instrumental-variables-and-the-wald-estimator) |
+| [LDA and QDA Derived from Bayes' Theorem](https://www.deep-ml.com/math-problems/91) | medium | 2026-12-02 | [solution](math/0091-lda-and-qda-derived-from-bayes-theorem) |
 | [Least Squares and the Normal Equations](https://www.deep-ml.com/math-problems/34) | medium | 2026-12-01 | [solution](math/0034-least-squares-and-the-normal-equations) |
 | [Leverage, Outliers, and Cook's Distance](https://www.deep-ml.com/math-problems/78) | medium | 2026-12-01 | [solution](math/0078-leverage-outliers-and-cook-s-distance) |
 | [Logistic Regression as Maximum Likelihood](https://www.deep-ml.com/math-problems/40) | medium | 2026-12-02 | [solution](math/0040-logistic-regression-as-maximum-likelihood) |
