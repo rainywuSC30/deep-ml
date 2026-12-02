@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**38** solved · 16 problems · 1 labs · 21 math · 0 intuition
+**39** solved · 17 problems · 1 labs · 21 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -16,6 +16,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Bias-Variance Decomposition from Bootstrap](https://www.deep-ml.com/problems/804) | medium | 2026-12-01 | [solution](problems/0804-bias-variance-decomposition-from-bootstrap) |
 | [Confidence Intervals versus Prediction Intervals](https://www.deep-ml.com/problems/1362) | medium | 2026-12-01 | [solution](problems/1362-confidence-intervals-versus-prediction-intervals) |
 | [Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49) | medium | 2026-11-30 | [solution](problems/0049-implement-adam-optimization-algorithm) |
+| [Implement Stratified K-Fold Cross-Validation](https://www.deep-ml.com/problems/840) | medium | 2026-12-02 | [solution](problems/0840-implement-stratified-k-fold-cross-validation) |
 | [Implementing a Simple RNN](https://www.deep-ml.com/problems/54) | medium | 2026-11-30 | [solution](problems/0054-implementing-a-simple-rnn) |
 | [Learning Curve Generator for Bias-Variance Diagnosis](https://www.deep-ml.com/problems/800) | medium | 2026-12-01 | [solution](problems/0800-learning-curve-generator-for-bias-variance-diagnosis) |
 | [Linear Discriminant Analysis (LDA) Binary Classifier](https://www.deep-ml.com/problems/798) | medium | 2026-12-02 | [solution](problems/0798-linear-discriminant-analysis-lda-binary-classifier) |

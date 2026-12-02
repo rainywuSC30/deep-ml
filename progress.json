@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:17:16.007Z",
+  "generated_at": "2026-12-02T13:24:10.494Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -452,6 +452,19 @@
       "path": "math/0080-loocv-vs-k-fold-the-bias-variance-of-k",
       "first_solved_at": "2026-12-02T12:17:11.661Z",
       "last_pushed_at": "2026-12-02T12:17:11.661Z"
+    },
+    "problem:840": {
+      "kind": "problem",
+      "id": "840",
+      "title": "Implement Stratified K-Fold Cross-Validation",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/840",
+      "path": "problems/0840-implement-stratified-k-fold-cross-validation",
+      "first_solved_at": "2026-12-02T13:24:09.673Z",
+      "last_pushed_at": "2026-12-02T13:24:09.673Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }
