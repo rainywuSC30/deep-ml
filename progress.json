@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:44:34.406Z",
+  "generated_at": "2026-12-02T14:01:44.977Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -487,6 +487,19 @@
       "path": "math/0082-bootstrap-resampling-1-1-n-n-and-out-of-bag-points",
       "first_solved_at": "2026-12-02T13:44:33.782Z",
       "last_pushed_at": "2026-12-02T13:44:33.782Z"
+    },
+    "problem:839": {
+      "kind": "problem",
+      "id": "839",
+      "title": "Cross-Validated Prediction with K-Fold Linear Regression",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/839",
+      "path": "problems/0839-cross-validated-prediction-with-k-fold-linear-regression",
+      "first_solved_at": "2026-12-02T14:01:43.164Z",
+      "last_pushed_at": "2026-12-02T14:01:43.164Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
