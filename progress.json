@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:10:30.181Z",
+  "generated_at": "2026-12-02T14:12:26.726Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -533,6 +533,17 @@
       "path": "math/0011-determinants-and-trace",
       "first_solved_at": "2026-12-02T14:10:29.506Z",
       "last_pushed_at": "2026-12-02T14:10:29.506Z"
+    },
+    "math:2": {
+      "kind": "math",
+      "id": "2",
+      "title": "Multivariate Calculus",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/2",
+      "path": "math/0002-multivariate-calculus",
+      "first_solved_at": "2026-12-02T14:12:26.049Z",
+      "last_pushed_at": "2026-12-02T14:12:26.049Z"
     }
   }
 }
