@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**48** solved · 18 problems · 1 labs · 29 math · 0 intuition
+**49** solved · 18 problems · 1 labs · 30 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -47,6 +47,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Precision and Recall at a Threshold](https://www.deep-ml.com/math-problems/127) | easy | 2026-11-30 | [solution](math/0127-precision-and-recall-at-a-threshold) |
 | [Simpson's Paradox and Confounding](https://www.deep-ml.com/math-problems/101) | easy | 2026-11-30 | [solution](math/0101-simpson-s-paradox-and-confounding) |
 | [AUC as the Probability of Ranking a Positive Above a Negative](https://www.deep-ml.com/math-problems/128) | medium | 2026-12-02 | [solution](math/0128-auc-as-the-probability-of-ranking-a-positive-above-a-negative) |
+| [Bayes' Theorem](https://www.deep-ml.com/math-problems/20) | medium | 2026-12-02 | [solution](math/0020-bayes-theorem) |
 | [Bias–Variance Decomposition](https://www.deep-ml.com/math-problems/39) | medium | 2026-11-30 | [solution](math/0039-bias-variance-decomposition) |
 | [Coefficient Standard Errors, t-Statistics, and p-Values](https://www.deep-ml.com/math-problems/75) | medium | 2026-12-01 | [solution](math/0075-coefficient-standard-errors-t-statistics-and-p-values) |
 | [Common Distributions I: Bernoulli, Binomial, Uniform](https://www.deep-ml.com/math-problems/21) | medium | 2026-12-02 | [solution](math/0021-common-distributions-i-bernoulli-binomial-uniform) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:14:53.475Z",
+  "generated_at": "2026-12-02T14:16:02.791Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -566,6 +566,17 @@
       "path": "math/0012-inverse-and-rank",
       "first_solved_at": "2026-12-02T14:14:52.625Z",
       "last_pushed_at": "2026-12-02T14:14:52.625Z"
+    },
+    "math:20": {
+      "kind": "math",
+      "id": "20",
+      "title": "Bayes' Theorem",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/20",
+      "path": "math/0020-bayes-theorem",
+      "first_solved_at": "2026-12-02T14:16:01.700Z",
+      "last_pushed_at": "2026-12-02T14:16:01.700Z"
     }
   }
 }
