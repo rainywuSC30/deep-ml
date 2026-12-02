@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:06:29.440Z",
+  "generated_at": "2026-12-02T07:37:44.315Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -369,6 +369,17 @@
       "path": "math/0106-naive-bayes-and-the-conditional-independence-assumption",
       "first_solved_at": "2026-12-02T04:06:28.822Z",
       "last_pushed_at": "2026-12-02T04:06:28.822Z"
+    },
+    "math:92": {
+      "kind": "math",
+      "id": "92",
+      "title": "Poisson Regression and the GLM Link Function",
+      "difficulty": "medium",
+      "category": "Statistical Modeling",
+      "url": "https://www.deep-ml.com/math-problems/92",
+      "path": "math/0092-poisson-regression-and-the-glm-link-function",
+      "first_solved_at": "2026-12-02T07:37:43.525Z",
+      "last_pushed_at": "2026-12-02T07:37:43.525Z"
     }
   }
 }
