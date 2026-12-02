@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:13:31.650Z",
+  "generated_at": "2026-12-02T14:14:53.475Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -555,6 +555,17 @@
       "path": "math/0022-common-distributions-ii-normal-poisson-exponential",
       "first_solved_at": "2026-12-02T14:13:30.885Z",
       "last_pushed_at": "2026-12-02T14:13:30.885Z"
+    },
+    "math:12": {
+      "kind": "math",
+      "id": "12",
+      "title": "Inverse and Rank",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/12",
+      "path": "math/0012-inverse-and-rank",
+      "first_solved_at": "2026-12-02T14:14:52.625Z",
+      "last_pushed_at": "2026-12-02T14:14:52.625Z"
     }
   }
 }
