@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:16:02.791Z",
+  "generated_at": "2026-12-02T14:17:25.226Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -577,6 +577,17 @@
       "path": "math/0020-bayes-theorem",
       "first_solved_at": "2026-12-02T14:16:01.700Z",
       "last_pushed_at": "2026-12-02T14:16:01.700Z"
+    },
+    "math:18": {
+      "kind": "math",
+      "id": "18",
+      "title": "Descriptive Statistics",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/18",
+      "path": "math/0018-descriptive-statistics",
+      "first_solved_at": "2026-12-02T14:17:24.358Z",
+      "last_pushed_at": "2026-12-02T14:17:24.358Z"
     }
   }
 }
