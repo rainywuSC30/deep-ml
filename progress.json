@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:09:51.071Z",
+  "generated_at": "2026-12-02T14:10:30.181Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -522,6 +522,17 @@
       "path": "math/0033-expectation-and-variance-algebra",
       "first_solved_at": "2026-12-02T14:09:50.116Z",
       "last_pushed_at": "2026-12-02T14:09:50.116Z"
+    },
+    "math:11": {
+      "kind": "math",
+      "id": "11",
+      "title": "Determinants and Trace",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/11",
+      "path": "math/0011-determinants-and-trace",
+      "first_solved_at": "2026-12-02T14:10:29.506Z",
+      "last_pushed_at": "2026-12-02T14:10:29.506Z"
     }
   }
 }
