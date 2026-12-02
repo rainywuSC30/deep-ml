@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:00:11.489Z",
+  "generated_at": "2026-12-02T08:13:33.533Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -393,6 +393,19 @@
       "last_pushed_at": "2026-12-02T08:00:10.804Z",
       "language": "python",
       "lines": 27
+    },
+    "problem:1367": {
+      "kind": "problem",
+      "id": "1367",
+      "title": "Poisson Deviance and Overdispersion",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1367",
+      "path": "problems/1367-poisson-deviance-and-overdispersion",
+      "first_solved_at": "2026-12-02T08:13:32.776Z",
+      "last_pushed_at": "2026-12-02T08:13:32.776Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
