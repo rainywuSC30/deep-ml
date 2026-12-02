@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**32** solved · 13 problems · 1 labs · 18 math · 0 intuition
+**33** solved · 14 problems · 1 labs · 18 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -25,6 +25,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Variance Inflation Factors](https://www.deep-ml.com/problems/1364) | medium | 2026-12-01 | [solution](problems/1364-variance-inflation-factors) |
 | [Coefficient Standard Errors, t-Statistics and p-Values](https://www.deep-ml.com/problems/1360) | hard | 2026-12-01 | [solution](problems/1360-coefficient-standard-errors-t-statistics-and-p-values) |
 | [Leverage, Studentized Residuals and Cook's Distance](https://www.deep-ml.com/problems/1363) | hard | 2026-12-01 | [solution](problems/1363-leverage-studentized-residuals-and-cook-s-distance) |
+| [Poisson Regression by Iteratively Reweighted Least Squares](https://www.deep-ml.com/problems/1365) | hard | 2026-12-02 | [solution](problems/1365-poisson-regression-by-iteratively-reweighted-least-squares) |
 
 ## Labs
 

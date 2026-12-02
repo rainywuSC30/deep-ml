@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:37:44.315Z",
+  "generated_at": "2026-12-02T08:00:11.489Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -380,6 +380,19 @@
       "path": "math/0092-poisson-regression-and-the-glm-link-function",
       "first_solved_at": "2026-12-02T07:37:43.525Z",
       "last_pushed_at": "2026-12-02T07:37:43.525Z"
+    },
+    "problem:1365": {
+      "kind": "problem",
+      "id": "1365",
+      "title": "Poisson Regression by Iteratively Reweighted Least Squares",
+      "difficulty": "hard",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1365",
+      "path": "problems/1365-poisson-regression-by-iteratively-reweighted-least-squares",
+      "first_solved_at": "2026-12-02T08:00:10.804Z",
+      "last_pushed_at": "2026-12-02T08:00:10.804Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }
