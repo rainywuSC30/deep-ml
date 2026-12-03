@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:04:05.262Z",
+  "generated_at": "2026-12-03T03:15:17.098Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -698,6 +698,19 @@
       "path": "math/0107-best-subset-and-stepwise-selection",
       "first_solved_at": "2026-12-03T03:04:04.393Z",
       "last_pushed_at": "2026-12-03T03:04:04.393Z"
+    },
+    "problem:368": {
+      "kind": "problem",
+      "id": "368",
+      "title": "Calculate BIC/AIC for Model Selection",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/368",
+      "path": "problems/0368-calculate-bic-aic-for-model-selection",
+      "first_solved_at": "2026-12-03T03:15:16.397Z",
+      "last_pushed_at": "2026-12-03T03:15:16.397Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
