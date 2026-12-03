@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:15:17.098Z",
+  "generated_at": "2026-12-03T04:09:43.029Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -711,6 +711,19 @@
       "last_pushed_at": "2026-12-03T03:15:16.397Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:1415": {
+      "kind": "problem",
+      "id": "1415",
+      "title": "Forward Stepwise Selection Scored by Cp, AIC and BIC",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1415",
+      "path": "problems/1415-forward-stepwise-selection-scored-by-cp-aic-and-bic",
+      "first_solved_at": "2026-12-03T04:09:42.376Z",
+      "last_pushed_at": "2026-12-03T04:09:42.376Z",
+      "language": "python",
+      "lines": 57
     }
   }
 }
