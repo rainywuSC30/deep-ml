@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:12:38.300Z",
+  "generated_at": "2026-12-03T02:16:16.036Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -632,6 +632,17 @@
       "path": "math/0014-orthogonality-and-projections",
       "first_solved_at": "2026-12-03T02:12:37.675Z",
       "last_pushed_at": "2026-12-03T02:12:37.675Z"
+    },
+    "math:27": {
+      "kind": "math",
+      "id": "27",
+      "title": "Statistical Inference",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/27",
+      "path": "math/0027-statistical-inference",
+      "first_solved_at": "2026-12-03T02:16:15.362Z",
+      "last_pushed_at": "2026-12-03T02:16:15.362Z"
     }
   }
 }
