@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:37:15.963Z",
+  "generated_at": "2026-12-03T03:04:05.262Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -687,6 +687,17 @@
       "path": "math/0026-maximum-likelihood-and-map",
       "first_solved_at": "2026-12-03T02:37:15.322Z",
       "last_pushed_at": "2026-12-03T02:37:15.322Z"
+    },
+    "math:107": {
+      "kind": "math",
+      "id": "107",
+      "title": "Best Subset and Stepwise Selection",
+      "difficulty": "medium",
+      "category": "Statistical Modeling",
+      "url": "https://www.deep-ml.com/math-problems/107",
+      "path": "math/0107-best-subset-and-stepwise-selection",
+      "first_solved_at": "2026-12-03T03:04:04.393Z",
+      "last_pushed_at": "2026-12-03T03:04:04.393Z"
     }
   }
 }
