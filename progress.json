@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:32:54.251Z",
+  "generated_at": "2026-12-03T10:44:25.609Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -735,6 +735,19 @@
       "path": "math/0094-ridge-vs-lasso-constraint-geometry-and-soft-thresholding",
       "first_solved_at": "2026-12-03T10:32:53.248Z",
       "last_pushed_at": "2026-12-03T10:32:53.248Z"
+    },
+    "intuition:better-in-every-hospital": {
+      "kind": "intuition",
+      "id": "better-in-every-hospital",
+      "title": "Better in every hospital",
+      "difficulty": "easy",
+      "category": "Is it real?",
+      "url": "https://www.deep-ml.com/intuition/better-in-every-hospital",
+      "path": "intuition/better-in-every-hospital-better-in-every-hospital",
+      "first_solved_at": "2026-12-03T10:44:24.609Z",
+      "last_pushed_at": "2026-12-03T10:44:24.609Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
