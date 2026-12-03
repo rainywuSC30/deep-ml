@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:22:33.217Z",
+  "generated_at": "2026-12-03T02:33:50.477Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -665,6 +665,17 @@
       "path": "math/0023-law-of-large-numbers-and-central-limit-theorem",
       "first_solved_at": "2026-12-03T02:22:32.600Z",
       "last_pushed_at": "2026-12-03T02:22:32.600Z"
+    },
+    "math:93": {
+      "kind": "math",
+      "id": "93",
+      "title": "$C_p$, AIC, BIC, and Adjusted $R^2$",
+      "difficulty": "medium",
+      "category": "Statistical Modeling",
+      "url": "https://www.deep-ml.com/math-problems/93",
+      "path": "math/0093-c-p-aic-bic-and-adjusted-r-2",
+      "first_solved_at": "2026-12-03T02:33:49.031Z",
+      "last_pushed_at": "2026-12-03T02:33:49.031Z"
     }
   }
 }
