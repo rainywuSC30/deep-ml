@@ -21,11 +21,11 @@ def forward_stepwise(X, y):
         min_rss = np.inf
         selected = -1
         for d in features[~vis]:
-            cols = chosen + [int(d)]
+            cols = chosen + [d]
             rss_val = rss(X, y, cols) 
             if rss_val < min_rss: 
                 min_rss = rss_val 
-                selected = int(d)
+                selected = d
         vis[selected] = True
         chosen.append(selected)
         res.append(chosen.copy())
