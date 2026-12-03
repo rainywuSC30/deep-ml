@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:16:16.036Z",
+  "generated_at": "2026-12-03T02:19:29.692Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -643,6 +643,17 @@
       "path": "math/0027-statistical-inference",
       "first_solved_at": "2026-12-03T02:16:15.362Z",
       "last_pushed_at": "2026-12-03T02:16:15.362Z"
+    },
+    "math:73": {
+      "kind": "math",
+      "id": "73",
+      "title": "Standard Error and the Sampling Distribution of an Estimator",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/73",
+      "path": "math/0073-standard-error-and-the-sampling-distribution-of-an-estimator",
+      "first_solved_at": "2026-12-03T02:19:28.978Z",
+      "last_pushed_at": "2026-12-03T02:19:28.978Z"
     }
   }
 }
