@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:10:26.467Z",
+  "generated_at": "2026-12-03T10:32:54.251Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -724,6 +724,17 @@
       "last_pushed_at": "2026-12-03T04:10:25.012Z",
       "language": "python",
       "lines": 57
+    },
+    "math:94": {
+      "kind": "math",
+      "id": "94",
+      "title": "Ridge vs Lasso: Constraint Geometry and Soft-Thresholding",
+      "difficulty": "hard",
+      "category": "Statistical Modeling",
+      "url": "https://www.deep-ml.com/math-problems/94",
+      "path": "math/0094-ridge-vs-lasso-constraint-geometry-and-soft-thresholding",
+      "first_solved_at": "2026-12-03T10:32:53.248Z",
+      "last_pushed_at": "2026-12-03T10:32:53.248Z"
     }
   }
 }
