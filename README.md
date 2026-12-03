@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**58** solved · 18 problems · 1 labs · 39 math · 0 intuition
+**59** solved · 18 problems · 1 labs · 40 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -80,6 +80,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The Bootstrap: a Standard Error Without a Formula](https://www.deep-ml.com/math-problems/81) | medium | 2026-12-02 | [solution](math/0081-the-bootstrap-a-standard-error-without-a-formula) |
 | [Training Error, Test Error and the Bayes Rate](https://www.deep-ml.com/math-problems/104) | medium | 2026-11-30 | [solution](math/0104-training-error-test-error-and-the-bayes-rate) |
 | [Interpolation and Double Descent](https://www.deep-ml.com/math-problems/118) | hard | 2026-12-01 | [solution](math/0118-interpolation-and-double-descent) |
+| [Maximum Likelihood and MAP](https://www.deep-ml.com/math-problems/26) | hard | 2026-12-03 | [solution](math/0026-maximum-likelihood-and-map) |
 
 ---
 

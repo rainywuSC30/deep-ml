@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:33:50.477Z",
+  "generated_at": "2026-12-03T02:37:15.963Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -676,6 +676,17 @@
       "path": "math/0093-c-p-aic-bic-and-adjusted-r-2",
       "first_solved_at": "2026-12-03T02:33:49.031Z",
       "last_pushed_at": "2026-12-03T02:33:49.031Z"
+    },
+    "math:26": {
+      "kind": "math",
+      "id": "26",
+      "title": "Maximum Likelihood and MAP",
+      "difficulty": "hard",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/26",
+      "path": "math/0026-maximum-likelihood-and-map",
+      "first_solved_at": "2026-12-03T02:37:15.322Z",
+      "last_pushed_at": "2026-12-03T02:37:15.322Z"
     }
   }
 }
