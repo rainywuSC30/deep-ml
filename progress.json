@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:02:49.524Z",
+  "generated_at": "2026-12-03T02:12:38.300Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -621,6 +621,17 @@
       "path": "math/0043-model-selection-cv-aic-and-bic",
       "first_solved_at": "2026-12-03T02:02:48.739Z",
       "last_pushed_at": "2026-12-03T02:02:48.739Z"
+    },
+    "math:14": {
+      "kind": "math",
+      "id": "14",
+      "title": "Orthogonality and Projections",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/14",
+      "path": "math/0014-orthogonality-and-projections",
+      "first_solved_at": "2026-12-03T02:12:37.675Z",
+      "last_pushed_at": "2026-12-03T02:12:37.675Z"
     }
   }
 }
