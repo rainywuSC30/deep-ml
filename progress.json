@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:39:51.020Z",
+  "generated_at": "2026-12-04T08:31:59.040Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -935,6 +935,19 @@
       "last_pushed_at": "2026-12-04T07:39:50.300Z",
       "language": "python",
       "lines": 57
+    },
+    "problem:958": {
+      "kind": "problem",
+      "id": "958",
+      "title": "Multi-Head Attention via Head Stacking",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/958",
+      "path": "problems/0958-multi-head-attention-via-head-stacking",
+      "first_solved_at": "2026-12-04T08:31:56.757Z",
+      "last_pushed_at": "2026-12-04T08:31:56.757Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
