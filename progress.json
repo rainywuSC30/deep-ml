@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:03:56.919Z",
+  "generated_at": "2026-12-04T11:07:43.108Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -984,9 +984,9 @@
       "url": "https://www.deep-ml.com/problems/966",
       "path": "problems/0966-batched-attention-score-computation-for-multiple-heads",
       "first_solved_at": "2026-12-04T11:03:56.215Z",
-      "last_pushed_at": "2026-12-04T11:03:56.215Z",
+      "last_pushed_at": "2026-12-04T11:07:42.301Z",
       "language": "python",
-      "lines": 18
+      "lines": 16
     }
   }
 }

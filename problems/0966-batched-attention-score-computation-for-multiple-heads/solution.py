@@ -11,7 +11,5 @@ def batched_attention_scores(Q, K):
     Returns:
         Nested list of shape (batch, num_heads, seq_len, seq_len)
     """
-    B, H, L, dh = Q.shape
-    scale = np.sqrt(dh)
-    scores = Q @ K.swapaxes(-1, -2) / scale
-    return scores
+    dh = Q.shape[3]
+    return np.einsum('bhsd, bhtd->bhst', Q, K) / np.sqrt(dh)
