@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:20:22.190Z",
+  "generated_at": "2026-12-04T02:38:47.260Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -846,6 +846,19 @@
       "path": "math/0230-why-scale-by-sqrt-d-k",
       "first_solved_at": "2026-12-04T02:20:21.124Z",
       "last_pushed_at": "2026-12-04T02:20:21.124Z"
+    },
+    "problem:955": {
+      "kind": "problem",
+      "id": "955",
+      "title": "Simple Self-Attention Without Trainable Weights",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/955",
+      "path": "problems/0955-simple-self-attention-without-trainable-weights",
+      "first_solved_at": "2026-12-04T02:38:46.345Z",
+      "last_pushed_at": "2026-12-04T02:38:46.345Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
