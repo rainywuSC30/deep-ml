@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**82** solved · 34 problems · 1 labs · 46 math · 1 intuition
+**83** solved · 35 problems · 1 labs · 46 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -20,6 +20,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Scale Attention Scores by sqrt(d_k)](https://www.deep-ml.com/problems/963) | easy | 2026-12-04 | [solution](problems/0963-scale-attention-scores-by-sqrt-d-k) |
 | [Simple Self-Attention Without Trainable Weights](https://www.deep-ml.com/problems/955) | easy | 2026-12-04 | [solution](problems/0955-simple-self-attention-without-trainable-weights) |
 | [Bahdanau Additive Attention](https://www.deep-ml.com/problems/1383) | medium | 2026-12-04 | [solution](problems/1383-bahdanau-additive-attention) |
+| [Batched Attention Score Computation for Multiple Heads](https://www.deep-ml.com/problems/966) | medium | 2026-12-04 | [solution](problems/0966-batched-attention-score-computation-for-multiple-heads) |
 | [Bias-Variance Decomposition from Bootstrap](https://www.deep-ml.com/problems/804) | medium | 2026-12-01 | [solution](problems/0804-bias-variance-decomposition-from-bootstrap) |
 | [Build Scaled Dot-Product Attention](https://www.deep-ml.com/problems/490) | medium | 2026-12-04 | [solution](problems/0490-build-scaled-dot-product-attention) |
 | [Calculate BIC/AIC for Model Selection](https://www.deep-ml.com/problems/368) | medium | 2026-12-03 | [solution](problems/0368-calculate-bic-aic-for-model-selection) |
