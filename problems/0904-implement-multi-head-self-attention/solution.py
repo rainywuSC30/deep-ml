@@ -24,15 +24,11 @@ class MultiHeadSelfAttention(nn.Module):
         H = self.num_heads
         dh = self.d_head
         head_shape = (B, T, self.num_heads, self.d_head)
-        Q = self.q_proj(x).reshape(head_shape)
-        K = self.k_proj(x).reshape(head_shape)
-        V = self.v_proj(x).reshape(head_shape)
+        Q = self.q_proj(x).reshape(head_shape).swapaxes(1, 2)
+        K = self.k_proj(x).reshape(head_shape).swapaxes(1, 2)
+        V = self.v_proj(x).reshape(head_shape).swapaxes(1, 2)
         
-        scores = torch.einsum('bshd, bthd->bhst', Q, K)
-        scale = math.sqrt(self.d_head)
-        scores /= scale
         if mask is not None:
-            scores += mask.to(device=scores.device, dtype=scores.dtype)
-        weights = torch.softmax(scores, dim=-1)
-        C = torch.einsum('bhst, bthd->bshd', weights, V).reshape(B, T, self.d_model)
-        return self.out_proj(C)
+            mask = mask.to(device=Q.device, dtype=Q.dtype)
+        context = F.scaled_dot_product_attention(Q, K, V, mask) # (b, h, t, d_head)
+        return self.out_proj(context.swapaxes(1, 2).reshape(B, T, self.d_model))
