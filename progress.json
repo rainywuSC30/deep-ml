@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:31:59.040Z",
+  "generated_at": "2026-12-04T08:43:41.114Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -945,9 +945,9 @@
       "url": "https://www.deep-ml.com/problems/958",
       "path": "problems/0958-multi-head-attention-via-head-stacking",
       "first_solved_at": "2026-12-04T08:31:56.757Z",
-      "last_pushed_at": "2026-12-04T08:31:56.757Z",
+      "last_pushed_at": "2026-12-04T08:43:40.179Z",
       "language": "python",
-      "lines": 34
+      "lines": 28
     }
   }
 }
