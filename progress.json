@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:51:31.065Z",
+  "generated_at": "2026-12-04T13:52:30.679Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1075,9 +1075,9 @@
       "url": "https://www.deep-ml.com/problems/965",
       "path": "problems/0965-construct-causal-attention-mask-via-tril-and-triu-methods",
       "first_solved_at": "2026-12-04T13:51:29.478Z",
-      "last_pushed_at": "2026-12-04T13:51:29.478Z",
+      "last_pushed_at": "2026-12-04T13:52:29.901Z",
       "language": "python",
-      "lines": 16
+      "lines": 15
     }
   }
 }
