@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:23:51.834Z",
+  "generated_at": "2026-12-04T13:25:24.264Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1011,6 +1011,19 @@
       "path": "problems/1268-tensor-puzzle-ones-vector-from-first-principles",
       "first_solved_at": "2026-12-04T13:23:16.232Z",
       "last_pushed_at": "2026-12-04T13:23:51.089Z",
+      "language": "python",
+      "lines": 6
+    },
+    "problem:1287": {
+      "kind": "problem",
+      "id": "1287",
+      "title": "Tensor Puzzle: Repeat a Vector as Rows",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1287",
+      "path": "problems/1287-tensor-puzzle-repeat-a-vector-as-rows",
+      "first_solved_at": "2026-12-04T13:25:23.455Z",
+      "last_pushed_at": "2026-12-04T13:25:23.455Z",
       "language": "python",
       "lines": 6
     }
