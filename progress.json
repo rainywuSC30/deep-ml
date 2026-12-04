@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:09:23.089Z",
+  "generated_at": "2026-12-04T10:58:03.761Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -961,6 +961,19 @@
       "last_pushed_at": "2026-12-04T10:09:22.139Z",
       "language": "python",
       "lines": 31
+    },
+    "problem:960": {
+      "kind": "problem",
+      "id": "960",
+      "title": "Implement Multi-Head Attention Using Einsum",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/960",
+      "path": "problems/0960-implement-multi-head-attention-using-einsum",
+      "first_solved_at": "2026-12-04T10:58:02.881Z",
+      "last_pushed_at": "2026-12-04T10:58:02.881Z",
+      "language": "python",
+      "lines": 38
     }
   }
 }
