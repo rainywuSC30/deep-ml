@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:12:02.210Z",
+  "generated_at": "2026-12-04T07:39:51.020Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -922,6 +922,19 @@
       "path": "math/0134-scaled-dot-product-variance-why-divide-by-the-square-root-of-d",
       "first_solved_at": "2026-12-04T07:12:01.412Z",
       "last_pushed_at": "2026-12-04T07:12:01.412Z"
+    },
+    "problem:94": {
+      "kind": "problem",
+      "id": "94",
+      "title": "Implement Multi-Head Attention",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/94",
+      "path": "problems/0094-implement-multi-head-attention",
+      "first_solved_at": "2026-12-04T07:39:50.300Z",
+      "last_pushed_at": "2026-12-04T07:39:50.300Z",
+      "language": "python",
+      "lines": 57
     }
   }
 }
