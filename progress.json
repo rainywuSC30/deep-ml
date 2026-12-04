@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:25:24.264Z",
+  "generated_at": "2026-12-04T13:26:01.636Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1024,6 +1024,19 @@
       "path": "problems/1287-tensor-puzzle-repeat-a-vector-as-rows",
       "first_solved_at": "2026-12-04T13:25:23.455Z",
       "last_pushed_at": "2026-12-04T13:25:23.455Z",
+      "language": "python",
+      "lines": 6
+    },
+    "problem:1270": {
+      "kind": "problem",
+      "id": "1270",
+      "title": "Tensor Puzzle: Outer Product via Broadcasting",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1270",
+      "path": "problems/1270-tensor-puzzle-outer-product-via-broadcasting",
+      "first_solved_at": "2026-12-04T13:26:00.932Z",
+      "last_pushed_at": "2026-12-04T13:26:00.932Z",
       "language": "python",
       "lines": 6
     }
