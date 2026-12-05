@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:10:19.495Z",
+  "generated_at": "2026-12-05T03:20:01.155Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1127,9 +1127,9 @@
       "url": "https://www.deep-ml.com/problems/1346",
       "path": "problems/1346-causal-and-padding-masks-with-scaled-dot-product-attention",
       "first_solved_at": "2026-12-05T03:10:18.377Z",
-      "last_pushed_at": "2026-12-05T03:10:18.377Z",
+      "last_pushed_at": "2026-12-05T03:20:00.215Z",
       "language": "python",
-      "lines": 24
+      "lines": 27
     }
   }
 }
