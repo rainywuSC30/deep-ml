@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:35:00.740Z",
+  "generated_at": "2026-12-05T02:46:38.423Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1104,6 +1104,19 @@
       "last_pushed_at": "2026-12-05T02:34:58.903Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:1064": {
+      "kind": "problem",
+      "id": "1064",
+      "title": "Build Attention Mask from Pad Tokens",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/1064",
+      "path": "problems/1064-build-attention-mask-from-pad-tokens",
+      "first_solved_at": "2026-12-05T02:46:37.465Z",
+      "last_pushed_at": "2026-12-05T02:46:37.465Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
