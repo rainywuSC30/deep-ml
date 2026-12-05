@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**94** solved · 46 problems · 1 labs · 46 math · 1 intuition
+**95** solved · 47 problems · 1 labs · 46 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -46,6 +46,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Multi-Head Attention via Head Stacking](https://www.deep-ml.com/problems/958) | medium | 2026-12-04 | [solution](problems/0958-multi-head-attention-via-head-stacking) |
 | [Multi-Head Attention with Combined QKV Weight Matrix](https://www.deep-ml.com/problems/959) | medium | 2026-12-04 | [solution](problems/0959-multi-head-attention-with-combined-qkv-weight-matrix) |
 | [Multinomial Logistic Regression with a Baseline Category](https://www.deep-ml.com/problems/1368) | medium | 2026-12-02 | [solution](problems/1368-multinomial-logistic-regression-with-a-baseline-category) |
+| [Numerically Stable Softmax](https://www.deep-ml.com/problems/1227) | medium | 2026-12-05 | [solution](problems/1227-numerically-stable-softmax) |
 | [Omitted-Variable Bias](https://www.deep-ml.com/problems/1358) | medium | 2026-12-01 | [solution](problems/1358-omitted-variable-bias) |
 | [Poisson Deviance and Overdispersion](https://www.deep-ml.com/problems/1367) | medium | 2026-12-02 | [solution](problems/1367-poisson-deviance-and-overdispersion) |
 | [Quadratic Discriminant Analysis (QDA) Classifier](https://www.deep-ml.com/problems/799) | medium | 2026-12-02 | [solution](problems/0799-quadratic-discriminant-analysis-qda-classifier) |
