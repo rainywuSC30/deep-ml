@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**99** solved · 51 problems · 1 labs · 46 math · 1 intuition
+**100** solved · 52 problems · 1 labs · 46 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -53,6 +53,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Numerically Stable Softmax](https://www.deep-ml.com/problems/1227) | medium | 2026-12-05 | [solution](problems/1227-numerically-stable-softmax) |
 | [Omitted-Variable Bias](https://www.deep-ml.com/problems/1358) | medium | 2026-12-01 | [solution](problems/1358-omitted-variable-bias) |
 | [Poisson Deviance and Overdispersion](https://www.deep-ml.com/problems/1367) | medium | 2026-12-02 | [solution](problems/1367-poisson-deviance-and-overdispersion) |
+| [Pre-Norm vs Post-Norm Transformer Block](https://www.deep-ml.com/problems/408) | medium | 2026-12-05 | [solution](problems/0408-pre-norm-vs-post-norm-transformer-block) |
 | [Quadratic Discriminant Analysis (QDA) Classifier](https://www.deep-ml.com/problems/799) | medium | 2026-12-02 | [solution](problems/0799-quadratic-discriminant-analysis-qda-classifier) |
 | [RSE, R-Squared and the F-Statistic](https://www.deep-ml.com/problems/1361) | medium | 2026-12-01 | [solution](problems/1361-rse-r-squared-and-the-f-statistic) |
 | [Variance Inflation Factors](https://www.deep-ml.com/problems/1364) | medium | 2026-12-01 | [solution](problems/1364-variance-inflation-factors) |
