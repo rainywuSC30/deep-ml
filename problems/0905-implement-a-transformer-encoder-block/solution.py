@@ -7,7 +7,7 @@ class TransformerBlock(nn.Module):
         # TODO: norm1, attn, norm2, mlp, dropout
         self.norm1 = nn.LayerNorm(d_model)
         self.attn = nn.MultiheadAttention(d_model, num_heads, dropout=dropout, batch_first=True)
-        self.nomr2 = nn.LayerNorm(d_model)
+        self.norm2 = nn.LayerNorm(d_model)
         self.mlp = nn.Sequential(
             nn.Linear(d_model, d_ff),
             nn.GELU(),
@@ -20,5 +20,5 @@ class TransformerBlock(nn.Module):
         h = self.norm1(x)
         attn_out, _ = self.attn(h, h, h, need_weights=False)
         x = x + self.dropout(attn_out)
-        x = x + self.dropout(self.mlp(self.nomr2(x)))
+        x = x + self.dropout(self.mlp(self.norm2(x)))
         return x
