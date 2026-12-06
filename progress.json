@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:38:16.494Z",
+  "generated_at": "2026-12-06T02:44:06.051Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1245,6 +1245,19 @@
       "last_pushed_at": "2026-12-06T02:38:14.616Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:941": {
+      "kind": "problem",
+      "id": "941",
+      "title": "Build Vocabulary from Token List",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/941",
+      "path": "problems/0941-build-vocabulary-from-token-list",
+      "first_solved_at": "2026-12-06T02:44:03.550Z",
+      "last_pushed_at": "2026-12-06T02:44:03.550Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
