@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:21:10.622Z",
+  "generated_at": "2026-12-06T09:50:00.333Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1356,6 +1356,17 @@
       "path": "math/0234-the-transformer-learning-rate-schedule",
       "first_solved_at": "2026-12-06T09:21:08.777Z",
       "last_pushed_at": "2026-12-06T09:21:08.777Z"
+    },
+    "math:233": {
+      "kind": "math",
+      "id": "233",
+      "title": "Label Smoothing",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/233",
+      "path": "math/0233-label-smoothing",
+      "first_solved_at": "2026-12-06T09:49:59.476Z",
+      "last_pushed_at": "2026-12-06T09:49:59.476Z"
     }
   }
 }
