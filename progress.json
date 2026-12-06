@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:58:46.990Z",
+  "generated_at": "2026-12-06T12:36:56.983Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1406,6 +1406,19 @@
       "last_pushed_at": "2026-12-06T10:58:46.117Z",
       "language": "python",
       "lines": 42
+    },
+    "problem:1532": {
+      "kind": "problem",
+      "id": "1532",
+      "title": "Transformer Warmup Learning-Rate Schedule",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1532",
+      "path": "problems/1532-transformer-warmup-learning-rate-schedule",
+      "first_solved_at": "2026-12-06T12:36:54.850Z",
+      "last_pushed_at": "2026-12-06T12:36:54.850Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }

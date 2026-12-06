@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**116** solved · 63 problems · 1 labs · 51 math · 1 intuition
+**117** solved · 64 problems · 1 labs · 51 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -36,6 +36,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Tensor Puzzle: Repeat a Vector as Rows](https://www.deep-ml.com/problems/1287) | easy | 2026-12-04 | [solution](problems/1287-tensor-puzzle-repeat-a-vector-as-rows) |
 | [Tensor Puzzle: Upper-Triangular Ones Matrix](https://www.deep-ml.com/problems/1273) | easy | 2026-12-04 | [solution](problems/1273-tensor-puzzle-upper-triangular-ones-matrix) |
 | [Token Embedding Lookup Table](https://www.deep-ml.com/problems/945) | easy | 2026-12-06 | [solution](problems/0945-token-embedding-lookup-table) |
+| [Transformer Warmup Learning-Rate Schedule](https://www.deep-ml.com/problems/1532) | easy | 2026-12-06 | [solution](problems/1532-transformer-warmup-learning-rate-schedule) |
 | [Bahdanau Additive Attention](https://www.deep-ml.com/problems/1383) | medium | 2026-12-04 | [solution](problems/1383-bahdanau-additive-attention) |
 | [Batched Attention Score Computation for Multiple Heads](https://www.deep-ml.com/problems/966) | medium | 2026-12-04 | [solution](problems/0966-batched-attention-score-computation-for-multiple-heads) |
 | [Bias-Variance Decomposition from Bootstrap](https://www.deep-ml.com/problems/804) | medium | 2026-12-01 | [solution](problems/0804-bias-variance-decomposition-from-bootstrap) |
