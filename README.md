@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**106** solved · 57 problems · 1 labs · 47 math · 1 intuition
+**107** solved · 57 problems · 1 labs · 48 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -123,6 +123,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-12-03 | [solution](math/0027-statistical-inference) |
 | [The Bootstrap: a Standard Error Without a Formula](https://www.deep-ml.com/math-problems/81) | medium | 2026-12-02 | [solution](math/0081-the-bootstrap-a-standard-error-without-a-formula) |
 | [Training Error, Test Error and the Bayes Rate](https://www.deep-ml.com/math-problems/104) | medium | 2026-11-30 | [solution](math/0104-training-error-test-error-and-the-bayes-rate) |
+| [Why Attention Needs Position: Permutation Equivariance and What the Causal Mask Adds](https://www.deep-ml.com/math-problems/663) | medium | 2026-12-06 | [solution](math/0663-why-attention-needs-position-permutation-equivariance-and-what-the-causal-mask-adds) |
 | [Why Scale by sqrt(d_k)](https://www.deep-ml.com/math-problems/230) | medium | 2026-12-04 | [solution](math/0230-why-scale-by-sqrt-d-k) |
 | [Interpolation and Double Descent](https://www.deep-ml.com/math-problems/118) | hard | 2026-12-01 | [solution](math/0118-interpolation-and-double-descent) |
 | [Maximum Likelihood and MAP](https://www.deep-ml.com/math-problems/26) | hard | 2026-12-03 | [solution](math/0026-maximum-likelihood-and-map) |

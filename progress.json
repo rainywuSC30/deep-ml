@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:22:08.543Z",
+  "generated_at": "2026-12-06T03:52:51.522Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1284,6 +1284,17 @@
       "last_pushed_at": "2026-12-06T03:22:06.662Z",
       "language": "python",
       "lines": 20
+    },
+    "math:663": {
+      "kind": "math",
+      "id": "663",
+      "title": "Why Attention Needs Position: Permutation Equivariance and What the Causal Mask Adds",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/663",
+      "path": "math/0663-why-attention-needs-position-permutation-equivariance-and-what-the-causal-mask-adds",
+      "first_solved_at": "2026-12-06T03:52:49.652Z",
+      "last_pushed_at": "2026-12-06T03:52:49.652Z"
     }
   }
 }
