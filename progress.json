@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:54:00.135Z",
+  "generated_at": "2026-12-06T13:04:54.397Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1432,6 +1432,19 @@
       "last_pushed_at": "2026-12-06T12:53:59.183Z",
       "language": "python",
       "lines": 33
+    },
+    "problem:956": {
+      "kind": "problem",
+      "id": "956",
+      "title": "Apply Dropout to Attention Weights",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/956",
+      "path": "problems/0956-apply-dropout-to-attention-weights",
+      "first_solved_at": "2026-12-06T13:04:53.397Z",
+      "last_pushed_at": "2026-12-06T13:04:53.397Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
