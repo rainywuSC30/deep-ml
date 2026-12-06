@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:07:37.287Z",
+  "generated_at": "2026-12-06T09:21:10.622Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1345,6 +1345,17 @@
       "path": "math/0231-multi-head-attention-parameters-and-flops-per-layer",
       "first_solved_at": "2026-12-06T09:07:36.427Z",
       "last_pushed_at": "2026-12-06T09:07:36.427Z"
+    },
+    "math:234": {
+      "kind": "math",
+      "id": "234",
+      "title": "The Transformer Learning-Rate Schedule",
+      "difficulty": "easy",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/234",
+      "path": "math/0234-the-transformer-learning-rate-schedule",
+      "first_solved_at": "2026-12-06T09:21:08.777Z",
+      "last_pushed_at": "2026-12-06T09:21:08.777Z"
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**111** solved · 60 problems · 1 labs · 49 math · 1 intuition
+**112** solved · 60 problems · 1 labs · 50 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -95,6 +95,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-12-02 | [solution](math/0019-probability-fundamentals) |
 | [Simpson's Paradox and Confounding](https://www.deep-ml.com/math-problems/101) | easy | 2026-11-30 | [solution](math/0101-simpson-s-paradox-and-confounding) |
 | [Standard Error and the Sampling Distribution of an Estimator](https://www.deep-ml.com/math-problems/73) | easy | 2026-12-03 | [solution](math/0073-standard-error-and-the-sampling-distribution-of-an-estimator) |
+| [The Transformer Learning-Rate Schedule](https://www.deep-ml.com/math-problems/234) | easy | 2026-12-06 | [solution](math/0234-the-transformer-learning-rate-schedule) |
 | [$C_p$, AIC, BIC, and Adjusted $R^2$](https://www.deep-ml.com/math-problems/93) | medium | 2026-12-03 | [solution](math/0093-c-p-aic-bic-and-adjusted-r-2) |
 | [AUC as the Probability of Ranking a Positive Above a Negative](https://www.deep-ml.com/math-problems/128) | medium | 2026-12-02 | [solution](math/0128-auc-as-the-probability-of-ranking-a-positive-above-a-negative) |
 | [Bayes' Theorem](https://www.deep-ml.com/math-problems/20) | medium | 2026-12-02 | [solution](math/0020-bayes-theorem) |
