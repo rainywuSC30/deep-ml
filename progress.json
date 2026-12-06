@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:15:53.328Z",
+  "generated_at": "2026-12-06T03:22:08.543Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1271,6 +1271,19 @@
       "last_pushed_at": "2026-12-06T03:15:51.005Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:1026": {
+      "kind": "problem",
+      "id": "1026",
+      "title": "Implement Weight Tying Between Embedding and LM Head",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1026",
+      "path": "problems/1026-implement-weight-tying-between-embedding-and-lm-head",
+      "first_solved_at": "2026-12-06T03:22:06.662Z",
+      "last_pushed_at": "2026-12-06T03:22:06.662Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
