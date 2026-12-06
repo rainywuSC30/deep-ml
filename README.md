@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**109** solved · 59 problems · 1 labs · 48 math · 1 intuition
+**110** solved · 60 problems · 1 labs · 48 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -22,6 +22,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement LayerNorm from Scratch](https://www.deep-ml.com/problems/908) | easy | 2026-12-05 | [solution](problems/0908-implement-layernorm-from-scratch) |
 | [Implement Weight Tying Between Embedding and LM Head](https://www.deep-ml.com/problems/1026) | easy | 2026-12-06 | [solution](problems/1026-implement-weight-tying-between-embedding-and-lm-head) |
 | [KL Divergence Between Two Normal Distributions](https://www.deep-ml.com/problems/56) | easy | 2026-11-30 | [solution](problems/0056-kl-divergence-between-two-normal-distributions) |
+| [Learned Positional Embeddings](https://www.deep-ml.com/problems/375) | easy | 2026-12-06 | [solution](problems/0375-learned-positional-embeddings) |
 | [Reshape and Transpose a Tensor](https://www.deep-ml.com/problems/1221) | easy | 2026-12-03 | [solution](problems/1221-reshape-and-transpose-a-tensor) |
 | [Scale Attention Scores by sqrt(d_k)](https://www.deep-ml.com/problems/963) | easy | 2026-12-04 | [solution](problems/0963-scale-attention-scores-by-sqrt-d-k) |
 | [Scaled Token Embedding Lookup](https://www.deep-ml.com/problems/1052) | easy | 2026-12-06 | [solution](problems/1052-scaled-token-embedding-lookup) |
