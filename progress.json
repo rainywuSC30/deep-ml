@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:49:29.263Z",
+  "generated_at": "2026-12-06T10:58:46.990Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1403,9 +1403,9 @@
       "url": "https://www.deep-ml.com/problems/380",
       "path": "problems/0380-byte-pair-encoding-bpe-tokenizer",
       "first_solved_at": "2026-12-06T10:49:28.448Z",
-      "last_pushed_at": "2026-12-06T10:49:28.448Z",
+      "last_pushed_at": "2026-12-06T10:58:46.117Z",
       "language": "python",
-      "lines": 39
+      "lines": 42
     }
   }
 }

@@ -1,39 +1,42 @@
 from collections import Counter
-
-
 def byte_pair_encoding(corpus: dict, num_merges: int) -> list:
-    merges = []
-
+    """
+    Train a BPE tokenizer on the given corpus.
+    
+    Args:
+        corpus: Dictionary mapping space-separated token sequences to their frequencies.
+                Example: {"l o w </w>": 5, "n e w </w>": 6}
+        num_merges: Number of merge operations to perform.
+    
+    Returns:
+        List of tuples, where each tuple contains the two tokens that were merged.
+        Example: [('l', 'o'), ('lo', 'w')]
+    """
+    res = []
     for _ in range(num_merges):
-        counts = Counter()
-        for text, freq in corpus.items():
-            tokens = text.split()
-            for pair in zip(tokens, tokens[1:]):
-                counts[pair] += freq
-
-        best = max(counts, key=counts.get, default=None)
+        cnt = Counter()
+        best = None
+        for corp, v in corpus.items():
+            seq = corp.split()
+            for i in range(len(seq) - 1):
+                cnt[(seq[i], seq[i + 1])] += v
+        best = max(cnt, key=cnt.get, default=None)
         if best is None:
             break
-
-        a, b = best
-        merges.append(best)
-
+        res.append(best)
+        
         new_corpus = Counter()
-        for text, freq in corpus.items():
-            tokens = text.split()
-            merged = []
+        for corp, v in corpus.items():
+            tokens = corp.split()
+            tmp = []
             i = 0
-
             while i < len(tokens):
-                if i + 1 < len(tokens) and tokens[i] == a and tokens[i + 1] == b:
-                    merged.append(a + b)
+                if i < len(tokens) - 1 and (tokens[i], tokens[i+1]) == best:
+                    tmp.append(tokens[i] + tokens[i+1])
                     i += 2
                 else:
-                    merged.append(tokens[i])
+                    tmp.append(tokens[i])
                     i += 1
-
-            new_corpus[" ".join(merged)] += freq
-
+            new_corpus[' '.join(tmp)] += v
         corpus = new_corpus
-
-    return merges
+    return res                    
