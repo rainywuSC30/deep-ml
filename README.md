@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**104** solved · 55 problems · 1 labs · 47 math · 1 intuition
+**105** solved · 56 problems · 1 labs · 47 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -23,6 +23,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [KL Divergence Between Two Normal Distributions](https://www.deep-ml.com/problems/56) | easy | 2026-11-30 | [solution](problems/0056-kl-divergence-between-two-normal-distributions) |
 | [Reshape and Transpose a Tensor](https://www.deep-ml.com/problems/1221) | easy | 2026-12-03 | [solution](problems/1221-reshape-and-transpose-a-tensor) |
 | [Scale Attention Scores by sqrt(d_k)](https://www.deep-ml.com/problems/963) | easy | 2026-12-04 | [solution](problems/0963-scale-attention-scores-by-sqrt-d-k) |
+| [Scaled Token Embedding Lookup](https://www.deep-ml.com/problems/1052) | easy | 2026-12-06 | [solution](problems/1052-scaled-token-embedding-lookup) |
 | [Simple Self-Attention Without Trainable Weights](https://www.deep-ml.com/problems/955) | easy | 2026-12-04 | [solution](problems/0955-simple-self-attention-without-trainable-weights) |
 | [Tensor Puzzle: Identity Matrix from Comparisons](https://www.deep-ml.com/problems/1272) | easy | 2026-12-04 | [solution](problems/1272-tensor-puzzle-identity-matrix-from-comparisons) |
 | [Tensor Puzzle: Ones Vector from First Principles](https://www.deep-ml.com/problems/1268) | easy | 2026-12-04 | [solution](problems/1268-tensor-puzzle-ones-vector-from-first-principles) |
