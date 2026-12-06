@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:48:02.979Z",
+  "generated_at": "2026-12-06T02:27:37.464Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1221,6 +1221,17 @@
       "last_pushed_at": "2026-12-05T12:48:01.661Z",
       "language": "python",
       "lines": 25
+    },
+    "math:232": {
+      "kind": "math",
+      "id": "232",
+      "title": "Sinusoidal Positional Encodings",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/232",
+      "path": "math/0232-sinusoidal-positional-encodings",
+      "first_solved_at": "2026-12-06T02:27:34.912Z",
+      "last_pushed_at": "2026-12-06T02:27:34.912Z"
     }
   }
 }
