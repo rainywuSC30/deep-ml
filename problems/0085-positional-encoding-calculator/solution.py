@@ -9,11 +9,6 @@ def pos_encoding(position: int, d_model: int):
     w = [10000 ** (2 * (i // 2) / d_model) for i in range(d_model)]
     w = np.asarray(w, dtype=np.float16)
     mat /= w[None, :]
-    for i in range(d_model):
-        if i % 2 == 0:
-            mat[:, i] = np.sin(mat[:, i])
-        else:
-            mat[:, i] = np.cos(mat[:, i])
-    
+    mat[:, 0::2] = np.sin(mat[:, 0::2])
+    mat[:, 1::2] = np.cos(mat[:, 1::2])
     return mat.astype(np.float16)
-    
