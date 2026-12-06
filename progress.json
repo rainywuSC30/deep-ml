@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:08:34.324Z",
+  "generated_at": "2026-12-06T04:21:19.187Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1308,6 +1308,19 @@
       "last_pushed_at": "2026-12-06T04:08:30.062Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:906": {
+      "kind": "problem",
+      "id": "906",
+      "title": "Sinusoidal Positional Encoding",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/906",
+      "path": "problems/0906-sinusoidal-positional-encoding",
+      "first_solved_at": "2026-12-06T04:21:16.557Z",
+      "last_pushed_at": "2026-12-06T04:21:16.557Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
