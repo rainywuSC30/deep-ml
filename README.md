@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**341** solved · 270 problems · 3 labs · 64 math · 4 intuition
+**345** solved · 272 problems · 3 labs · 66 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -136,6 +136,8 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Bahdanau Additive Attention](https://www.deep-ml.com/problems/1383) | medium | 2026-12-04 | [solution](problems/1383-bahdanau-additive-attention) |
 | [Batched Attention Score Computation for Multiple Heads](https://www.deep-ml.com/problems/966) | medium | 2026-12-04 | [solution](problems/0966-batched-attention-score-computation-for-multiple-heads) |
 | [Bayesian Inference for Beta-Binomial Model](https://www.deep-ml.com/problems/213) | medium | 2026-11-27 | [solution](problems/0213-bayesian-inference-for-beta-binomial-model) |
+| [Beam Search Decoding](https://www.deep-ml.com/problems/385) | medium | 2026-12-06 | [solution](problems/0385-beam-search-decoding) |
+| [Beam Search with Length Penalty](https://www.deep-ml.com/problems/1533) | medium | 2026-12-06 | [solution](problems/1533-beam-search-with-length-penalty) |
 | [Bellman Expectation Equation for Action-Value Function](https://www.deep-ml.com/problems/465) | medium | 2026-12-22 | [solution](problems/0465-bellman-expectation-equation-for-action-value-function) |
 | [Bellman Expectation Equation for State-Value Function](https://www.deep-ml.com/problems/464) | medium | 2026-12-22 | [solution](problems/0464-bellman-expectation-equation-for-state-value-function) |
 | [Bernoulli Naive Bayes Classifier](https://www.deep-ml.com/problems/140) | medium | 2026-11-22 | [solution](problems/0140-bernoulli-naive-bayes-classifier) |
@@ -302,6 +304,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Descriptive Statistics](https://www.deep-ml.com/math-problems/18) | easy | 2026-12-02 | [solution](math/0018-descriptive-statistics) |
 | [Discounted Return and the Geometric Series](https://www.deep-ml.com/math-problems/54) | easy | 2026-12-21 | [solution](math/0054-discounted-return-and-the-geometric-series) |
 | [Expectation and Variance Algebra](https://www.deep-ml.com/math-problems/33) | easy | 2026-12-02 | [solution](math/0033-expectation-and-variance-algebra) |
+| [Greedy Decoding versus Beam Search: the Worked Example](https://www.deep-ml.com/math-problems/483) | easy | 2026-12-06 | [solution](math/0483-greedy-decoding-versus-beam-search-the-worked-example) |
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-09-24 | [solution](math/0009-matrix-basics) |
 | [Model Selection: CV, AIC, and BIC](https://www.deep-ml.com/math-problems/43) | easy | 2026-12-03 | [solution](math/0043-model-selection-cv-aic-and-bic) |
 | [Multi-Armed Bandits: Regret and UCB](https://www.deep-ml.com/math-problems/61) | easy | 2026-12-20 | [solution](math/0061-multi-armed-bandits-regret-and-ucb) |
@@ -352,6 +355,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The Policy Improvement Theorem](https://www.deep-ml.com/math-problems/221) | medium | 2026-12-23 | [solution](math/0221-the-policy-improvement-theorem) |
 | [Thompson Sampling: Beta-Bernoulli Posteriors and Exploration by Sampling](https://www.deep-ml.com/math-problems/183) | medium | 2026-12-21 | [solution](math/0183-thompson-sampling-beta-bernoulli-posteriors-and-exploration-by-sampling) |
 | [Training Error, Test Error and the Bayes Rate](https://www.deep-ml.com/math-problems/104) | medium | 2026-11-30 | [solution](math/0104-training-error-test-error-and-the-bayes-rate) |
+| [Transformer Parameter Count: Base and Big](https://www.deep-ml.com/math-problems/235) | medium | 2026-12-06 | [solution](math/0235-transformer-parameter-count-base-and-big) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-09-24 | [solution](math/0008-vector-norms-and-linear-independence) |
 | [Why Attention Needs Position: Permutation Equivariance and What the Causal Mask Adds](https://www.deep-ml.com/math-problems/663) | medium | 2026-12-06 | [solution](math/0663-why-attention-needs-position-permutation-equivariance-and-what-the-causal-mask-adds) |
 | [Why Scale by sqrt(d_k)](https://www.deep-ml.com/math-problems/230) | medium | 2026-12-04 | [solution](math/0230-why-scale-by-sqrt-d-k) |
