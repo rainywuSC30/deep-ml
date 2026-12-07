@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**345** solved · 272 problems · 3 labs · 66 math · 4 intuition
+**347** solved · 274 problems · 3 labs · 66 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -36,6 +36,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Calculate the Discounted Return for a Given Trajectory](https://www.deep-ml.com/problems/167) | easy | 2026-12-21 | [solution](problems/0167-calculate-the-discounted-return-for-a-given-trajectory) |
 | [Calculate the Phi Coefficient](https://www.deep-ml.com/problems/95) | easy | 2026-11-18 | [solution](problems/0095-calculate-the-phi-coefficient) |
 | [Calculate Unigram Probability from Corpus](https://www.deep-ml.com/problems/129) | easy | 2026-11-18 | [solution](problems/0129-calculate-unigram-probability-from-corpus) |
+| [Checkpoint Averaging (Polyak Averaging)](https://www.deep-ml.com/problems/770) | easy | 2026-12-07 | [solution](problems/0770-checkpoint-averaging-polyak-averaging) |
 | [Compare Naive vs Stable Softmax for Attention Scores](https://www.deep-ml.com/problems/962) | easy | 2026-12-04 | [solution](problems/0962-compare-naive-vs-stable-softmax-for-attention-scores) |
 | [Compare Update Strategies in Policy Evaluation](https://www.deep-ml.com/problems/545) | easy | 2026-12-22 | [solution](problems/0545-compare-update-strategies-in-policy-evaluation) |
 | [Compute Discounted Return](https://www.deep-ml.com/problems/165) | easy | 2026-12-21 | [solution](problems/0165-compute-discounted-return) |
@@ -145,6 +146,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Bias-Variance Decomposition from Bootstrap](https://www.deep-ml.com/problems/804) | medium | 2026-12-01 | [solution](problems/0804-bias-variance-decomposition-from-bootstrap) |
 | [Binomial Distribution Probability](https://www.deep-ml.com/problems/79) | medium | 2026-11-27 | [solution](problems/0079-binomial-distribution-probability) |
 | [Birthday Problem Probability](https://www.deep-ml.com/problems/246) | medium | 2026-11-27 | [solution](problems/0246-birthday-problem-probability) |
+| [BLEU Score for Text Generation](https://www.deep-ml.com/problems/321) | medium | 2026-12-07 | [solution](problems/0321-bleu-score-for-text-generation) |
 | [Build Scaled Dot-Product Attention](https://www.deep-ml.com/problems/490) | medium | 2026-12-04 | [solution](problems/0490-build-scaled-dot-product-attention) |
 | [Byte Pair Encoding (BPE) Tokenizer](https://www.deep-ml.com/problems/380) | medium | 2026-12-06 | [solution](problems/0380-byte-pair-encoding-bpe-tokenizer) |
 | [Calculate AUC (Area Under ROC Curve)](https://www.deep-ml.com/problems/277) | medium | 2026-11-25 | [solution](problems/0277-calculate-auc-area-under-roc-curve) |
