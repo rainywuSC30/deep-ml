@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**347** solved · 274 problems · 3 labs · 66 math · 4 intuition
+**351** solved · 275 problems · 4 labs · 68 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -61,6 +61,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gradient Checkpointing](https://www.deep-ml.com/problems/188) | easy | 2026-11-19 | [solution](problems/0188-gradient-checkpointing) |
 | [Gradient Direction and Magnitude](https://www.deep-ml.com/problems/308) | easy | 2026-11-19 | [solution](problems/0308-gradient-direction-and-magnitude) |
 | [Gradient of a Square with Autograd](https://www.deep-ml.com/problems/1222) | easy | 2026-12-03 | [solution](problems/1222-gradient-of-a-square-with-autograd) |
+| [Graph Representations: Edge Lists, CSR and the Normalized Adjacency](https://www.deep-ml.com/problems/1472) | easy | 2026-12-09 | [solution](problems/1472-graph-representations-edge-lists-csr-and-the-normalized-adjacency) |
 | [Grayscale Image Contrast Calculator](https://www.deep-ml.com/problems/82) | easy | 2026-11-18 | [solution](problems/0082-grayscale-image-contrast-calculator) |
 | [Implement a Simple Residual Block with Shortcut Connection](https://www.deep-ml.com/problems/113) | easy | 2026-12-05 | [solution](problems/0113-implement-a-simple-residual-block-with-shortcut-connection) |
 | [Implement Compressed Column Sparse Matrix Format (CSC)](https://www.deep-ml.com/problems/67) | easy | 2026-11-17 | [solution](problems/0067-implement-compressed-column-sparse-matrix-format-csc) |
@@ -294,6 +295,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Design Your Own Activation Function](https://www.deep-ml.com/labs/9) | easy | 2026-11-25 | [solution](labs/0009-design-your-own-activation-function) |
 | [Design Your Own Normalization Layer](https://www.deep-ml.com/labs/24) | easy | 2026-11-27 | [solution](labs/0024-design-your-own-normalization-layer) |
 | [Dimensionality Reduction with Sklearn](https://www.deep-ml.com/labs/15) | easy | 2026-11-29 | [solution](labs/0015-dimensionality-reduction-with-sklearn) |
+| [Design Your Own Attention Mechanism](https://www.deep-ml.com/labs/10) | medium | 2026-12-09 | [solution](labs/0010-design-your-own-attention-mechanism) |
 
 ## Math
 
@@ -340,6 +342,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Logistic Regression as Maximum Likelihood](https://www.deep-ml.com/math-problems/40) | medium | 2026-12-02 | [solution](math/0040-logistic-regression-as-maximum-likelihood) |
 | [LOOCV vs $k$-Fold: the Bias-Variance of $k$](https://www.deep-ml.com/math-problems/80) | medium | 2026-12-02 | [solution](math/0080-loocv-vs-k-fold-the-bias-variance-of-k) |
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-09-24 | [solution](math/0010-matrix-multiplication) |
+| [Message Passing as a Framework: Permutation Equivariance and Invariance](https://www.deep-ml.com/math-problems/190) | medium | 2026-12-09 | [solution](math/0190-message-passing-as-a-framework-permutation-equivariance-and-invariance) |
 | [Multi-Head Attention: Parameters and FLOPs per Layer](https://www.deep-ml.com/math-problems/231) | medium | 2026-12-06 | [solution](math/0231-multi-head-attention-parameters-and-flops-per-layer) |
 | [Multicollinearity and the Variance Inflation Factor](https://www.deep-ml.com/math-problems/79) | medium | 2026-12-01 | [solution](math/0079-multicollinearity-and-the-variance-inflation-factor) |
 | [Multivariate Calculus](https://www.deep-ml.com/math-problems/2) | medium | 2026-12-02 | [solution](math/0002-multivariate-calculus) |
@@ -362,6 +365,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Why Attention Needs Position: Permutation Equivariance and What the Causal Mask Adds](https://www.deep-ml.com/math-problems/663) | medium | 2026-12-06 | [solution](math/0663-why-attention-needs-position-permutation-equivariance-and-what-the-causal-mask-adds) |
 | [Why Scale by sqrt(d_k)](https://www.deep-ml.com/math-problems/230) | medium | 2026-12-04 | [solution](math/0230-why-scale-by-sqrt-d-k) |
 | [Bayesian Methods](https://www.deep-ml.com/math-problems/28) | hard | 2026-12-20 | [solution](math/0028-bayesian-methods) |
+| [Eigendecomposition and SVD](https://www.deep-ml.com/math-problems/16) | hard | 2026-12-09 | [solution](math/0016-eigendecomposition-and-svd) |
 | [Interpolation and Double Descent](https://www.deep-ml.com/math-problems/118) | hard | 2026-12-01 | [solution](math/0118-interpolation-and-double-descent) |
 | [Maximum Likelihood and MAP](https://www.deep-ml.com/math-problems/26) | hard | 2026-12-03 | [solution](math/0026-maximum-likelihood-and-map) |
 | [Ridge vs Lasso: Constraint Geometry and Soft-Thresholding](https://www.deep-ml.com/math-problems/94) | hard | 2026-12-03 | [solution](math/0094-ridge-vs-lasso-constraint-geometry-and-soft-thresholding) |

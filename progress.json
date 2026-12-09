@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:10:41.164Z",
+  "generated_at": "2026-12-25T08:10:44.918Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -4379,6 +4379,54 @@
       "last_pushed_at": "2026-12-07T03:58:59.300Z",
       "language": "python",
       "lines": 9
+    },
+    "lab:10": {
+      "kind": "lab",
+      "id": "10",
+      "title": "Design Your Own Attention Mechanism",
+      "difficulty": "medium",
+      "category": "Attention & Transformers",
+      "url": "https://www.deep-ml.com/labs/10",
+      "path": "labs/0010-design-your-own-attention-mechanism",
+      "first_solved_at": "2026-12-09T04:22:50.649Z",
+      "last_pushed_at": "2026-12-09T04:22:50.649Z",
+      "language": "python",
+      "lines": 31
+    },
+    "problem:1472": {
+      "kind": "problem",
+      "id": "1472",
+      "title": "Graph Representations: Edge Lists, CSR and the Normalized Adjacency",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1472",
+      "path": "problems/1472-graph-representations-edge-lists-csr-and-the-normalized-adjacency",
+      "first_solved_at": "2026-12-09T10:39:21.532Z",
+      "last_pushed_at": "2026-12-09T10:39:21.532Z",
+      "language": "python",
+      "lines": 53
+    },
+    "math:16": {
+      "kind": "math",
+      "id": "16",
+      "title": "Eigendecomposition and SVD",
+      "difficulty": "hard",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/16",
+      "path": "math/0016-eigendecomposition-and-svd",
+      "first_solved_at": "2026-12-09T11:16:51.998Z",
+      "last_pushed_at": "2026-12-09T11:16:51.998Z"
+    },
+    "math:190": {
+      "kind": "math",
+      "id": "190",
+      "title": "Message Passing as a Framework: Permutation Equivariance and Invariance",
+      "difficulty": "medium",
+      "category": "Graph Neural Networks",
+      "url": "https://www.deep-ml.com/math-problems/190",
+      "path": "math/0190-message-passing-as-a-framework-permutation-equivariance-and-invariance",
+      "first_solved_at": "2026-12-09T13:56:45.552Z",
+      "last_pushed_at": "2026-12-09T13:56:45.552Z"
     }
   }
 }
