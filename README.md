@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**351** solved · 275 problems · 4 labs · 68 math · 4 intuition
+**360** solved · 278 problems · 4 labs · 74 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -64,6 +64,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Graph Representations: Edge Lists, CSR and the Normalized Adjacency](https://www.deep-ml.com/problems/1472) | easy | 2026-12-09 | [solution](problems/1472-graph-representations-edge-lists-csr-and-the-normalized-adjacency) |
 | [Grayscale Image Contrast Calculator](https://www.deep-ml.com/problems/82) | easy | 2026-11-18 | [solution](problems/0082-grayscale-image-contrast-calculator) |
 | [Implement a Simple Residual Block with Shortcut Connection](https://www.deep-ml.com/problems/113) | easy | 2026-12-05 | [solution](problems/0113-implement-a-simple-residual-block-with-shortcut-connection) |
+| [Implement Binary Cross-Entropy Loss](https://www.deep-ml.com/problems/263) | easy | 2026-12-10 | [solution](problems/0263-implement-binary-cross-entropy-loss) |
 | [Implement Compressed Column Sparse Matrix Format (CSC)](https://www.deep-ml.com/problems/67) | easy | 2026-11-17 | [solution](problems/0067-implement-compressed-column-sparse-matrix-format-csc) |
 | [Implement Compressed Row Sparse Matrix (CSR) Format Conversion](https://www.deep-ml.com/problems/65) | easy | 2026-11-17 | [solution](problems/0065-implement-compressed-row-sparse-matrix-csr-format-conversion) |
 | [Implement Early Stopping Based on Validation Loss](https://www.deep-ml.com/problems/135) | easy | 2026-11-18 | [solution](problems/0135-implement-early-stopping-based-on-validation-loss) |
@@ -267,6 +268,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Tiling Offset Strategy Comparison](https://www.deep-ml.com/problems/605) | medium | 2026-11-28 | [solution](problems/0605-tiling-offset-strategy-comparison) |
 | [Variance Inflation Factors](https://www.deep-ml.com/problems/1364) | medium | 2026-12-01 | [solution](problems/1364-variance-inflation-factors) |
 | [Vectorized K-Means with Broadcasting](https://www.deep-ml.com/problems/1465) | medium | 2026-11-16 | [solution](problems/1465-vectorized-k-means-with-broadcasting) |
+| [Word2Vec Skip-Gram with Negative Sampling](https://www.deep-ml.com/problems/1398) | medium | 2026-12-10 | [solution](problems/1398-word2vec-skip-gram-with-negative-sampling) |
 | [Build a Transformer Encoder Layer](https://www.deep-ml.com/problems/491) | hard | 2026-11-22 | [solution](problems/0491-build-a-transformer-encoder-layer) |
 | [Causal and Padding Masks with scaled_dot_product_attention](https://www.deep-ml.com/problems/1346) | hard | 2026-12-05 | [solution](problems/1346-causal-and-padding-masks-with-scaled-dot-product-attention) |
 | [Coefficient Standard Errors, t-Statistics and p-Values](https://www.deep-ml.com/problems/1360) | hard | 2026-12-01 | [solution](problems/1360-coefficient-standard-errors-t-statistics-and-p-values) |
@@ -277,6 +279,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Multi-Head Self-Attention](https://www.deep-ml.com/problems/904) | hard | 2026-12-04 | [solution](problems/0904-implement-multi-head-self-attention) |
 | [Implementing a Custom Dense Layer in Python](https://www.deep-ml.com/problems/40) | hard | 2026-11-28 | [solution](problems/0040-implementing-a-custom-dense-layer-in-python) |
 | [Laplace-Approximate Bayesian Logistic Regression: Monte Carlo and Probit Predictives](https://www.deep-ml.com/problems/1809) | hard | 2026-11-26 | [solution](problems/1809-laplace-approximate-bayesian-logistic-regression-monte-carlo-and-probit-predictives) |
+| [Laplacian Positional Encodings](https://www.deep-ml.com/problems/1485) | hard | 2026-12-10 | [solution](problems/1485-laplacian-positional-encodings) |
 | [Leverage, Studentized Residuals and Cook's Distance](https://www.deep-ml.com/problems/1363) | hard | 2026-12-01 | [solution](problems/1363-leverage-studentized-residuals-and-cook-s-distance) |
 | [Pegasos Kernel SVM Implementation](https://www.deep-ml.com/problems/21) | hard | 2026-11-20 | [solution](problems/0021-pegasos-kernel-svm-implementation) |
 | [Poisson Regression by Iteratively Reweighted Least Squares](https://www.deep-ml.com/problems/1365) | hard | 2026-12-02 | [solution](problems/1365-poisson-regression-by-iteratively-reweighted-least-squares) |
@@ -332,6 +335,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Confidence Intervals vs Prediction Intervals](https://www.deep-ml.com/math-problems/77) | medium | 2026-12-01 | [solution](math/0077-confidence-intervals-vs-prediction-intervals) |
 | [Determinants and Trace](https://www.deep-ml.com/math-problems/11) | medium | 2026-12-02 | [solution](math/0011-determinants-and-trace) |
 | [Gradient Bandits as Stochastic Gradient Ascent](https://www.deep-ml.com/math-problems/219) | medium | 2026-12-20 | [solution](math/0219-gradient-bandits-as-stochastic-gradient-ascent) |
+| [GraphEDM: One Loss Behind Every Graph Embedding Method](https://www.deep-ml.com/math-problems/537) | medium | 2026-12-10 | [solution](math/0537-graphedm-one-loss-behind-every-graph-embedding-method) |
 | [Instrumental Variables and the Wald Estimator](https://www.deep-ml.com/math-problems/177) | medium | 2026-11-30 | [solution](math/0177-instrumental-variables-and-the-wald-estimator) |
 | [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-12-02 | [solution](math/0012-inverse-and-rank) |
 | [Label Smoothing](https://www.deep-ml.com/math-problems/233) | medium | 2026-12-06 | [solution](math/0233-label-smoothing) |
@@ -348,6 +352,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Multivariate Calculus](https://www.deep-ml.com/math-problems/2) | medium | 2026-12-02 | [solution](math/0002-multivariate-calculus) |
 | [Naive Bayes and the Conditional Independence Assumption](https://www.deep-ml.com/math-problems/106) | medium | 2026-12-02 | [solution](math/0106-naive-bayes-and-the-conditional-independence-assumption) |
 | [Orthogonality and Projections](https://www.deep-ml.com/math-problems/14) | medium | 2026-12-03 | [solution](math/0014-orthogonality-and-projections) |
+| [Poincare Distance: Why Trees Fit in Hyperbolic Space](https://www.deep-ml.com/math-problems/538) | medium | 2026-12-10 | [solution](math/0538-poincare-distance-why-trees-fit-in-hyperbolic-space) |
 | [Poisson Regression and the GLM Link Function](https://www.deep-ml.com/math-problems/92) | medium | 2026-12-02 | [solution](math/0092-poisson-regression-and-the-glm-link-function) |
 | [Qualitative Predictors, Dummy Coding and Interactions](https://www.deep-ml.com/math-problems/105) | medium | 2026-12-01 | [solution](math/0105-qualitative-predictors-dummy-coding-and-interactions) |
 | [RSE, $R^2$, and the F-Statistic for Overall Significance](https://www.deep-ml.com/math-problems/76) | medium | 2026-12-01 | [solution](math/0076-rse-r-2-and-the-f-statistic-for-overall-significance) |
@@ -357,6 +362,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-12-22 | [solution](math/0013-solving-linear-systems) |
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-12-03 | [solution](math/0027-statistical-inference) |
 | [The Bootstrap: a Standard Error Without a Formula](https://www.deep-ml.com/math-problems/81) | medium | 2026-12-02 | [solution](math/0081-the-bootstrap-a-standard-error-without-a-formula) |
+| [The Graph Laplacian, Its Eigenvectors and Spectral Clustering](https://www.deep-ml.com/math-problems/189) | medium | 2026-12-10 | [solution](math/0189-the-graph-laplacian-its-eigenvectors-and-spectral-clustering) |
 | [The Policy Improvement Theorem](https://www.deep-ml.com/math-problems/221) | medium | 2026-12-23 | [solution](math/0221-the-policy-improvement-theorem) |
 | [Thompson Sampling: Beta-Bernoulli Posteriors and Exploration by Sampling](https://www.deep-ml.com/math-problems/183) | medium | 2026-12-21 | [solution](math/0183-thompson-sampling-beta-bernoulli-posteriors-and-exploration-by-sampling) |
 | [Training Error, Test Error and the Bayes Rate](https://www.deep-ml.com/math-problems/104) | medium | 2026-11-30 | [solution](math/0104-training-error-test-error-and-the-bayes-rate) |
@@ -364,7 +370,10 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-09-24 | [solution](math/0008-vector-norms-and-linear-independence) |
 | [Why Attention Needs Position: Permutation Equivariance and What the Causal Mask Adds](https://www.deep-ml.com/math-problems/663) | medium | 2026-12-06 | [solution](math/0663-why-attention-needs-position-permutation-equivariance-and-what-the-causal-mask-adds) |
 | [Why Scale by sqrt(d_k)](https://www.deep-ml.com/math-problems/230) | medium | 2026-12-04 | [solution](math/0230-why-scale-by-sqrt-d-k) |
+| [Word Vectors from Counts: PPMI, SVD, GloVe and Analogies](https://www.deep-ml.com/math-problems/524) | medium | 2026-12-10 | [solution](math/0524-word-vectors-from-counts-ppmi-svd-glove-and-analogies) |
+| [Word2Vec Negative Sampling Objective](https://www.deep-ml.com/math-problems/147) | medium | 2026-12-10 | [solution](math/0147-word2vec-negative-sampling-objective) |
 | [Bayesian Methods](https://www.deep-ml.com/math-problems/28) | hard | 2026-12-20 | [solution](math/0028-bayesian-methods) |
+| [DeepWalk Is Implicit Matrix Factorization](https://www.deep-ml.com/math-problems/539) | hard | 2026-12-10 | [solution](math/0539-deepwalk-is-implicit-matrix-factorization) |
 | [Eigendecomposition and SVD](https://www.deep-ml.com/math-problems/16) | hard | 2026-12-09 | [solution](math/0016-eigendecomposition-and-svd) |
 | [Interpolation and Double Descent](https://www.deep-ml.com/math-problems/118) | hard | 2026-12-01 | [solution](math/0118-interpolation-and-double-descent) |
 | [Maximum Likelihood and MAP](https://www.deep-ml.com/math-problems/26) | hard | 2026-12-03 | [solution](math/0026-maximum-likelihood-and-map) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:10:44.918Z",
+  "generated_at": "2026-12-25T08:10:47.334Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -4427,6 +4427,111 @@
       "path": "math/0190-message-passing-as-a-framework-permutation-equivariance-and-invariance",
       "first_solved_at": "2026-12-09T13:56:45.552Z",
       "last_pushed_at": "2026-12-09T13:56:45.552Z"
+    },
+    "math:537": {
+      "kind": "math",
+      "id": "537",
+      "title": "GraphEDM: One Loss Behind Every Graph Embedding Method",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/537",
+      "path": "math/0537-graphedm-one-loss-behind-every-graph-embedding-method",
+      "first_solved_at": "2026-12-10T02:02:11.624Z",
+      "last_pushed_at": "2026-12-10T02:02:11.624Z"
+    },
+    "math:538": {
+      "kind": "math",
+      "id": "538",
+      "title": "Poincare Distance: Why Trees Fit in Hyperbolic Space",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/538",
+      "path": "math/0538-poincare-distance-why-trees-fit-in-hyperbolic-space",
+      "first_solved_at": "2026-12-10T02:23:53.165Z",
+      "last_pushed_at": "2026-12-10T02:23:53.165Z"
+    },
+    "math:524": {
+      "kind": "math",
+      "id": "524",
+      "title": "Word Vectors from Counts: PPMI, SVD, GloVe and Analogies",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/524",
+      "path": "math/0524-word-vectors-from-counts-ppmi-svd-glove-and-analogies",
+      "first_solved_at": "2026-12-10T07:28:49.926Z",
+      "last_pushed_at": "2026-12-10T07:28:49.926Z"
+    },
+    "math:147": {
+      "kind": "math",
+      "id": "147",
+      "title": "Word2Vec Negative Sampling Objective",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/147",
+      "path": "math/0147-word2vec-negative-sampling-objective",
+      "first_solved_at": "2026-12-10T07:50:27.867Z",
+      "last_pushed_at": "2026-12-10T07:50:27.867Z"
+    },
+    "math:539": {
+      "kind": "math",
+      "id": "539",
+      "title": "DeepWalk Is Implicit Matrix Factorization",
+      "difficulty": "hard",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/539",
+      "path": "math/0539-deepwalk-is-implicit-matrix-factorization",
+      "first_solved_at": "2026-12-10T08:20:13.868Z",
+      "last_pushed_at": "2026-12-10T08:20:13.868Z"
+    },
+    "math:189": {
+      "kind": "math",
+      "id": "189",
+      "title": "The Graph Laplacian, Its Eigenvectors and Spectral Clustering",
+      "difficulty": "medium",
+      "category": "Graph Neural Networks",
+      "url": "https://www.deep-ml.com/math-problems/189",
+      "path": "math/0189-the-graph-laplacian-its-eigenvectors-and-spectral-clustering",
+      "first_solved_at": "2026-12-10T09:41:38.609Z",
+      "last_pushed_at": "2026-12-10T09:41:38.609Z"
+    },
+    "problem:1485": {
+      "kind": "problem",
+      "id": "1485",
+      "title": "Laplacian Positional Encodings",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1485",
+      "path": "problems/1485-laplacian-positional-encodings",
+      "first_solved_at": "2026-12-10T10:19:28.690Z",
+      "last_pushed_at": "2026-12-10T10:19:28.690Z",
+      "language": "python",
+      "lines": 41
+    },
+    "problem:263": {
+      "kind": "problem",
+      "id": "263",
+      "title": "Implement Binary Cross-Entropy Loss",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/263",
+      "path": "problems/0263-implement-binary-cross-entropy-loss",
+      "first_solved_at": "2026-12-10T13:50:23.975Z",
+      "last_pushed_at": "2026-12-10T13:50:23.975Z",
+      "language": "python",
+      "lines": 23
+    },
+    "problem:1398": {
+      "kind": "problem",
+      "id": "1398",
+      "title": "Word2Vec Skip-Gram with Negative Sampling",
+      "difficulty": "medium",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/1398",
+      "path": "problems/1398-word2vec-skip-gram-with-negative-sampling",
+      "first_solved_at": "2026-12-10T14:17:20.849Z",
+      "last_pushed_at": "2026-12-10T14:17:20.849Z",
+      "language": "python",
+      "lines": 41
     }
   }
 }
