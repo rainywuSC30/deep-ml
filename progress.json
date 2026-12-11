@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:10:47.334Z",
+  "generated_at": "2026-12-25T08:10:49.589Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -4532,6 +4532,141 @@
       "last_pushed_at": "2026-12-10T14:17:20.849Z",
       "language": "python",
       "lines": 41
+    },
+    "problem:1482": {
+      "kind": "problem",
+      "id": "1482",
+      "title": "DeepWalk and node2vec: Biased Random Walks for Node Embeddings",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1482",
+      "path": "problems/1482-deepwalk-and-node2vec-biased-random-walks-for-node-embeddings",
+      "first_solved_at": "2026-12-11T02:22:07.393Z",
+      "last_pushed_at": "2026-12-11T02:22:07.393Z",
+      "language": "python",
+      "lines": 59
+    },
+    "math:960": {
+      "kind": "math",
+      "id": "960",
+      "title": "Matrix Norms from Singular Values and the Eckart-Young Error",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/960",
+      "path": "math/0960-matrix-norms-from-singular-values-and-the-eckart-young-error",
+      "first_solved_at": "2026-12-11T02:46:19.770Z",
+      "last_pushed_at": "2026-12-11T02:46:19.770Z"
+    },
+    "problem:872": {
+      "kind": "problem",
+      "id": "872",
+      "title": "Truncated SVD Rank-r Approximation of Weight Updates",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/872",
+      "path": "problems/0872-truncated-svd-rank-r-approximation-of-weight-updates",
+      "first_solved_at": "2026-12-11T03:06:07.807Z",
+      "last_pushed_at": "2026-12-11T03:06:07.807Z",
+      "language": "python",
+      "lines": 15
+    },
+    "problem:1902": {
+      "kind": "problem",
+      "id": "1902",
+      "title": "Proximity Matrices and Their Low-Rank Factorizations: Common Neighbours, Adamic-Adar, Katz and GraRep",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1902",
+      "path": "problems/1902-proximity-matrices-and-their-low-rank-factorizations-common-neighbours-adamic-adar-katz-and-grarep",
+      "first_solved_at": "2026-12-11T04:30:01.458Z",
+      "last_pushed_at": "2026-12-11T04:30:01.458Z",
+      "language": "python",
+      "lines": 38
+    },
+    "math:5": {
+      "kind": "math",
+      "id": "5",
+      "title": "Gradient Descent Updates",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/5",
+      "path": "math/0005-gradient-descent-updates",
+      "first_solved_at": "2026-12-11T04:36:09.996Z",
+      "last_pushed_at": "2026-12-11T04:36:09.996Z"
+    },
+    "problem:1903": {
+      "kind": "problem",
+      "id": "1903",
+      "title": "Poincare Embeddings: Distance, Riemannian Gradient and Projection",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1903",
+      "path": "problems/1903-poincare-embeddings-distance-riemannian-gradient-and-projection",
+      "first_solved_at": "2026-12-11T07:53:38.816Z",
+      "last_pushed_at": "2026-12-11T07:53:38.816Z",
+      "language": "python",
+      "lines": 33
+    },
+    "math:155": {
+      "kind": "math",
+      "id": "155",
+      "title": "The Fourier Transform and the Convolution Theorem",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/155",
+      "path": "math/0155-the-fourier-transform-and-the-convolution-theorem",
+      "first_solved_at": "2026-12-11T08:29:49.190Z",
+      "last_pushed_at": "2026-12-11T08:29:49.190Z"
+    },
+    "math:193": {
+      "kind": "math",
+      "id": "193",
+      "title": "Spectral Graph Convolution and Chebyshev Filters",
+      "difficulty": "hard",
+      "category": "Graph Neural Networks",
+      "url": "https://www.deep-ml.com/math-problems/193",
+      "path": "math/0193-spectral-graph-convolution-and-chebyshev-filters",
+      "first_solved_at": "2026-12-11T08:54:06.107Z",
+      "last_pushed_at": "2026-12-11T08:54:06.107Z"
+    },
+    "problem:1269": {
+      "kind": "problem",
+      "id": "1269",
+      "title": "Tensor Puzzle: Sum a Vector with a Dot Product",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1269",
+      "path": "problems/1269-tensor-puzzle-sum-a-vector-with-a-dot-product",
+      "first_solved_at": "2026-12-11T10:39:18.847Z",
+      "last_pushed_at": "2026-12-11T10:39:18.847Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:1283": {
+      "kind": "problem",
+      "id": "1283",
+      "title": "Tensor Puzzle: Scatter-Add into Bins",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1283",
+      "path": "problems/1283-tensor-puzzle-scatter-add-into-bins",
+      "first_solved_at": "2026-12-11T10:43:55.972Z",
+      "last_pushed_at": "2026-12-11T10:43:55.972Z",
+      "language": "python",
+      "lines": 8
+    },
+    "problem:1474": {
+      "kind": "problem",
+      "id": "1474",
+      "title": "Neighborhood Aggregation and the k-Hop Receptive Field",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1474",
+      "path": "problems/1474-neighborhood-aggregation-and-the-k-hop-receptive-field",
+      "first_solved_at": "2026-12-11T13:17:14.353Z",
+      "last_pushed_at": "2026-12-11T13:17:14.353Z",
+      "language": "python",
+      "lines": 38
     }
   }
 }

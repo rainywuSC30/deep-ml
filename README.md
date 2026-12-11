@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**360** solved · 278 problems · 4 labs · 74 math · 4 intuition
+**371** solved · 285 problems · 4 labs · 78 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -101,6 +101,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2025-08-16 | [solution](problems/0001-matrix-vector-dot-product) |
 | [Measure Disorder in Apple Colors](https://www.deep-ml.com/problems/108) | easy | 2026-11-18 | [solution](problems/0108-measure-disorder-in-apple-colors) |
 | [Min-Max Scaling of Feature Values](https://www.deep-ml.com/problems/112) | easy | 2026-11-18 | [solution](problems/0112-min-max-scaling-of-feature-values) |
+| [Neighborhood Aggregation and the k-Hop Receptive Field](https://www.deep-ml.com/problems/1474) | easy | 2026-12-11 | [solution](problems/1474-neighborhood-aggregation-and-the-k-hop-receptive-field) |
 | [Nesterov Accelerated Gradient Optimizer](https://www.deep-ml.com/problems/150) | easy | 2026-11-17 | [solution](problems/0150-nesterov-accelerated-gradient-optimizer) |
 | [One-Hot Encoding of Nominal Values](https://www.deep-ml.com/problems/34) | easy | 2026-11-17 | [solution](problems/0034-one-hot-encoding-of-nominal-values) |
 | [Optimal Policy Extraction from Q-Values](https://www.deep-ml.com/problems/466) | easy | 2026-12-22 | [solution](problems/0466-optimal-policy-extraction-from-q-values) |
@@ -126,6 +127,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Tensor Puzzle: Ones Vector from First Principles](https://www.deep-ml.com/problems/1268) | easy | 2026-12-04 | [solution](problems/1268-tensor-puzzle-ones-vector-from-first-principles) |
 | [Tensor Puzzle: Outer Product via Broadcasting](https://www.deep-ml.com/problems/1270) | easy | 2026-12-04 | [solution](problems/1270-tensor-puzzle-outer-product-via-broadcasting) |
 | [Tensor Puzzle: Repeat a Vector as Rows](https://www.deep-ml.com/problems/1287) | easy | 2026-12-04 | [solution](problems/1287-tensor-puzzle-repeat-a-vector-as-rows) |
+| [Tensor Puzzle: Sum a Vector with a Dot Product](https://www.deep-ml.com/problems/1269) | easy | 2026-12-11 | [solution](problems/1269-tensor-puzzle-sum-a-vector-with-a-dot-product) |
 | [Tensor Puzzle: Upper-Triangular Ones Matrix](https://www.deep-ml.com/problems/1273) | easy | 2026-12-04 | [solution](problems/1273-tensor-puzzle-upper-triangular-ones-matrix) |
 | [Token Embedding Lookup Table](https://www.deep-ml.com/problems/945) | easy | 2026-12-06 | [solution](problems/0945-token-embedding-lookup-table) |
 | [Transformation Matrix from Basis B to C](https://www.deep-ml.com/problems/27) | easy | 2026-11-17 | [solution](problems/0027-transformation-matrix-from-basis-b-to-c) |
@@ -174,6 +176,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [CosineAnnealingLR Learning Rate Scheduler](https://www.deep-ml.com/problems/155) | medium | 2026-11-24 | [solution](problems/0155-cosineannealinglr-learning-rate-scheduler) |
 | [Cross-Validated Prediction with K-Fold Linear Regression](https://www.deep-ml.com/problems/839) | medium | 2026-12-02 | [solution](problems/0839-cross-validated-prediction-with-k-fold-linear-regression) |
 | [Decision Tree Pruning with Cost-Complexity](https://www.deep-ml.com/problems/285) | medium | 2026-11-26 | [solution](problems/0285-decision-tree-pruning-with-cost-complexity) |
+| [DeepWalk and node2vec: Biased Random Walks for Node Embeddings](https://www.deep-ml.com/problems/1482) | medium | 2026-12-11 | [solution](problems/1482-deepwalk-and-node2vec-biased-random-walks-for-node-embeddings) |
 | [Derivative of Cross-Entropy Loss w.r.t. Logits](https://www.deep-ml.com/problems/220) | medium | 2026-11-28 | [solution](problems/0220-derivative-of-cross-entropy-loss-w-r-t-logits) |
 | [Derivative of Softmax](https://www.deep-ml.com/problems/219) | medium | 2026-11-28 | [solution](problems/0219-derivative-of-softmax) |
 | [Divide Dataset Based on Feature Threshold](https://www.deep-ml.com/problems/31) | medium | 2026-11-20 | [solution](problems/0031-divide-dataset-based-on-feature-threshold) |
@@ -256,6 +259,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Pooled Mean and Pooled Standard Deviation from Summary Stats](https://www.deep-ml.com/problems/1244) | medium | 2026-11-16 | [solution](problems/1244-pooled-mean-and-pooled-standard-deviation-from-summary-stats) |
 | [Pre-Norm vs Post-Norm Transformer Block](https://www.deep-ml.com/problems/408) | medium | 2026-12-05 | [solution](problems/0408-pre-norm-vs-post-norm-transformer-block) |
 | [Principal Component Analysis (PCA) Implementation](https://www.deep-ml.com/problems/19) | medium | 2026-11-20 | [solution](problems/0019-principal-component-analysis-pca-implementation) |
+| [Proximity Matrices and Their Low-Rank Factorizations: Common Neighbours, Adamic-Adar, Katz and GraRep](https://www.deep-ml.com/problems/1902) | medium | 2026-12-11 | [solution](problems/1902-proximity-matrices-and-their-low-rank-factorizations-common-neighbours-adamic-adar-katz-and-grarep) |
 | [Quadratic Discriminant Analysis (QDA) Classifier](https://www.deep-ml.com/problems/799) | medium | 2026-12-02 | [solution](problems/0799-quadratic-discriminant-analysis-qda-classifier) |
 | [Quotient Rule for Derivatives](https://www.deep-ml.com/problems/312) | medium | 2026-11-28 | [solution](problems/0312-quotient-rule-for-derivatives) |
 | [RSE, R-Squared and the F-Statistic](https://www.deep-ml.com/problems/1361) | medium | 2026-12-01 | [solution](problems/1361-rse-r-squared-and-the-f-statistic) |
@@ -265,7 +269,9 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Single Neuron with Backpropagation](https://www.deep-ml.com/problems/25) | medium | 2026-11-28 | [solution](problems/0025-single-neuron-with-backpropagation) |
 | [Solve Linear Equations using Jacobi Method](https://www.deep-ml.com/problems/11) | medium | 2025-09-01 | [solution](problems/0011-solve-linear-equations-using-jacobi-method) |
 | [Tensor Puzzle: Bincount by Scatter-Add](https://www.deep-ml.com/problems/1282) | medium | 2026-11-25 | [solution](problems/1282-tensor-puzzle-bincount-by-scatter-add) |
+| [Tensor Puzzle: Scatter-Add into Bins](https://www.deep-ml.com/problems/1283) | medium | 2026-12-11 | [solution](problems/1283-tensor-puzzle-scatter-add-into-bins) |
 | [Tiling Offset Strategy Comparison](https://www.deep-ml.com/problems/605) | medium | 2026-11-28 | [solution](problems/0605-tiling-offset-strategy-comparison) |
+| [Truncated SVD Rank-r Approximation of Weight Updates](https://www.deep-ml.com/problems/872) | medium | 2026-12-11 | [solution](problems/0872-truncated-svd-rank-r-approximation-of-weight-updates) |
 | [Variance Inflation Factors](https://www.deep-ml.com/problems/1364) | medium | 2026-12-01 | [solution](problems/1364-variance-inflation-factors) |
 | [Vectorized K-Means with Broadcasting](https://www.deep-ml.com/problems/1465) | medium | 2026-11-16 | [solution](problems/1465-vectorized-k-means-with-broadcasting) |
 | [Word2Vec Skip-Gram with Negative Sampling](https://www.deep-ml.com/problems/1398) | medium | 2026-12-10 | [solution](problems/1398-word2vec-skip-gram-with-negative-sampling) |
@@ -282,6 +288,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Laplacian Positional Encodings](https://www.deep-ml.com/problems/1485) | hard | 2026-12-10 | [solution](problems/1485-laplacian-positional-encodings) |
 | [Leverage, Studentized Residuals and Cook's Distance](https://www.deep-ml.com/problems/1363) | hard | 2026-12-01 | [solution](problems/1363-leverage-studentized-residuals-and-cook-s-distance) |
 | [Pegasos Kernel SVM Implementation](https://www.deep-ml.com/problems/21) | hard | 2026-11-20 | [solution](problems/0021-pegasos-kernel-svm-implementation) |
+| [Poincare Embeddings: Distance, Riemannian Gradient and Projection](https://www.deep-ml.com/problems/1903) | hard | 2026-12-11 | [solution](problems/1903-poincare-embeddings-distance-riemannian-gradient-and-projection) |
 | [Poisson Regression by Iteratively Reweighted Least Squares](https://www.deep-ml.com/problems/1365) | hard | 2026-12-02 | [solution](problems/1365-poisson-regression-by-iteratively-reweighted-least-squares) |
 | [Policy Iteration for Markov Decision Processes](https://www.deep-ml.com/problems/467) | hard | 2026-12-24 | [solution](problems/0467-policy-iteration-for-markov-decision-processes) |
 | [Policy Iteration on Jack's Car Rental](https://www.deep-ml.com/problems/546) | hard | 2026-12-25 | [solution](problems/0546-policy-iteration-on-jack-s-car-rental) |
@@ -311,6 +318,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Descriptive Statistics](https://www.deep-ml.com/math-problems/18) | easy | 2026-12-02 | [solution](math/0018-descriptive-statistics) |
 | [Discounted Return and the Geometric Series](https://www.deep-ml.com/math-problems/54) | easy | 2026-12-21 | [solution](math/0054-discounted-return-and-the-geometric-series) |
 | [Expectation and Variance Algebra](https://www.deep-ml.com/math-problems/33) | easy | 2026-12-02 | [solution](math/0033-expectation-and-variance-algebra) |
+| [Gradient Descent Updates](https://www.deep-ml.com/math-problems/5) | easy | 2026-12-11 | [solution](math/0005-gradient-descent-updates) |
 | [Greedy Decoding versus Beam Search: the Worked Example](https://www.deep-ml.com/math-problems/483) | easy | 2026-12-06 | [solution](math/0483-greedy-decoding-versus-beam-search-the-worked-example) |
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-09-24 | [solution](math/0009-matrix-basics) |
 | [Model Selection: CV, AIC, and BIC](https://www.deep-ml.com/math-problems/43) | easy | 2026-12-03 | [solution](math/0043-model-selection-cv-aic-and-bic) |
@@ -346,6 +354,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Logistic Regression as Maximum Likelihood](https://www.deep-ml.com/math-problems/40) | medium | 2026-12-02 | [solution](math/0040-logistic-regression-as-maximum-likelihood) |
 | [LOOCV vs $k$-Fold: the Bias-Variance of $k$](https://www.deep-ml.com/math-problems/80) | medium | 2026-12-02 | [solution](math/0080-loocv-vs-k-fold-the-bias-variance-of-k) |
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-09-24 | [solution](math/0010-matrix-multiplication) |
+| [Matrix Norms from Singular Values and the Eckart-Young Error](https://www.deep-ml.com/math-problems/960) | medium | 2026-12-11 | [solution](math/0960-matrix-norms-from-singular-values-and-the-eckart-young-error) |
 | [Message Passing as a Framework: Permutation Equivariance and Invariance](https://www.deep-ml.com/math-problems/190) | medium | 2026-12-09 | [solution](math/0190-message-passing-as-a-framework-permutation-equivariance-and-invariance) |
 | [Multi-Head Attention: Parameters and FLOPs per Layer](https://www.deep-ml.com/math-problems/231) | medium | 2026-12-06 | [solution](math/0231-multi-head-attention-parameters-and-flops-per-layer) |
 | [Multicollinearity and the Variance Inflation Factor](https://www.deep-ml.com/math-problems/79) | medium | 2026-12-01 | [solution](math/0079-multicollinearity-and-the-variance-inflation-factor) |
@@ -362,6 +371,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-12-22 | [solution](math/0013-solving-linear-systems) |
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-12-03 | [solution](math/0027-statistical-inference) |
 | [The Bootstrap: a Standard Error Without a Formula](https://www.deep-ml.com/math-problems/81) | medium | 2026-12-02 | [solution](math/0081-the-bootstrap-a-standard-error-without-a-formula) |
+| [The Fourier Transform and the Convolution Theorem](https://www.deep-ml.com/math-problems/155) | medium | 2026-12-11 | [solution](math/0155-the-fourier-transform-and-the-convolution-theorem) |
 | [The Graph Laplacian, Its Eigenvectors and Spectral Clustering](https://www.deep-ml.com/math-problems/189) | medium | 2026-12-10 | [solution](math/0189-the-graph-laplacian-its-eigenvectors-and-spectral-clustering) |
 | [The Policy Improvement Theorem](https://www.deep-ml.com/math-problems/221) | medium | 2026-12-23 | [solution](math/0221-the-policy-improvement-theorem) |
 | [Thompson Sampling: Beta-Bernoulli Posteriors and Exploration by Sampling](https://www.deep-ml.com/math-problems/183) | medium | 2026-12-21 | [solution](math/0183-thompson-sampling-beta-bernoulli-posteriors-and-exploration-by-sampling) |
@@ -378,6 +388,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Interpolation and Double Descent](https://www.deep-ml.com/math-problems/118) | hard | 2026-12-01 | [solution](math/0118-interpolation-and-double-descent) |
 | [Maximum Likelihood and MAP](https://www.deep-ml.com/math-problems/26) | hard | 2026-12-03 | [solution](math/0026-maximum-likelihood-and-map) |
 | [Ridge vs Lasso: Constraint Geometry and Soft-Thresholding](https://www.deep-ml.com/math-problems/94) | hard | 2026-12-03 | [solution](math/0094-ridge-vs-lasso-constraint-geometry-and-soft-thresholding) |
+| [Spectral Graph Convolution and Chebyshev Filters](https://www.deep-ml.com/math-problems/193) | hard | 2026-12-11 | [solution](math/0193-spectral-graph-convolution-and-chebyshev-filters) |
 
 ## Intuition
 
