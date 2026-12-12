@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**371** solved · 285 problems · 4 labs · 78 math · 4 intuition
+**378** solved · 290 problems · 4 labs · 80 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Add a Bias Vector to a Batch via Broadcasting](https://www.deep-ml.com/problems/882) | easy | 2026-12-12 | [solution](problems/0882-add-a-bias-vector-to-a-batch-via-broadcasting) |
 | [Apply Dropout to Attention Weights](https://www.deep-ml.com/problems/956) | easy | 2026-12-06 | [solution](problems/0956-apply-dropout-to-attention-weights) |
 | [Batch Iterator for Dataset](https://www.deep-ml.com/problems/30) | easy | 2026-11-17 | [solution](problems/0030-batch-iterator-for-dataset) |
 | [Bhattacharyya Distance Between Two Distributions](https://www.deep-ml.com/problems/120) | easy | 2026-11-18 | [solution](problems/0120-bhattacharyya-distance-between-two-distributions) |
@@ -63,6 +64,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gradient of a Square with Autograd](https://www.deep-ml.com/problems/1222) | easy | 2026-12-03 | [solution](problems/1222-gradient-of-a-square-with-autograd) |
 | [Graph Representations: Edge Lists, CSR and the Normalized Adjacency](https://www.deep-ml.com/problems/1472) | easy | 2026-12-09 | [solution](problems/1472-graph-representations-edge-lists-csr-and-the-normalized-adjacency) |
 | [Grayscale Image Contrast Calculator](https://www.deep-ml.com/problems/82) | easy | 2026-11-18 | [solution](problems/0082-grayscale-image-contrast-calculator) |
+| [Implement a Linear Layer Forward Pass with Matrix Multiplication](https://www.deep-ml.com/problems/883) | easy | 2026-12-12 | [solution](problems/0883-implement-a-linear-layer-forward-pass-with-matrix-multiplication) |
 | [Implement a Simple Residual Block with Shortcut Connection](https://www.deep-ml.com/problems/113) | easy | 2026-12-05 | [solution](problems/0113-implement-a-simple-residual-block-with-shortcut-connection) |
 | [Implement Binary Cross-Entropy Loss](https://www.deep-ml.com/problems/263) | easy | 2026-12-10 | [solution](problems/0263-implement-binary-cross-entropy-loss) |
 | [Implement Compressed Column Sparse Matrix Format (CSC)](https://www.deep-ml.com/problems/67) | easy | 2026-11-17 | [solution](problems/0067-implement-compressed-column-sparse-matrix-format-csc) |
@@ -211,6 +213,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Entropy-based Split Selection](https://www.deep-ml.com/problems/284) | medium | 2026-11-25 | [solution](problems/0284-implement-entropy-based-split-selection) |
 | [Implement Focal Loss for Imbalanced Classification](https://www.deep-ml.com/problems/255) | medium | 2026-11-24 | [solution](problems/0255-implement-focal-loss-for-imbalanced-classification) |
 | [Implement Gradient Descent Variants with MSE Loss](https://www.deep-ml.com/problems/47) | medium | 2026-11-21 | [solution](problems/0047-implement-gradient-descent-variants-with-mse-loss) |
+| [Implement Graph Convolution Network (GCN) Layer](https://www.deep-ml.com/problems/453) | medium | 2026-12-12 | [solution](problems/0453-implement-graph-convolution-network-gcn-layer) |
 | [Implement Grid Search](https://www.deep-ml.com/problems/288) | medium | 2026-11-25 | [solution](problems/0288-implement-grid-search) |
 | [Implement K-Fold Cross-Validation](https://www.deep-ml.com/problems/18) | medium | 2026-11-20 | [solution](problems/0018-implement-k-fold-cross-validation) |
 | [Implement K-Means++ Initialization](https://www.deep-ml.com/problems/362) | medium | 2026-11-15 | [solution](problems/0362-implement-k-means-initialization) |
@@ -242,6 +245,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Markov Decision Process Simulator](https://www.deep-ml.com/problems/510) | medium | 2026-12-21 | [solution](problems/0510-markov-decision-process-simulator) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2025-09-01 | [solution](problems/0009-matrix-times-matrix) |
 | [Matrix Transformation ](https://www.deep-ml.com/problems/7) | medium | 2025-09-01 | [solution](problems/0007-matrix-transformation) |
+| [Message Passing with Edge Features and Scatter Aggregation](https://www.deep-ml.com/problems/1478) | medium | 2026-12-12 | [solution](problems/1478-message-passing-with-edge-features-and-scatter-aggregation) |
 | [Mixed Precision Training](https://www.deep-ml.com/problems/160) | medium | 2026-11-24 | [solution](problems/0160-mixed-precision-training) |
 | [Monte Carlo Estimate of Expected Value in a Bidding Game](https://www.deep-ml.com/problems/1146) | medium | 2026-11-27 | [solution](problems/1146-monte-carlo-estimate-of-expected-value-in-a-bidding-game) |
 | [Multi-Head Attention via Head Stacking](https://www.deep-ml.com/problems/958) | medium | 2026-12-04 | [solution](problems/0958-multi-head-attention-via-head-stacking) |
@@ -277,6 +281,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Word2Vec Skip-Gram with Negative Sampling](https://www.deep-ml.com/problems/1398) | medium | 2026-12-10 | [solution](problems/1398-word2vec-skip-gram-with-negative-sampling) |
 | [Build a Transformer Encoder Layer](https://www.deep-ml.com/problems/491) | hard | 2026-11-22 | [solution](problems/0491-build-a-transformer-encoder-layer) |
 | [Causal and Padding Masks with scaled_dot_product_attention](https://www.deep-ml.com/problems/1346) | hard | 2026-12-05 | [solution](problems/1346-causal-and-padding-masks-with-scaled-dot-product-attention) |
+| [Chebyshev Spectral Graph Filters](https://www.deep-ml.com/problems/1484) | hard | 2026-12-12 | [solution](problems/1484-chebyshev-spectral-graph-filters) |
 | [Coefficient Standard Errors, t-Statistics and p-Values](https://www.deep-ml.com/problems/1360) | hard | 2026-12-01 | [solution](problems/1360-coefficient-standard-errors-t-statistics-and-p-values) |
 | [Decision Tree Learning](https://www.deep-ml.com/problems/20) | hard | 2026-11-20 | [solution](problems/0020-decision-tree-learning) |
 | [Implement AdaBoost Fit Method](https://www.deep-ml.com/problems/38) | hard | 2026-11-21 | [solution](problems/0038-implement-adaboost-fit-method) |
@@ -330,8 +335,10 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Standard Error and the Sampling Distribution of an Estimator](https://www.deep-ml.com/math-problems/73) | easy | 2026-12-03 | [solution](math/0073-standard-error-and-the-sampling-distribution-of-an-estimator) |
 | [The Transformer Learning-Rate Schedule](https://www.deep-ml.com/math-problems/234) | easy | 2026-12-06 | [solution](math/0234-the-transformer-learning-rate-schedule) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-09-24 | [solution](math/0007-vector-operations) |
+| [What the Bias Term Buys: Affine Maps, the Bias Gradient and When It Is Redundant](https://www.deep-ml.com/math-problems/277) | easy | 2026-12-12 | [solution](math/0277-what-the-bias-term-buys-affine-maps-the-bias-gradient-and-when-it-is-redundant) |
 | [$C_p$, AIC, BIC, and Adjusted $R^2$](https://www.deep-ml.com/math-problems/93) | medium | 2026-12-03 | [solution](math/0093-c-p-aic-bic-and-adjusted-r-2) |
 | [AUC as the Probability of Ranking a Positive Above a Negative](https://www.deep-ml.com/math-problems/128) | medium | 2026-12-02 | [solution](math/0128-auc-as-the-probability-of-ranking-a-positive-above-a-negative) |
+| [Backpropagation and the Chain Rule](https://www.deep-ml.com/math-problems/4) | medium | 2026-12-12 | [solution](math/0004-backpropagation-and-the-chain-rule) |
 | [Bayes' Theorem](https://www.deep-ml.com/math-problems/20) | medium | 2026-12-02 | [solution](math/0020-bayes-theorem) |
 | [Bellman Expectation for State and Action Values](https://www.deep-ml.com/math-problems/55) | medium | 2026-12-21 | [solution](math/0055-bellman-expectation-for-state-and-action-values) |
 | [Bellman Optimality and the Greedy Policy](https://www.deep-ml.com/math-problems/56) | medium | 2026-12-22 | [solution](math/0056-bellman-optimality-and-the-greedy-policy) |

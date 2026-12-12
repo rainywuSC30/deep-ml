@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:10:49.589Z",
+  "generated_at": "2026-12-25T08:10:51.947Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -4667,6 +4667,93 @@
       "last_pushed_at": "2026-12-11T13:17:14.353Z",
       "language": "python",
       "lines": 38
+    },
+    "problem:1478": {
+      "kind": "problem",
+      "id": "1478",
+      "title": "Message Passing with Edge Features and Scatter Aggregation",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1478",
+      "path": "problems/1478-message-passing-with-edge-features-and-scatter-aggregation",
+      "first_solved_at": "2026-12-12T03:27:14.364Z",
+      "last_pushed_at": "2026-12-12T03:27:14.364Z",
+      "language": "python",
+      "lines": 41
+    },
+    "math:4": {
+      "kind": "math",
+      "id": "4",
+      "title": "Backpropagation and the Chain Rule",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/4",
+      "path": "math/0004-backpropagation-and-the-chain-rule",
+      "first_solved_at": "2026-12-12T03:31:28.537Z",
+      "last_pushed_at": "2026-12-12T03:31:28.537Z"
+    },
+    "problem:883": {
+      "kind": "problem",
+      "id": "883",
+      "title": "Implement a Linear Layer Forward Pass with Matrix Multiplication",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/883",
+      "path": "problems/0883-implement-a-linear-layer-forward-pass-with-matrix-multiplication",
+      "first_solved_at": "2026-12-12T03:36:21.424Z",
+      "last_pushed_at": "2026-12-12T03:36:21.424Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:882": {
+      "kind": "problem",
+      "id": "882",
+      "title": "Add a Bias Vector to a Batch via Broadcasting",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/882",
+      "path": "problems/0882-add-a-bias-vector-to-a-batch-via-broadcasting",
+      "first_solved_at": "2026-12-12T03:38:41.960Z",
+      "last_pushed_at": "2026-12-12T03:38:41.960Z",
+      "language": "python",
+      "lines": 6
+    },
+    "math:277": {
+      "kind": "math",
+      "id": "277",
+      "title": "What the Bias Term Buys: Affine Maps, the Bias Gradient and When It Is Redundant",
+      "difficulty": "easy",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/277",
+      "path": "math/0277-what-the-bias-term-buys-affine-maps-the-bias-gradient-and-when-it-is-redundant",
+      "first_solved_at": "2026-12-12T03:47:50.176Z",
+      "last_pushed_at": "2026-12-12T03:47:50.176Z"
+    },
+    "problem:453": {
+      "kind": "problem",
+      "id": "453",
+      "title": "Implement Graph Convolution Network (GCN) Layer",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/453",
+      "path": "problems/0453-implement-graph-convolution-network-gcn-layer",
+      "first_solved_at": "2026-12-12T04:04:52.375Z",
+      "last_pushed_at": "2026-12-12T04:04:52.375Z",
+      "language": "python",
+      "lines": 18
+    },
+    "problem:1484": {
+      "kind": "problem",
+      "id": "1484",
+      "title": "Chebyshev Spectral Graph Filters",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1484",
+      "path": "problems/1484-chebyshev-spectral-graph-filters",
+      "first_solved_at": "2026-12-12T12:24:44.531Z",
+      "last_pushed_at": "2026-12-12T12:24:44.531Z",
+      "language": "python",
+      "lines": 70
     }
   }
 }
