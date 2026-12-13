@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**378** solved · 290 problems · 4 labs · 80 math · 4 intuition
+**387** solved · 295 problems · 4 labs · 84 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -150,6 +150,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Bernoulli Naive Bayes Classifier](https://www.deep-ml.com/problems/140) | medium | 2026-11-22 | [solution](problems/0140-bernoulli-naive-bayes-classifier) |
 | [Beta Distribution PDF and Statistics](https://www.deep-ml.com/problems/339) | medium | 2026-11-27 | [solution](problems/0339-beta-distribution-pdf-and-statistics) |
 | [Bias-Variance Decomposition from Bootstrap](https://www.deep-ml.com/problems/804) | medium | 2026-12-01 | [solution](problems/0804-bias-variance-decomposition-from-bootstrap) |
+| [Binary Cross-Entropy from Logits](https://www.deep-ml.com/problems/1229) | medium | 2026-12-13 | [solution](problems/1229-binary-cross-entropy-from-logits) |
 | [Binomial Distribution Probability](https://www.deep-ml.com/problems/79) | medium | 2026-11-27 | [solution](problems/0079-binomial-distribution-probability) |
 | [Birthday Problem Probability](https://www.deep-ml.com/problems/246) | medium | 2026-11-27 | [solution](problems/0246-birthday-problem-probability) |
 | [BLEU Score for Text Generation](https://www.deep-ml.com/problems/321) | medium | 2026-12-07 | [solution](problems/0321-bleu-score-for-text-generation) |
@@ -178,6 +179,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [CosineAnnealingLR Learning Rate Scheduler](https://www.deep-ml.com/problems/155) | medium | 2026-11-24 | [solution](problems/0155-cosineannealinglr-learning-rate-scheduler) |
 | [Cross-Validated Prediction with K-Fold Linear Regression](https://www.deep-ml.com/problems/839) | medium | 2026-12-02 | [solution](problems/0839-cross-validated-prediction-with-k-fold-linear-regression) |
 | [Decision Tree Pruning with Cost-Complexity](https://www.deep-ml.com/problems/285) | medium | 2026-11-26 | [solution](problems/0285-decision-tree-pruning-with-cost-complexity) |
+| [Deep Graph Infomax: Corruption, Readout and Discriminator Loss](https://www.deep-ml.com/problems/1904) | medium | 2026-12-13 | [solution](problems/1904-deep-graph-infomax-corruption-readout-and-discriminator-loss) |
 | [DeepWalk and node2vec: Biased Random Walks for Node Embeddings](https://www.deep-ml.com/problems/1482) | medium | 2026-12-11 | [solution](problems/1482-deepwalk-and-node2vec-biased-random-walks-for-node-embeddings) |
 | [Derivative of Cross-Entropy Loss w.r.t. Logits](https://www.deep-ml.com/problems/220) | medium | 2026-11-28 | [solution](problems/0220-derivative-of-cross-entropy-loss-w-r-t-logits) |
 | [Derivative of Softmax](https://www.deep-ml.com/problems/219) | medium | 2026-11-28 | [solution](problems/0219-derivative-of-softmax) |
@@ -198,6 +200,9 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Generate Sorted Polynomial Features](https://www.deep-ml.com/problems/32) | medium | 2026-11-20 | [solution](problems/0032-generate-sorted-polynomial-features) |
 | [Gradient Bandit Action Selection](https://www.deep-ml.com/problems/163) | medium | 2026-12-20 | [solution](problems/0163-gradient-bandit-action-selection) |
 | [Gradient of a Weighted Sum of Squares](https://www.deep-ml.com/problems/1223) | medium | 2026-12-03 | [solution](problems/1223-gradient-of-a-weighted-sum-of-squares) |
+| [Graph Attention Layer with Masked Softmax](https://www.deep-ml.com/problems/1476) | medium | 2026-12-13 | [solution](problems/1476-graph-attention-layer-with-masked-softmax) |
+| [Graph Auto-Encoder: GCN Encoder, Inner-Product Decoder and Reconstruction BCE](https://www.deep-ml.com/problems/1901) | medium | 2026-12-13 | [solution](problems/1901-graph-auto-encoder-gcn-encoder-inner-product-decoder-and-reconstruction-bce) |
+| [GraphSAGE: Mean and Pool Aggregators with Neighbor Sampling](https://www.deep-ml.com/problems/1475) | medium | 2026-12-13 | [solution](problems/1475-graphsage-mean-and-pool-aggregators-with-neighbor-sampling) |
 | [Greedy Policy Improvement](https://www.deep-ml.com/problems/511) | medium | 2026-12-24 | [solution](problems/0511-greedy-policy-improvement) |
 | [Gridworld Policy Evaluation](https://www.deep-ml.com/problems/142) | medium | 2026-12-22 | [solution](problems/0142-gridworld-policy-evaluation) |
 | [Handle Missing Data with Imputation](https://www.deep-ml.com/problems/354) | medium | 2026-11-27 | [solution](problems/0354-handle-missing-data-with-imputation) |
@@ -349,8 +354,11 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Common Distributions II: Normal, Poisson, Exponential](https://www.deep-ml.com/math-problems/22) | medium | 2026-12-02 | [solution](math/0022-common-distributions-ii-normal-poisson-exponential) |
 | [Confidence Intervals vs Prediction Intervals](https://www.deep-ml.com/math-problems/77) | medium | 2026-12-01 | [solution](math/0077-confidence-intervals-vs-prediction-intervals) |
 | [Determinants and Trace](https://www.deep-ml.com/math-problems/11) | medium | 2026-12-02 | [solution](math/0011-determinants-and-trace) |
+| [ELBO Decomposition with Gaussian KL](https://www.deep-ml.com/math-problems/136) | medium | 2026-12-13 | [solution](math/0136-elbo-decomposition-with-gaussian-kl) |
 | [Gradient Bandits as Stochastic Gradient Ascent](https://www.deep-ml.com/math-problems/219) | medium | 2026-12-20 | [solution](math/0219-gradient-bandits-as-stochastic-gradient-ascent) |
+| [Graph Auto-Encoder Losses: Reconstruction BCE, Positive Reweighting and the VGAE KL](https://www.deep-ml.com/math-problems/540) | medium | 2026-12-13 | [solution](math/0540-graph-auto-encoder-losses-reconstruction-bce-positive-reweighting-and-the-vgae-kl) |
 | [GraphEDM: One Loss Behind Every Graph Embedding Method](https://www.deep-ml.com/math-problems/537) | medium | 2026-12-10 | [solution](math/0537-graphedm-one-loss-behind-every-graph-embedding-method) |
+| [Information Theory: Entropy](https://www.deep-ml.com/math-problems/24) | medium | 2026-12-13 | [solution](math/0024-information-theory-entropy) |
 | [Instrumental Variables and the Wald Estimator](https://www.deep-ml.com/math-problems/177) | medium | 2026-11-30 | [solution](math/0177-instrumental-variables-and-the-wald-estimator) |
 | [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-12-02 | [solution](math/0012-inverse-and-rank) |
 | [Label Smoothing](https://www.deep-ml.com/math-problems/233) | medium | 2026-12-06 | [solution](math/0233-label-smoothing) |
@@ -393,6 +401,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [DeepWalk Is Implicit Matrix Factorization](https://www.deep-ml.com/math-problems/539) | hard | 2026-12-10 | [solution](math/0539-deepwalk-is-implicit-matrix-factorization) |
 | [Eigendecomposition and SVD](https://www.deep-ml.com/math-problems/16) | hard | 2026-12-09 | [solution](math/0016-eigendecomposition-and-svd) |
 | [Interpolation and Double Descent](https://www.deep-ml.com/math-problems/118) | hard | 2026-12-01 | [solution](math/0118-interpolation-and-double-descent) |
+| [KL Divergence](https://www.deep-ml.com/math-problems/25) | hard | 2026-12-13 | [solution](math/0025-kl-divergence) |
 | [Maximum Likelihood and MAP](https://www.deep-ml.com/math-problems/26) | hard | 2026-12-03 | [solution](math/0026-maximum-likelihood-and-map) |
 | [Ridge vs Lasso: Constraint Geometry and Soft-Thresholding](https://www.deep-ml.com/math-problems/94) | hard | 2026-12-03 | [solution](math/0094-ridge-vs-lasso-constraint-geometry-and-soft-thresholding) |
 | [Spectral Graph Convolution and Chebyshev Filters](https://www.deep-ml.com/math-problems/193) | hard | 2026-12-11 | [solution](math/0193-spectral-graph-convolution-and-chebyshev-filters) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:10:51.947Z",
+  "generated_at": "2026-12-25T08:10:54.342Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -4754,6 +4754,115 @@
       "last_pushed_at": "2026-12-12T12:24:44.531Z",
       "language": "python",
       "lines": 70
+    },
+    "problem:1475": {
+      "kind": "problem",
+      "id": "1475",
+      "title": "GraphSAGE: Mean and Pool Aggregators with Neighbor Sampling",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1475",
+      "path": "problems/1475-graphsage-mean-and-pool-aggregators-with-neighbor-sampling",
+      "first_solved_at": "2026-12-13T02:18:03.406Z",
+      "last_pushed_at": "2026-12-13T02:18:03.406Z",
+      "language": "python",
+      "lines": 48
+    },
+    "problem:1476": {
+      "kind": "problem",
+      "id": "1476",
+      "title": "Graph Attention Layer with Masked Softmax",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1476",
+      "path": "problems/1476-graph-attention-layer-with-masked-softmax",
+      "first_solved_at": "2026-12-13T03:04:00.897Z",
+      "last_pushed_at": "2026-12-13T03:04:00.897Z",
+      "language": "python",
+      "lines": 40
+    },
+    "math:24": {
+      "kind": "math",
+      "id": "24",
+      "title": "Information Theory: Entropy",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/24",
+      "path": "math/0024-information-theory-entropy",
+      "first_solved_at": "2026-12-13T03:19:25.936Z",
+      "last_pushed_at": "2026-12-13T03:19:25.936Z"
+    },
+    "math:25": {
+      "kind": "math",
+      "id": "25",
+      "title": "KL Divergence",
+      "difficulty": "hard",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/25",
+      "path": "math/0025-kl-divergence",
+      "first_solved_at": "2026-12-13T03:31:29.561Z",
+      "last_pushed_at": "2026-12-13T03:31:29.561Z"
+    },
+    "math:136": {
+      "kind": "math",
+      "id": "136",
+      "title": "ELBO Decomposition with Gaussian KL",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/136",
+      "path": "math/0136-elbo-decomposition-with-gaussian-kl",
+      "first_solved_at": "2026-12-13T03:57:31.331Z",
+      "last_pushed_at": "2026-12-13T03:57:31.331Z"
+    },
+    "math:540": {
+      "kind": "math",
+      "id": "540",
+      "title": "Graph Auto-Encoder Losses: Reconstruction BCE, Positive Reweighting and the VGAE KL",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/540",
+      "path": "math/0540-graph-auto-encoder-losses-reconstruction-bce-positive-reweighting-and-the-vgae-kl",
+      "first_solved_at": "2026-12-13T04:17:16.893Z",
+      "last_pushed_at": "2026-12-13T04:17:16.893Z"
+    },
+    "problem:1229": {
+      "kind": "problem",
+      "id": "1229",
+      "title": "Binary Cross-Entropy from Logits",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1229",
+      "path": "problems/1229-binary-cross-entropy-from-logits",
+      "first_solved_at": "2026-12-13T08:04:33.601Z",
+      "last_pushed_at": "2026-12-13T08:04:33.601Z",
+      "language": "python",
+      "lines": 16
+    },
+    "problem:1901": {
+      "kind": "problem",
+      "id": "1901",
+      "title": "Graph Auto-Encoder: GCN Encoder, Inner-Product Decoder and Reconstruction BCE",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1901",
+      "path": "problems/1901-graph-auto-encoder-gcn-encoder-inner-product-decoder-and-reconstruction-bce",
+      "first_solved_at": "2026-12-13T10:29:02.311Z",
+      "last_pushed_at": "2026-12-13T10:29:02.311Z",
+      "language": "python",
+      "lines": 43
+    },
+    "problem:1904": {
+      "kind": "problem",
+      "id": "1904",
+      "title": "Deep Graph Infomax: Corruption, Readout and Discriminator Loss",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1904",
+      "path": "problems/1904-deep-graph-infomax-corruption-readout-and-discriminator-loss",
+      "first_solved_at": "2026-12-13T13:52:13.655Z",
+      "last_pushed_at": "2026-12-13T13:52:13.655Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
