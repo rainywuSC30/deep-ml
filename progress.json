@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:10:54.342Z",
+  "generated_at": "2026-12-25T08:10:56.910Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -4863,6 +4863,80 @@
       "last_pushed_at": "2026-12-13T13:52:13.655Z",
       "language": "python",
       "lines": 28
+    },
+    "math:194": {
+      "kind": "math",
+      "id": "194",
+      "title": "Link Prediction: Scoring, Negative Sampling and Ranking Metrics",
+      "difficulty": "medium",
+      "category": "Graph Neural Networks",
+      "url": "https://www.deep-ml.com/math-problems/194",
+      "path": "math/0194-link-prediction-scoring-negative-sampling-and-ranking-metrics",
+      "first_solved_at": "2026-12-14T03:10:52.267Z",
+      "last_pushed_at": "2026-12-14T03:10:52.267Z"
+    },
+    "problem:1483": {
+      "kind": "problem",
+      "id": "1483",
+      "title": "Link Prediction: Decoders, Negative Sampling and Ranking Metrics",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1483",
+      "path": "problems/1483-link-prediction-decoders-negative-sampling-and-ranking-metrics",
+      "first_solved_at": "2026-12-14T03:40:10.538Z",
+      "last_pushed_at": "2026-12-14T03:40:10.538Z",
+      "language": "python",
+      "lines": 56
+    },
+    "math:426": {
+      "kind": "math",
+      "id": "426",
+      "title": "Contrastive, Triplet and N-Pairs Losses: One Family, Three Margins",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/426",
+      "path": "math/0426-contrastive-triplet-and-n-pairs-losses-one-family-three-margins",
+      "first_solved_at": "2026-12-14T04:13:20.498Z",
+      "last_pushed_at": "2026-12-14T04:13:20.498Z"
+    },
+    "problem:387": {
+      "kind": "problem",
+      "id": "387",
+      "title": "Triplet Margin Loss",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/387",
+      "path": "problems/0387-triplet-margin-loss",
+      "first_solved_at": "2026-12-14T04:21:53.453Z",
+      "last_pushed_at": "2026-12-14T04:21:53.453Z",
+      "language": "python",
+      "lines": 23
+    },
+    "problem:1486": {
+      "kind": "problem",
+      "id": "1486",
+      "title": "TransE: Knowledge Graph Embeddings with a Margin Loss",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1486",
+      "path": "problems/1486-transe-knowledge-graph-embeddings-with-a-margin-loss",
+      "first_solved_at": "2026-12-14T08:19:30.569Z",
+      "last_pushed_at": "2026-12-14T08:19:30.569Z",
+      "language": "python",
+      "lines": 82
+    },
+    "problem:1479": {
+      "kind": "problem",
+      "id": "1479",
+      "title": "Graph Readout and Mini-Batching with a Batch Vector",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1479",
+      "path": "problems/1479-graph-readout-and-mini-batching-with-a-batch-vector",
+      "first_solved_at": "2026-12-14T08:46:42.302Z",
+      "last_pushed_at": "2026-12-14T08:46:42.302Z",
+      "language": "python",
+      "lines": 46
     }
   }
 }
