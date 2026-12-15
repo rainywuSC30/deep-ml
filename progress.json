@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:10:56.910Z",
+  "generated_at": "2026-12-25T08:10:59.009Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -4937,6 +4937,41 @@
       "last_pushed_at": "2026-12-14T08:46:42.302Z",
       "language": "python",
       "lines": 46
+    },
+    "math:117": {
+      "kind": "math",
+      "id": "117",
+      "title": "Recurrent Networks, Weight Sharing and Vanishing Gradients",
+      "difficulty": "hard",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/117",
+      "path": "math/0117-recurrent-networks-weight-sharing-and-vanishing-gradients",
+      "first_solved_at": "2026-12-15T03:28:17.291Z",
+      "last_pushed_at": "2026-12-15T03:28:17.291Z"
+    },
+    "math:157": {
+      "kind": "math",
+      "id": "157",
+      "title": "Error Flow Through a Recurrent Unit: Why Gradients Vanish",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/157",
+      "path": "math/0157-error-flow-through-a-recurrent-unit-why-gradients-vanish",
+      "first_solved_at": "2026-12-15T03:42:56.973Z",
+      "last_pushed_at": "2026-12-15T03:42:56.973Z"
+    },
+    "problem:1427": {
+      "kind": "problem",
+      "id": "1427",
+      "title": "Error Flow Through a Scalar Recurrent Unit",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1427",
+      "path": "problems/1427-error-flow-through-a-scalar-recurrent-unit",
+      "first_solved_at": "2026-12-15T03:53:33.319Z",
+      "last_pushed_at": "2026-12-15T03:53:33.319Z",
+      "language": "python",
+      "lines": 44
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**393** solved · 299 problems · 4 labs · 86 math · 4 intuition
+**396** solved · 300 problems · 4 labs · 88 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -52,6 +52,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Dot Product Calculator](https://www.deep-ml.com/problems/83) | easy | 2026-09-24 | [solution](problems/0083-dot-product-calculator) |
 | [Dynamic Tanh: Normalization-Free Transformer Activation](https://www.deep-ml.com/problems/128) | easy | 2026-11-18 | [solution](problems/0128-dynamic-tanh-normalization-free-transformer-activation) |
 | [Early Stopping Based on Validation Loss Plateau](https://www.deep-ml.com/problems/199) | easy | 2026-11-19 | [solution](problems/0199-early-stopping-based-on-validation-loss-plateau) |
+| [Error Flow Through a Scalar Recurrent Unit](https://www.deep-ml.com/problems/1427) | easy | 2026-12-15 | [solution](problems/1427-error-flow-through-a-scalar-recurrent-unit) |
 | [Expected Value and Variance of an n-Sided Die](https://www.deep-ml.com/problems/179) | easy | 2026-11-27 | [solution](problems/0179-expected-value-and-variance-of-an-n-sided-die) |
 | [ExponentialLR Learning Rate Scheduler](https://www.deep-ml.com/problems/154) | easy | 2026-11-18 | [solution](problems/0154-exponentiallr-learning-rate-scheduler) |
 | [Feature Scaling Implementation](https://www.deep-ml.com/problems/16) | easy | 2026-11-17 | [solution](problems/0016-feature-scaling-implementation) |
@@ -360,6 +361,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Contrastive, Triplet and N-Pairs Losses: One Family, Three Margins](https://www.deep-ml.com/math-problems/426) | medium | 2026-12-14 | [solution](math/0426-contrastive-triplet-and-n-pairs-losses-one-family-three-margins) |
 | [Determinants and Trace](https://www.deep-ml.com/math-problems/11) | medium | 2026-12-02 | [solution](math/0011-determinants-and-trace) |
 | [ELBO Decomposition with Gaussian KL](https://www.deep-ml.com/math-problems/136) | medium | 2026-12-13 | [solution](math/0136-elbo-decomposition-with-gaussian-kl) |
+| [Error Flow Through a Recurrent Unit: Why Gradients Vanish](https://www.deep-ml.com/math-problems/157) | medium | 2026-12-15 | [solution](math/0157-error-flow-through-a-recurrent-unit-why-gradients-vanish) |
 | [Gradient Bandits as Stochastic Gradient Ascent](https://www.deep-ml.com/math-problems/219) | medium | 2026-12-20 | [solution](math/0219-gradient-bandits-as-stochastic-gradient-ascent) |
 | [Graph Auto-Encoder Losses: Reconstruction BCE, Positive Reweighting and the VGAE KL](https://www.deep-ml.com/math-problems/540) | medium | 2026-12-13 | [solution](math/0540-graph-auto-encoder-losses-reconstruction-bce-positive-reweighting-and-the-vgae-kl) |
 | [GraphEDM: One Loss Behind Every Graph Embedding Method](https://www.deep-ml.com/math-problems/537) | medium | 2026-12-10 | [solution](math/0537-graphedm-one-loss-behind-every-graph-embedding-method) |
@@ -409,6 +411,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Interpolation and Double Descent](https://www.deep-ml.com/math-problems/118) | hard | 2026-12-01 | [solution](math/0118-interpolation-and-double-descent) |
 | [KL Divergence](https://www.deep-ml.com/math-problems/25) | hard | 2026-12-13 | [solution](math/0025-kl-divergence) |
 | [Maximum Likelihood and MAP](https://www.deep-ml.com/math-problems/26) | hard | 2026-12-03 | [solution](math/0026-maximum-likelihood-and-map) |
+| [Recurrent Networks, Weight Sharing and Vanishing Gradients](https://www.deep-ml.com/math-problems/117) | hard | 2026-12-15 | [solution](math/0117-recurrent-networks-weight-sharing-and-vanishing-gradients) |
 | [Ridge vs Lasso: Constraint Geometry and Soft-Thresholding](https://www.deep-ml.com/math-problems/94) | hard | 2026-12-03 | [solution](math/0094-ridge-vs-lasso-constraint-geometry-and-soft-thresholding) |
 | [Spectral Graph Convolution and Chebyshev Filters](https://www.deep-ml.com/math-problems/193) | hard | 2026-12-11 | [solution](math/0193-spectral-graph-convolution-and-chebyshev-filters) |
 
