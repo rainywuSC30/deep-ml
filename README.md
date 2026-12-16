@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**396** solved · 300 problems · 4 labs · 88 math · 4 intuition
+**405** solved · 307 problems · 4 labs · 90 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Add a Bias Vector to a Batch via Broadcasting](https://www.deep-ml.com/problems/882) | easy | 2026-12-12 | [solution](problems/0882-add-a-bias-vector-to-a-batch-via-broadcasting) |
 | [Apply Dropout to Attention Weights](https://www.deep-ml.com/problems/956) | easy | 2026-12-06 | [solution](problems/0956-apply-dropout-to-attention-weights) |
+| [Backward Pass of Tanh Using Cached Output](https://www.deep-ml.com/problems/999) | easy | 2026-12-16 | [solution](problems/0999-backward-pass-of-tanh-using-cached-output) |
 | [Batch Iterator for Dataset](https://www.deep-ml.com/problems/30) | easy | 2026-11-17 | [solution](problems/0030-batch-iterator-for-dataset) |
 | [Bhattacharyya Distance Between Two Distributions](https://www.deep-ml.com/problems/120) | easy | 2026-11-18 | [solution](problems/0120-bhattacharyya-distance-between-two-distributions) |
 | [Binary Classification with Logistic Regression](https://www.deep-ml.com/problems/104) | easy | 2026-11-18 | [solution](problems/0104-binary-classification-with-logistic-regression) |
@@ -91,6 +92,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement the Softplus Activation Function](https://www.deep-ml.com/problems/99) | easy | 2026-11-18 | [solution](problems/0099-implement-the-softplus-activation-function) |
 | [Implement the Softsign Activation Function](https://www.deep-ml.com/problems/100) | easy | 2026-11-18 | [solution](problems/0100-implement-the-softsign-activation-function) |
 | [Implement the Swish Activation Function](https://www.deep-ml.com/problems/102) | easy | 2026-11-18 | [solution](problems/0102-implement-the-swish-activation-function) |
+| [Implement the Tanh Activation Function](https://www.deep-ml.com/problems/264) | easy | 2026-12-16 | [solution](problems/0264-implement-the-tanh-activation-function) |
 | [Implement Weight Tying Between Embedding and LM Head](https://www.deep-ml.com/problems/1026) | easy | 2026-12-06 | [solution](problems/1026-implement-weight-tying-between-embedding-and-lm-head) |
 | [Implementation of Log Softmax Function](https://www.deep-ml.com/problems/39) | easy | 2026-11-17 | [solution](problems/0039-implementation-of-log-softmax-function) |
 | [KL Divergence Between Two Normal Distributions](https://www.deep-ml.com/problems/56) | easy | 2026-11-30 | [solution](problems/0056-kl-divergence-between-two-normal-distributions) |
@@ -142,6 +144,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Vector Norms (L1/L2/L-inf) and the Frobenius Norm](https://www.deep-ml.com/problems/328) | easy | 2026-09-24 | [solution](problems/0328-vector-norms-l1-l2-l-inf-and-the-frobenius-norm) |
 | [Apriori Frequent Itemset Mining](https://www.deep-ml.com/problems/144) | medium | 2026-11-23 | [solution](problems/0144-apriori-frequent-itemset-mining) |
 | [Associative Search: Contextual Bandits](https://www.deep-ml.com/problems/1686) | medium | 2026-12-20 | [solution](problems/1686-associative-search-contextual-bandits) |
+| [Backpropagation Gradients for a Dense Layer](https://www.deep-ml.com/problems/1076) | medium | 2026-12-16 | [solution](problems/1076-backpropagation-gradients-for-a-dense-layer) |
 | [Bahdanau Additive Attention](https://www.deep-ml.com/problems/1383) | medium | 2026-12-04 | [solution](problems/1383-bahdanau-additive-attention) |
 | [Batched Attention Score Computation for Multiple Heads](https://www.deep-ml.com/problems/966) | medium | 2026-12-04 | [solution](problems/0966-batched-attention-score-computation-for-multiple-heads) |
 | [Bayesian Inference for Beta-Binomial Model](https://www.deep-ml.com/problems/213) | medium | 2026-11-27 | [solution](problems/0213-bayesian-inference-for-beta-binomial-model) |
@@ -212,6 +215,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Image Segmentation via K-Means Clustering](https://www.deep-ml.com/problems/832) | medium | 2026-11-16 | [solution](problems/0832-image-segmentation-via-k-means-clustering) |
 | [Implement a Transformer Encoder Block](https://www.deep-ml.com/problems/905) | medium | 2026-12-05 | [solution](problems/0905-implement-a-transformer-encoder-block) |
 | [Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49) | medium | 2026-11-30 | [solution](problems/0049-implement-adam-optimization-algorithm) |
+| [Implement an LSTM Cell from Scratch](https://www.deep-ml.com/problems/907) | medium | 2026-12-16 | [solution](problems/0907-implement-an-lstm-cell-from-scratch) |
 | [Implement Batched Causal Self-Attention](https://www.deep-ml.com/problems/957) | medium | 2026-12-05 | [solution](problems/0957-implement-batched-causal-self-attention) |
 | [Implement DBSCAN Clustering Algorithm](https://www.deep-ml.com/problems/259) | medium | 2026-11-24 | [solution](problems/0259-implement-dbscan-clustering-algorithm) |
 | [Implement Decision Tree for Regression](https://www.deep-ml.com/problems/286) | medium | 2026-11-26 | [solution](problems/0286-implement-decision-tree-for-regression) |
@@ -228,6 +232,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Label Smoothing for Multi-Class Cross-Entropy](https://www.deep-ml.com/problems/194) | medium | 2026-11-24 | [solution](problems/0194-implement-label-smoothing-for-multi-class-cross-entropy) |
 | [Implement Lasso Regression using ISTA](https://www.deep-ml.com/problems/50) | medium | 2026-11-21 | [solution](problems/0050-implement-lasso-regression-using-ista) |
 | [Implement Layer Normalization for Sequence Data](https://www.deep-ml.com/problems/109) | medium | 2026-11-23 | [solution](problems/0109-implement-layer-normalization-for-sequence-data) |
+| [Implement Long Short-Term Memory (LSTM) Network](https://www.deep-ml.com/problems/59) | medium | 2026-12-16 | [solution](problems/0059-implement-long-short-term-memory-lstm-network) |
 | [Implement Masked Self-Attention](https://www.deep-ml.com/problems/107) | medium | 2026-12-05 | [solution](problems/0107-implement-masked-self-attention) |
 | [Implement Mini-Batch K-Means](https://www.deep-ml.com/problems/363) | medium | 2026-11-15 | [solution](problems/0363-implement-mini-batch-k-means) |
 | [Implement Position-wise Feed-Forward Block with Residual and Dropout](https://www.deep-ml.com/problems/178) | medium | 2026-12-05 | [solution](problems/0178-implement-position-wise-feed-forward-block-with-residual-and-dropout) |
@@ -282,6 +287,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Solve Linear Equations using Jacobi Method](https://www.deep-ml.com/problems/11) | medium | 2025-09-01 | [solution](problems/0011-solve-linear-equations-using-jacobi-method) |
 | [Tensor Puzzle: Bincount by Scatter-Add](https://www.deep-ml.com/problems/1282) | medium | 2026-11-25 | [solution](problems/1282-tensor-puzzle-bincount-by-scatter-add) |
 | [Tensor Puzzle: Scatter-Add into Bins](https://www.deep-ml.com/problems/1283) | medium | 2026-12-11 | [solution](problems/1283-tensor-puzzle-scatter-add-into-bins) |
+| [The 1997 LSTM Memory Cell Without a Forget Gate](https://www.deep-ml.com/problems/1428) | medium | 2026-12-16 | [solution](problems/1428-the-1997-lstm-memory-cell-without-a-forget-gate) |
 | [Tiling Offset Strategy Comparison](https://www.deep-ml.com/problems/605) | medium | 2026-11-28 | [solution](problems/0605-tiling-offset-strategy-comparison) |
 | [Triplet Margin Loss](https://www.deep-ml.com/problems/387) | medium | 2026-12-14 | [solution](problems/0387-triplet-margin-loss) |
 | [Truncated SVD Rank-r Approximation of Weight Updates](https://www.deep-ml.com/problems/872) | medium | 2026-12-11 | [solution](problems/0872-truncated-svd-rank-r-approximation-of-weight-updates) |
@@ -293,6 +299,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Chebyshev Spectral Graph Filters](https://www.deep-ml.com/problems/1484) | hard | 2026-12-12 | [solution](problems/1484-chebyshev-spectral-graph-filters) |
 | [Coefficient Standard Errors, t-Statistics and p-Values](https://www.deep-ml.com/problems/1360) | hard | 2026-12-01 | [solution](problems/1360-coefficient-standard-errors-t-statistics-and-p-values) |
 | [Decision Tree Learning](https://www.deep-ml.com/problems/20) | hard | 2026-11-20 | [solution](problems/0020-decision-tree-learning) |
+| [Implement a Simple RNN with Backpropagation Through Time (BPTT)](https://www.deep-ml.com/problems/62) | hard | 2026-12-16 | [solution](problems/0062-implement-a-simple-rnn-with-backpropagation-through-time-bptt) |
 | [Implement AdaBoost Fit Method](https://www.deep-ml.com/problems/38) | hard | 2026-11-21 | [solution](problems/0038-implement-adaboost-fit-method) |
 | [Implement Multi-Head Attention](https://www.deep-ml.com/problems/94) | hard | 2026-12-04 | [solution](problems/0094-implement-multi-head-attention) |
 | [Implement Multi-Head Attention Using Einsum](https://www.deep-ml.com/problems/960) | hard | 2026-12-04 | [solution](problems/0960-implement-multi-head-attention-using-einsum) |
@@ -383,6 +390,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Multicollinearity and the Variance Inflation Factor](https://www.deep-ml.com/math-problems/79) | medium | 2026-12-01 | [solution](math/0079-multicollinearity-and-the-variance-inflation-factor) |
 | [Multivariate Calculus](https://www.deep-ml.com/math-problems/2) | medium | 2026-12-02 | [solution](math/0002-multivariate-calculus) |
 | [Naive Bayes and the Conditional Independence Assumption](https://www.deep-ml.com/math-problems/106) | medium | 2026-12-02 | [solution](math/0106-naive-bayes-and-the-conditional-independence-assumption) |
+| [Neural Network Derivatives](https://www.deep-ml.com/math-problems/3) | medium | 2026-12-16 | [solution](math/0003-neural-network-derivatives) |
 | [Orthogonality and Projections](https://www.deep-ml.com/math-problems/14) | medium | 2026-12-03 | [solution](math/0014-orthogonality-and-projections) |
 | [Poincare Distance: Why Trees Fit in Hyperbolic Space](https://www.deep-ml.com/math-problems/538) | medium | 2026-12-10 | [solution](math/0538-poincare-distance-why-trees-fit-in-hyperbolic-space) |
 | [Poisson Regression and the GLM Link Function](https://www.deep-ml.com/math-problems/92) | medium | 2026-12-02 | [solution](math/0092-poisson-regression-and-the-glm-link-function) |
@@ -394,6 +402,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-12-22 | [solution](math/0013-solving-linear-systems) |
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-12-03 | [solution](math/0027-statistical-inference) |
 | [The Bootstrap: a Standard Error Without a Formula](https://www.deep-ml.com/math-problems/81) | medium | 2026-12-02 | [solution](math/0081-the-bootstrap-a-standard-error-without-a-formula) |
+| [The Constant Error Carousel and Why Gates Are Needed](https://www.deep-ml.com/math-problems/158) | medium | 2026-12-16 | [solution](math/0158-the-constant-error-carousel-and-why-gates-are-needed) |
 | [The Fourier Transform and the Convolution Theorem](https://www.deep-ml.com/math-problems/155) | medium | 2026-12-11 | [solution](math/0155-the-fourier-transform-and-the-convolution-theorem) |
 | [The Graph Laplacian, Its Eigenvectors and Spectral Clustering](https://www.deep-ml.com/math-problems/189) | medium | 2026-12-10 | [solution](math/0189-the-graph-laplacian-its-eigenvectors-and-spectral-clustering) |
 | [The Policy Improvement Theorem](https://www.deep-ml.com/math-problems/221) | medium | 2026-12-23 | [solution](math/0221-the-policy-improvement-theorem) |

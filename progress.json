@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:10:59.009Z",
+  "generated_at": "2026-12-25T08:11:01.223Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -4972,6 +4972,119 @@
       "last_pushed_at": "2026-12-15T03:53:33.319Z",
       "language": "python",
       "lines": 44
+    },
+    "problem:1076": {
+      "kind": "problem",
+      "id": "1076",
+      "title": "Backpropagation Gradients for a Dense Layer",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1076",
+      "path": "problems/1076-backpropagation-gradients-for-a-dense-layer",
+      "first_solved_at": "2026-12-16T02:57:24.180Z",
+      "last_pushed_at": "2026-12-16T02:57:24.180Z",
+      "language": "python",
+      "lines": 31
+    },
+    "math:3": {
+      "kind": "math",
+      "id": "3",
+      "title": "Neural Network Derivatives",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/3",
+      "path": "math/0003-neural-network-derivatives",
+      "first_solved_at": "2026-12-16T03:04:44.795Z",
+      "last_pushed_at": "2026-12-16T03:04:44.795Z"
+    },
+    "problem:999": {
+      "kind": "problem",
+      "id": "999",
+      "title": "Backward Pass of Tanh Using Cached Output",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/999",
+      "path": "problems/0999-backward-pass-of-tanh-using-cached-output",
+      "first_solved_at": "2026-12-16T03:13:07.270Z",
+      "last_pushed_at": "2026-12-16T03:13:07.270Z",
+      "language": "python",
+      "lines": 15
+    },
+    "problem:264": {
+      "kind": "problem",
+      "id": "264",
+      "title": "Implement the Tanh Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/264",
+      "path": "problems/0264-implement-the-tanh-activation-function",
+      "first_solved_at": "2026-12-16T03:18:05.487Z",
+      "last_pushed_at": "2026-12-16T03:18:05.487Z",
+      "language": "python",
+      "lines": 14
+    },
+    "problem:62": {
+      "kind": "problem",
+      "id": "62",
+      "title": "Implement a Simple RNN with Backpropagation Through Time (BPTT)",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/62",
+      "path": "problems/0062-implement-a-simple-rnn-with-backpropagation-through-time-bptt",
+      "first_solved_at": "2026-12-16T04:14:24.995Z",
+      "last_pushed_at": "2026-12-16T04:14:24.995Z",
+      "language": "python",
+      "lines": 68
+    },
+    "math:158": {
+      "kind": "math",
+      "id": "158",
+      "title": "The Constant Error Carousel and Why Gates Are Needed",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/158",
+      "path": "math/0158-the-constant-error-carousel-and-why-gates-are-needed",
+      "first_solved_at": "2026-12-16T08:24:46.445Z",
+      "last_pushed_at": "2026-12-16T08:24:46.445Z"
+    },
+    "problem:1428": {
+      "kind": "problem",
+      "id": "1428",
+      "title": "The 1997 LSTM Memory Cell Without a Forget Gate",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1428",
+      "path": "problems/1428-the-1997-lstm-memory-cell-without-a-forget-gate",
+      "first_solved_at": "2026-12-16T08:58:10.890Z",
+      "last_pushed_at": "2026-12-16T08:58:10.890Z",
+      "language": "python",
+      "lines": 60
+    },
+    "problem:59": {
+      "kind": "problem",
+      "id": "59",
+      "title": "Implement Long Short-Term Memory (LSTM) Network",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/59",
+      "path": "problems/0059-implement-long-short-term-memory-lstm-network",
+      "first_solved_at": "2026-12-16T09:25:27.486Z",
+      "last_pushed_at": "2026-12-16T09:25:27.486Z",
+      "language": "python",
+      "lines": 42
+    },
+    "problem:907": {
+      "kind": "problem",
+      "id": "907",
+      "title": "Implement an LSTM Cell from Scratch",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/907",
+      "path": "problems/0907-implement-an-lstm-cell-from-scratch",
+      "first_solved_at": "2026-12-16T10:19:22.545Z",
+      "last_pushed_at": "2026-12-16T10:19:22.545Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
