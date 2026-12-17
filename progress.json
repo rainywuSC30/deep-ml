@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:11:01.223Z",
+  "generated_at": "2026-12-25T08:11:03.913Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5085,6 +5085,67 @@
       "last_pushed_at": "2026-12-16T10:19:22.545Z",
       "language": "python",
       "lines": 34
+    },
+    "math:159": {
+      "kind": "math",
+      "id": "159",
+      "title": "LSTM Parameter Count and Gate Arithmetic",
+      "difficulty": "easy",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/159",
+      "path": "math/0159-lstm-parameter-count-and-gate-arithmetic",
+      "first_solved_at": "2026-12-17T11:01:03.487Z",
+      "last_pushed_at": "2026-12-17T11:01:03.487Z"
+    },
+    "math:160": {
+      "kind": "math",
+      "id": "160",
+      "title": "The Forget Gate and the Memory Horizon",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/160",
+      "path": "math/0160-the-forget-gate-and-the-memory-horizon",
+      "first_solved_at": "2026-12-17T11:12:21.001Z",
+      "last_pushed_at": "2026-12-17T11:12:21.001Z"
+    },
+    "problem:287": {
+      "kind": "problem",
+      "id": "287",
+      "title": "Implement GRU Cell",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/287",
+      "path": "problems/0287-implement-gru-cell",
+      "first_solved_at": "2026-12-17T11:27:49.462Z",
+      "last_pushed_at": "2026-12-17T11:27:49.462Z",
+      "language": "python",
+      "lines": 27
+    },
+    "problem:1433": {
+      "kind": "problem",
+      "id": "1433",
+      "title": "Forget-Gate Bias and the Gradient Horizon",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1433",
+      "path": "problems/1433-forget-gate-bias-and-the-gradient-horizon",
+      "first_solved_at": "2026-12-17T12:12:09.160Z",
+      "last_pushed_at": "2026-12-17T12:12:09.160Z",
+      "language": "python",
+      "lines": 51
+    },
+    "problem:217": {
+      "kind": "problem",
+      "id": "217",
+      "title": "Derivatives of Activation Functions",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/217",
+      "path": "problems/0217-derivatives-of-activation-functions",
+      "first_solved_at": "2026-12-17T12:20:40.696Z",
+      "last_pushed_at": "2026-12-17T12:20:40.696Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
