@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**410** solved · 310 problems · 4 labs · 92 math · 4 intuition
+**415** solved · 314 problems · 4 labs · 93 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -18,6 +18,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Batch Iterator for Dataset](https://www.deep-ml.com/problems/30) | easy | 2026-11-17 | [solution](problems/0030-batch-iterator-for-dataset) |
 | [Bhattacharyya Distance Between Two Distributions](https://www.deep-ml.com/problems/120) | easy | 2026-11-18 | [solution](problems/0120-bhattacharyya-distance-between-two-distributions) |
 | [Binary Classification with Logistic Regression](https://www.deep-ml.com/problems/104) | easy | 2026-11-18 | [solution](problems/0104-binary-classification-with-logistic-regression) |
+| [Build a Linear Regression Model with nn.Module](https://www.deep-ml.com/problems/885) | easy | 2026-12-18 | [solution](problems/0885-build-a-linear-regression-model-with-nn-module) |
 | [Build Attention Mask from Pad Tokens](https://www.deep-ml.com/problems/1064) | easy | 2026-12-05 | [solution](problems/1064-build-attention-mask-from-pad-tokens) |
 | [Build Vocabulary from Token List](https://www.deep-ml.com/problems/941) | easy | 2026-12-06 | [solution](problems/0941-build-vocabulary-from-token-list) |
 | [Calculate 2x2 Matrix Inverse](https://www.deep-ml.com/problems/8) | easy | 2025-09-01 | [solution](problems/0008-calculate-2x2-matrix-inverse) |
@@ -125,6 +126,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Shift and Scale Array to Target Range](https://www.deep-ml.com/problems/141) | easy | 2026-11-18 | [solution](problems/0141-shift-and-scale-array-to-target-range) |
 | [Sigmoid Activation Function Understanding](https://www.deep-ml.com/problems/22) | easy | 2026-11-17 | [solution](problems/0022-sigmoid-activation-function-understanding) |
 | [Simple Self-Attention Without Trainable Weights](https://www.deep-ml.com/problems/955) | easy | 2026-12-04 | [solution](problems/0955-simple-self-attention-without-trainable-weights) |
+| [Single Linear Neuron Forward](https://www.deep-ml.com/problems/1224) | easy | 2026-12-18 | [solution](problems/1224-single-linear-neuron-forward) |
 | [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2026-11-17 | [solution](problems/0024-single-neuron) |
 | [Sinusoidal Positional Encoding](https://www.deep-ml.com/problems/906) | easy | 2026-12-06 | [solution](problems/0906-sinusoidal-positional-encoding) |
 | [Softmax Activation Function Implementation ](https://www.deep-ml.com/problems/23) | easy | 2026-11-17 | [solution](problems/0023-softmax-activation-function-implementation) |
@@ -293,6 +295,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The 1997 LSTM Memory Cell Without a Forget Gate](https://www.deep-ml.com/problems/1428) | medium | 2026-12-16 | [solution](problems/1428-the-1997-lstm-memory-cell-without-a-forget-gate) |
 | [Tiling Offset Strategy Comparison](https://www.deep-ml.com/problems/605) | medium | 2026-11-28 | [solution](problems/0605-tiling-offset-strategy-comparison) |
 | [Triplet Margin Loss](https://www.deep-ml.com/problems/387) | medium | 2026-12-14 | [solution](problems/0387-triplet-margin-loss) |
+| [Truncated BPTT with a Detached Hidden State](https://www.deep-ml.com/problems/1430) | medium | 2026-12-18 | [solution](problems/1430-truncated-bptt-with-a-detached-hidden-state) |
 | [Truncated SVD Rank-r Approximation of Weight Updates](https://www.deep-ml.com/problems/872) | medium | 2026-12-11 | [solution](problems/0872-truncated-svd-rank-r-approximation-of-weight-updates) |
 | [Variance Inflation Factors](https://www.deep-ml.com/problems/1364) | medium | 2026-12-01 | [solution](problems/1364-variance-inflation-factors) |
 | [Vectorized K-Means with Broadcasting](https://www.deep-ml.com/problems/1465) | medium | 2026-11-16 | [solution](problems/1465-vectorized-k-means-with-broadcasting) |
@@ -311,6 +314,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Laplace-Approximate Bayesian Logistic Regression: Monte Carlo and Probit Predictives](https://www.deep-ml.com/problems/1809) | hard | 2026-11-26 | [solution](problems/1809-laplace-approximate-bayesian-logistic-regression-monte-carlo-and-probit-predictives) |
 | [Laplacian Positional Encodings](https://www.deep-ml.com/problems/1485) | hard | 2026-12-10 | [solution](problems/1485-laplacian-positional-encodings) |
 | [Leverage, Studentized Residuals and Cook's Distance](https://www.deep-ml.com/problems/1363) | hard | 2026-12-01 | [solution](problems/1363-leverage-studentized-residuals-and-cook-s-distance) |
+| [LSTM Backpropagation Through Time by Hand](https://www.deep-ml.com/problems/1429) | hard | 2026-12-18 | [solution](problems/1429-lstm-backpropagation-through-time-by-hand) |
 | [Pegasos Kernel SVM Implementation](https://www.deep-ml.com/problems/21) | hard | 2026-11-20 | [solution](problems/0021-pegasos-kernel-svm-implementation) |
 | [Poincare Embeddings: Distance, Riemannian Gradient and Projection](https://www.deep-ml.com/problems/1903) | hard | 2026-12-11 | [solution](problems/1903-poincare-embeddings-distance-riemannian-gradient-and-projection) |
 | [Poisson Regression by Iteratively Reweighted Least Squares](https://www.deep-ml.com/problems/1365) | hard | 2026-12-02 | [solution](problems/1365-poisson-regression-by-iteratively-reweighted-least-squares) |
@@ -414,6 +418,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Thompson Sampling: Beta-Bernoulli Posteriors and Exploration by Sampling](https://www.deep-ml.com/math-problems/183) | medium | 2026-12-21 | [solution](math/0183-thompson-sampling-beta-bernoulli-posteriors-and-exploration-by-sampling) |
 | [Training Error, Test Error and the Bayes Rate](https://www.deep-ml.com/math-problems/104) | medium | 2026-11-30 | [solution](math/0104-training-error-test-error-and-the-bayes-rate) |
 | [Transformer Parameter Count: Base and Big](https://www.deep-ml.com/math-problems/235) | medium | 2026-12-06 | [solution](math/0235-transformer-parameter-count-base-and-big) |
+| [Truncated Backpropagation Through Time: Cost, Memory and What Is Lost](https://www.deep-ml.com/math-problems/161) | medium | 2026-12-18 | [solution](math/0161-truncated-backpropagation-through-time-cost-memory-and-what-is-lost) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-09-24 | [solution](math/0008-vector-norms-and-linear-independence) |
 | [Why Attention Needs Position: Permutation Equivariance and What the Causal Mask Adds](https://www.deep-ml.com/math-problems/663) | medium | 2026-12-06 | [solution](math/0663-why-attention-needs-position-permutation-equivariance-and-what-the-causal-mask-adds) |
 | [Why Scale by sqrt(d_k)](https://www.deep-ml.com/math-problems/230) | medium | 2026-12-04 | [solution](math/0230-why-scale-by-sqrt-d-k) |

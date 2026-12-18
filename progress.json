@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:11:03.913Z",
+  "generated_at": "2026-12-25T08:11:06.116Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5146,6 +5146,69 @@
       "last_pushed_at": "2026-12-17T12:20:40.696Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:1429": {
+      "kind": "problem",
+      "id": "1429",
+      "title": "LSTM Backpropagation Through Time by Hand",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1429",
+      "path": "problems/1429-lstm-backpropagation-through-time-by-hand",
+      "first_solved_at": "2026-12-18T09:06:26.716Z",
+      "last_pushed_at": "2026-12-18T09:06:26.716Z",
+      "language": "python",
+      "lines": 88
+    },
+    "math:161": {
+      "kind": "math",
+      "id": "161",
+      "title": "Truncated Backpropagation Through Time: Cost, Memory and What Is Lost",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/161",
+      "path": "math/0161-truncated-backpropagation-through-time-cost-memory-and-what-is-lost",
+      "first_solved_at": "2026-12-18T10:12:47.599Z",
+      "last_pushed_at": "2026-12-18T10:12:47.599Z"
+    },
+    "problem:1224": {
+      "kind": "problem",
+      "id": "1224",
+      "title": "Single Linear Neuron Forward",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1224",
+      "path": "problems/1224-single-linear-neuron-forward",
+      "first_solved_at": "2026-12-18T10:54:26.580Z",
+      "last_pushed_at": "2026-12-18T10:54:26.580Z",
+      "language": "python",
+      "lines": 20
+    },
+    "problem:885": {
+      "kind": "problem",
+      "id": "885",
+      "title": "Build a Linear Regression Model with nn.Module",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/885",
+      "path": "problems/0885-build-a-linear-regression-model-with-nn-module",
+      "first_solved_at": "2026-12-18T11:03:07.066Z",
+      "last_pushed_at": "2026-12-18T11:03:07.066Z",
+      "language": "python",
+      "lines": 13
+    },
+    "problem:1430": {
+      "kind": "problem",
+      "id": "1430",
+      "title": "Truncated BPTT with a Detached Hidden State",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1430",
+      "path": "problems/1430-truncated-bptt-with-a-detached-hidden-state",
+      "first_solved_at": "2026-12-18T11:34:23.612Z",
+      "last_pushed_at": "2026-12-18T11:34:23.612Z",
+      "language": "python",
+      "lines": 61
     }
   }
 }
