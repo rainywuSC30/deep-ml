@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:41:04.098Z",
+  "generated_at": "2026-12-25T09:43:10.713Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5246,6 +5246,147 @@
       "last_pushed_at": "2026-12-25T09:41:03.354Z",
       "language": "python",
       "lines": 36
+    },
+    "problem:197": {
+      "kind": "problem",
+      "id": "197",
+      "title": "Gradient Clipping by Global Norm",
+      "difficulty": "medium",
+      "category": "Optimization",
+      "url": "https://www.deep-ml.com/problems/197",
+      "path": "problems/0197-gradient-clipping-by-global-norm",
+      "first_solved_at": "2026-12-19T02:52:34.450Z",
+      "last_pushed_at": "2026-12-19T02:52:34.450Z",
+      "language": "python",
+      "lines": 20
+    },
+    "problem:1228": {
+      "kind": "problem",
+      "id": "1228",
+      "title": "Mean Squared Error from Scratch",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1228",
+      "path": "problems/1228-mean-squared-error-from-scratch",
+      "first_solved_at": "2026-12-19T02:55:39.296Z",
+      "last_pushed_at": "2026-12-19T02:55:39.296Z",
+      "language": "python",
+      "lines": 14
+    },
+    "problem:1431": {
+      "kind": "problem",
+      "id": "1431",
+      "title": "The Adding Problem and the Temporal Order Task",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1431",
+      "path": "problems/1431-the-adding-problem-and-the-temporal-order-task",
+      "first_solved_at": "2026-12-19T03:43:20.415Z",
+      "last_pushed_at": "2026-12-19T03:43:20.415Z",
+      "language": "python",
+      "lines": 44
+    },
+    "problem:1432": {
+      "kind": "problem",
+      "id": "1432",
+      "title": "Embedded Reber Grammar: Generator and Checker",
+      "difficulty": "medium",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/1432",
+      "path": "problems/1432-embedded-reber-grammar-generator-and-checker",
+      "first_solved_at": "2026-12-19T03:54:18.710Z",
+      "last_pushed_at": "2026-12-19T03:54:18.710Z",
+      "language": "python",
+      "lines": 84
+    },
+    "problem:543": {
+      "kind": "problem",
+      "id": "543",
+      "title": "Estimate Action Values Using Sample Averaging",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/543",
+      "path": "problems/0543-estimate-action-values-using-sample-averaging",
+      "first_solved_at": "2026-12-19T08:49:15.650Z",
+      "last_pushed_at": "2026-12-19T08:49:15.650Z",
+      "language": "python",
+      "lines": 18
+    },
+    "problem:158": {
+      "kind": "problem",
+      "id": "158",
+      "title": "Epsilon-Greedy Action Selection for n-Armed Bandit",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/158",
+      "path": "problems/0158-epsilon-greedy-action-selection-for-n-armed-bandit",
+      "first_solved_at": "2026-12-19T08:53:47.559Z",
+      "last_pushed_at": "2026-12-19T08:53:47.559Z",
+      "language": "python",
+      "lines": 13
+    },
+    "problem:542": {
+      "kind": "problem",
+      "id": "542",
+      "title": "Build a Multi-Armed Bandit Testbed",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/542",
+      "path": "problems/0542-build-a-multi-armed-bandit-testbed",
+      "first_solved_at": "2026-12-19T09:17:37.109Z",
+      "last_pushed_at": "2026-12-19T09:17:37.109Z",
+      "language": "python",
+      "lines": 24
+    },
+    "problem:159": {
+      "kind": "problem",
+      "id": "159",
+      "title": "Incremental Mean for Online Reward Estimation",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/159",
+      "path": "problems/0159-incremental-mean-for-online-reward-estimation",
+      "first_solved_at": "2026-12-19T09:25:28.323Z",
+      "last_pushed_at": "2026-12-19T09:25:28.323Z",
+      "language": "python",
+      "lines": 9
+    },
+    "math:218": {
+      "kind": "math",
+      "id": "218",
+      "title": "Sample Averages vs Constant Step Size: Recency Weighting",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/218",
+      "path": "math/0218-sample-averages-vs-constant-step-size-recency-weighting",
+      "first_solved_at": "2026-12-19T10:04:48.920Z",
+      "last_pushed_at": "2026-12-19T10:04:48.920Z"
+    },
+    "problem:161": {
+      "kind": "problem",
+      "id": "161",
+      "title": "Exponential Weighted Average of Rewards",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/161",
+      "path": "problems/0161-exponential-weighted-average-of-rewards",
+      "first_solved_at": "2026-12-19T10:12:49.985Z",
+      "last_pushed_at": "2026-12-19T10:12:49.985Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:509": {
+      "kind": "problem",
+      "id": "509",
+      "title": "Optimistic Initialization for Exploration",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/509",
+      "path": "problems/0509-optimistic-initialization-for-exploration",
+      "first_solved_at": "2026-12-19T10:32:26.444Z",
+      "last_pushed_at": "2026-12-19T10:32:26.444Z",
+      "language": "python",
+      "lines": 31
     }
   }
 }

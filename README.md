@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**418** solved · 316 problems · 4 labs · 94 math · 4 intuition
+**429** solved · 326 problems · 4 labs · 95 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -19,6 +19,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Bhattacharyya Distance Between Two Distributions](https://www.deep-ml.com/problems/120) | easy | 2026-11-18 | [solution](problems/0120-bhattacharyya-distance-between-two-distributions) |
 | [Binary Classification with Logistic Regression](https://www.deep-ml.com/problems/104) | easy | 2026-11-18 | [solution](problems/0104-binary-classification-with-logistic-regression) |
 | [Build a Linear Regression Model with nn.Module](https://www.deep-ml.com/problems/885) | easy | 2026-12-18 | [solution](problems/0885-build-a-linear-regression-model-with-nn-module) |
+| [Build a Multi-Armed Bandit Testbed](https://www.deep-ml.com/problems/542) | easy | 2026-12-19 | [solution](problems/0542-build-a-multi-armed-bandit-testbed) |
 | [Build Attention Mask from Pad Tokens](https://www.deep-ml.com/problems/1064) | easy | 2026-12-05 | [solution](problems/1064-build-attention-mask-from-pad-tokens) |
 | [Build Vocabulary from Token List](https://www.deep-ml.com/problems/941) | easy | 2026-12-06 | [solution](problems/0941-build-vocabulary-from-token-list) |
 | [Calculate 2x2 Matrix Inverse](https://www.deep-ml.com/problems/8) | easy | 2025-09-01 | [solution](problems/0008-calculate-2x2-matrix-inverse) |
@@ -56,7 +57,9 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Dynamic Tanh: Normalization-Free Transformer Activation](https://www.deep-ml.com/problems/128) | easy | 2026-11-18 | [solution](problems/0128-dynamic-tanh-normalization-free-transformer-activation) |
 | [Early Stopping Based on Validation Loss Plateau](https://www.deep-ml.com/problems/199) | easy | 2026-11-19 | [solution](problems/0199-early-stopping-based-on-validation-loss-plateau) |
 | [Error Flow Through a Scalar Recurrent Unit](https://www.deep-ml.com/problems/1427) | easy | 2026-12-15 | [solution](problems/1427-error-flow-through-a-scalar-recurrent-unit) |
+| [Estimate Action Values Using Sample Averaging](https://www.deep-ml.com/problems/543) | easy | 2026-12-19 | [solution](problems/0543-estimate-action-values-using-sample-averaging) |
 | [Expected Value and Variance of an n-Sided Die](https://www.deep-ml.com/problems/179) | easy | 2026-11-27 | [solution](problems/0179-expected-value-and-variance-of-an-n-sided-die) |
+| [Exponential Weighted Average of Rewards](https://www.deep-ml.com/problems/161) | easy | 2026-12-19 | [solution](problems/0161-exponential-weighted-average-of-rewards) |
 | [ExponentialLR Learning Rate Scheduler](https://www.deep-ml.com/problems/154) | easy | 2026-11-18 | [solution](problems/0154-exponentiallr-learning-rate-scheduler) |
 | [Feature Scaling Implementation](https://www.deep-ml.com/problems/16) | easy | 2026-11-17 | [solution](problems/0016-feature-scaling-implementation) |
 | [Find Most Frequent Token Pair for BPE](https://www.deep-ml.com/problems/948) | easy | 2026-12-06 | [solution](problems/0948-find-most-frequent-token-pair-for-bpe) |
@@ -97,6 +100,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement the Tanh Activation Function](https://www.deep-ml.com/problems/264) | easy | 2026-12-16 | [solution](problems/0264-implement-the-tanh-activation-function) |
 | [Implement Weight Tying Between Embedding and LM Head](https://www.deep-ml.com/problems/1026) | easy | 2026-12-06 | [solution](problems/1026-implement-weight-tying-between-embedding-and-lm-head) |
 | [Implementation of Log Softmax Function](https://www.deep-ml.com/problems/39) | easy | 2026-11-17 | [solution](problems/0039-implementation-of-log-softmax-function) |
+| [Incremental Mean for Online Reward Estimation](https://www.deep-ml.com/problems/159) | easy | 2026-12-19 | [solution](problems/0159-incremental-mean-for-online-reward-estimation) |
 | [KL Divergence Between Two Normal Distributions](https://www.deep-ml.com/problems/56) | easy | 2026-11-30 | [solution](problems/0056-kl-divergence-between-two-normal-distributions) |
 | [KL Divergence Estimator for GRPO](https://www.deep-ml.com/problems/225) | easy | 2026-11-24 | [solution](problems/0225-kl-divergence-estimator-for-grpo) |
 | [Leaky ReLU Activation Function](https://www.deep-ml.com/problems/44) | easy | 2026-11-17 | [solution](problems/0044-leaky-relu-activation-function) |
@@ -107,6 +111,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Linear Regression Using Normal Equation](https://www.deep-ml.com/problems/14) | easy | 2026-11-17 | [solution](problems/0014-linear-regression-using-normal-equation) |
 | [Matrix Determinant & Trace](https://www.deep-ml.com/problems/195) | easy | 2026-11-24 | [solution](problems/0195-matrix-determinant-trace) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2025-08-16 | [solution](problems/0001-matrix-vector-dot-product) |
+| [Mean Squared Error from Scratch](https://www.deep-ml.com/problems/1228) | easy | 2026-12-19 | [solution](problems/1228-mean-squared-error-from-scratch) |
 | [Measure Disorder in Apple Colors](https://www.deep-ml.com/problems/108) | easy | 2026-11-18 | [solution](problems/0108-measure-disorder-in-apple-colors) |
 | [Min-Max Scaling of Feature Values](https://www.deep-ml.com/problems/112) | easy | 2026-11-18 | [solution](problems/0112-min-max-scaling-of-feature-values) |
 | [Neighborhood Aggregation and the k-Hop Receptive Field](https://www.deep-ml.com/problems/1474) | easy | 2026-12-11 | [solution](problems/1474-neighborhood-aggregation-and-the-k-hop-receptive-field) |
@@ -114,6 +119,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [One-Hot Encoding of Nominal Values](https://www.deep-ml.com/problems/34) | easy | 2026-11-17 | [solution](problems/0034-one-hot-encoding-of-nominal-values) |
 | [Optimal Policy Extraction from Q-Values](https://www.deep-ml.com/problems/466) | easy | 2026-12-22 | [solution](problems/0466-optimal-policy-extraction-from-q-values) |
 | [Optimal Policy from a Loss Matrix](https://www.deep-ml.com/problems/1755) | easy | 2026-11-23 | [solution](problems/1755-optimal-policy-from-a-loss-matrix) |
+| [Optimistic Initialization for Exploration](https://www.deep-ml.com/problems/509) | easy | 2026-12-19 | [solution](problems/0509-optimistic-initialization-for-exploration) |
 | [Phi Transformation for Polynomial Features](https://www.deep-ml.com/problems/84) | easy | 2026-11-18 | [solution](problems/0084-phi-transformation-for-polynomial-features) |
 | [Poisson Distribution Probability Calculator](https://www.deep-ml.com/problems/81) | easy | 2026-11-18 | [solution](problems/0081-poisson-distribution-probability-calculator) |
 | [Random Shuffle of Dataset](https://www.deep-ml.com/problems/29) | easy | 2026-11-17 | [solution](problems/0029-random-shuffle-of-dataset) |
@@ -196,7 +202,9 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [e-means: Mini-Batch k-Means with EMA Centroids](https://www.deep-ml.com/problems/2055) | medium | 2026-11-16 | [solution](problems/2055-e-means-mini-batch-k-means-with-ema-centroids) |
 | [Elastic Net Regression via Gradient Descent](https://www.deep-ml.com/problems/139) | medium | 2026-11-22 | [solution](problems/0139-elastic-net-regression-via-gradient-descent) |
 | [Elbow Method for K-Means](https://www.deep-ml.com/problems/827) | medium | 2026-11-15 | [solution](problems/0827-elbow-method-for-k-means) |
+| [Embedded Reber Grammar: Generator and Checker](https://www.deep-ml.com/problems/1432) | medium | 2026-12-19 | [solution](problems/1432-embedded-reber-grammar-generator-and-checker) |
 | [Encoder-Decoder Cross-Attention](https://www.deep-ml.com/problems/1531) | medium | 2026-12-05 | [solution](problems/1531-encoder-decoder-cross-attention) |
+| [Epsilon-Greedy Action Selection for n-Armed Bandit](https://www.deep-ml.com/problems/158) | medium | 2026-12-19 | [solution](problems/0158-epsilon-greedy-action-selection-for-n-armed-bandit) |
 | [Evaluate Expected Value in a Markov Decision Process](https://www.deep-ml.com/problems/166) | medium | 2026-12-21 | [solution](problems/0166-evaluate-expected-value-in-a-markov-decision-process) |
 | [Feature Density and Approximation Quality](https://www.deep-ml.com/problems/607) | medium | 2026-11-27 | [solution](problems/0607-feature-density-and-approximation-quality) |
 | [Find Captain Redbeard's Hidden Treasure](https://www.deep-ml.com/problems/127) | medium | 2026-11-28 | [solution](problems/0127-find-captain-redbeard-s-hidden-treasure) |
@@ -208,6 +216,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Generate Random Subsets of a Dataset](https://www.deep-ml.com/problems/33) | medium | 2026-11-20 | [solution](problems/0033-generate-random-subsets-of-a-dataset) |
 | [Generate Sorted Polynomial Features](https://www.deep-ml.com/problems/32) | medium | 2026-11-20 | [solution](problems/0032-generate-sorted-polynomial-features) |
 | [Gradient Bandit Action Selection](https://www.deep-ml.com/problems/163) | medium | 2026-12-20 | [solution](problems/0163-gradient-bandit-action-selection) |
+| [Gradient Clipping by Global Norm](https://www.deep-ml.com/problems/197) | medium | 2026-12-19 | [solution](problems/0197-gradient-clipping-by-global-norm) |
 | [Gradient of a Weighted Sum of Squares](https://www.deep-ml.com/problems/1223) | medium | 2026-12-03 | [solution](problems/1223-gradient-of-a-weighted-sum-of-squares) |
 | [Graph Attention Layer with Masked Softmax](https://www.deep-ml.com/problems/1476) | medium | 2026-12-13 | [solution](problems/1476-graph-attention-layer-with-masked-softmax) |
 | [Graph Auto-Encoder: GCN Encoder, Inner-Product Decoder and Reconstruction BCE](https://www.deep-ml.com/problems/1901) | medium | 2026-12-13 | [solution](problems/1901-graph-auto-encoder-gcn-encoder-inner-product-decoder-and-reconstruction-bce) |
@@ -294,6 +303,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Tensor Puzzle: Bincount by Scatter-Add](https://www.deep-ml.com/problems/1282) | medium | 2026-11-25 | [solution](problems/1282-tensor-puzzle-bincount-by-scatter-add) |
 | [Tensor Puzzle: Scatter-Add into Bins](https://www.deep-ml.com/problems/1283) | medium | 2026-12-11 | [solution](problems/1283-tensor-puzzle-scatter-add-into-bins) |
 | [The 1997 LSTM Memory Cell Without a Forget Gate](https://www.deep-ml.com/problems/1428) | medium | 2026-12-16 | [solution](problems/1428-the-1997-lstm-memory-cell-without-a-forget-gate) |
+| [The Adding Problem and the Temporal Order Task](https://www.deep-ml.com/problems/1431) | medium | 2026-12-19 | [solution](problems/1431-the-adding-problem-and-the-temporal-order-task) |
 | [Tiling Offset Strategy Comparison](https://www.deep-ml.com/problems/605) | medium | 2026-11-28 | [solution](problems/0605-tiling-offset-strategy-comparison) |
 | [Triplet Margin Loss](https://www.deep-ml.com/problems/387) | medium | 2026-12-14 | [solution](problems/0387-triplet-margin-loss) |
 | [Truncated BPTT with a Detached Hidden State](https://www.deep-ml.com/problems/1430) | medium | 2026-12-18 | [solution](problems/1430-truncated-bptt-with-a-detached-hidden-state) |
@@ -358,6 +368,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Odds, Log-Odds, and Reading Logistic Coefficients](https://www.deep-ml.com/math-problems/90) | easy | 2026-12-02 | [solution](math/0090-odds-log-odds-and-reading-logistic-coefficients) |
 | [Precision and Recall at a Threshold](https://www.deep-ml.com/math-problems/127) | easy | 2026-11-30 | [solution](math/0127-precision-and-recall-at-a-threshold) |
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-12-02 | [solution](math/0019-probability-fundamentals) |
+| [Sample Averages vs Constant Step Size: Recency Weighting](https://www.deep-ml.com/math-problems/218) | easy | 2026-12-19 | [solution](math/0218-sample-averages-vs-constant-step-size-recency-weighting) |
 | [Simpson's Paradox and Confounding](https://www.deep-ml.com/math-problems/101) | easy | 2026-11-30 | [solution](math/0101-simpson-s-paradox-and-confounding) |
 | [Standard Error and the Sampling Distribution of an Estimator](https://www.deep-ml.com/math-problems/73) | easy | 2026-12-03 | [solution](math/0073-standard-error-and-the-sampling-distribution-of-an-estimator) |
 | [The Transformer Learning-Rate Schedule](https://www.deep-ml.com/math-problems/234) | easy | 2026-12-06 | [solution](math/0234-the-transformer-learning-rate-schedule) |
