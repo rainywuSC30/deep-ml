@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T02:49:48.601Z",
+  "generated_at": "2026-12-20T03:31:48.557Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -2252,6 +2252,19 @@
       "last_pushed_at": "2026-12-20T02:49:44.879Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:1686": {
+      "kind": "problem",
+      "id": "1686",
+      "title": "Associative Search: Contextual Bandits",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/1686",
+      "path": "problems/1686-associative-search-contextual-bandits",
+      "first_solved_at": "2026-12-20T03:31:47.826Z",
+      "last_pushed_at": "2026-12-20T03:31:47.826Z",
+      "language": "python",
+      "lines": 43
     }
   }
 }
