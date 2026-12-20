@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:34:11.891Z",
+  "generated_at": "2026-12-20T01:42:21.070Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -2202,6 +2202,19 @@
       "path": "math/0061-multi-armed-bandits-regret-and-ucb",
       "first_solved_at": "2026-12-20T01:34:10.233Z",
       "last_pushed_at": "2026-12-20T01:34:10.233Z"
+    },
+    "problem:162": {
+      "kind": "problem",
+      "id": "162",
+      "title": "Upper Confidence Bound (UCB) Action Selection",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/162",
+      "path": "problems/0162-upper-confidence-bound-ucb-action-selection",
+      "first_solved_at": "2026-12-20T01:42:20.226Z",
+      "last_pushed_at": "2026-12-20T01:42:20.226Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
