@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:42:13.183Z",
+  "generated_at": "2026-12-20T01:34:11.891Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -2191,6 +2191,17 @@
       "last_pushed_at": "2026-11-17T13:31:01.531Z",
       "language": "python",
       "lines": 12
+    },
+    "math:61": {
+      "kind": "math",
+      "id": "61",
+      "title": "Multi-Armed Bandits: Regret and UCB",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/61",
+      "path": "math/0061-multi-armed-bandits-regret-and-ucb",
+      "first_solved_at": "2026-12-20T01:34:10.233Z",
+      "last_pushed_at": "2026-12-20T01:34:10.233Z"
     }
   }
 }
