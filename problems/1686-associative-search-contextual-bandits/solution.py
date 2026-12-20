@@ -27,12 +27,14 @@ def associative_bandit(contexts, true_values, noise, epsilon, seed=0, associativ
             a = int(rng.integers(k))
         else:
             a = int(np.argmax(Q[row]))
+        if a == np.argmax(true_values[c]):
+            optimal_count += 1
         reward = true_values[c, a] + noise[t, a]
+        
         N[row, a] += 1
         Q[row, a] += (reward - Q[row, a]) / N[row, a]
         total_reward += reward
-        if a == np.argmax(true_values[c]):
-            optimal_count += 1
+        
     mean_reward = total_reward / T 
     frac_optimal = optimal_count / T 
     return Q, mean_reward, frac_optimal
