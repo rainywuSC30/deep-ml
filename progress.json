@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:42:21.070Z",
+  "generated_at": "2026-12-20T02:17:46.961Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -2215,6 +2215,17 @@
       "last_pushed_at": "2026-12-20T01:42:20.226Z",
       "language": "python",
       "lines": 15
+    },
+    "math:219": {
+      "kind": "math",
+      "id": "219",
+      "title": "Gradient Bandits as Stochastic Gradient Ascent",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/219",
+      "path": "math/0219-gradient-bandits-as-stochastic-gradient-ascent",
+      "first_solved_at": "2026-12-20T02:17:46.291Z",
+      "last_pushed_at": "2026-12-20T02:17:46.291Z"
     }
   }
 }
