@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T02:30:28.901Z",
+  "generated_at": "2026-12-20T02:49:48.601Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -2239,6 +2239,19 @@
       "last_pushed_at": "2026-12-20T02:30:27.977Z",
       "language": "python",
       "lines": 30
+    },
+    "problem:641": {
+      "kind": "problem",
+      "id": "641",
+      "title": "Gibbs Softmax Action Selection",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/641",
+      "path": "problems/0641-gibbs-softmax-action-selection",
+      "first_solved_at": "2026-12-20T02:49:44.879Z",
+      "last_pushed_at": "2026-12-20T02:49:44.879Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
