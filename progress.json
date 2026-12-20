@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T02:17:46.961Z",
+  "generated_at": "2026-12-20T02:30:28.901Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -2226,6 +2226,19 @@
       "path": "math/0219-gradient-bandits-as-stochastic-gradient-ascent",
       "first_solved_at": "2026-12-20T02:17:46.291Z",
       "last_pushed_at": "2026-12-20T02:17:46.291Z"
+    },
+    "problem:163": {
+      "kind": "problem",
+      "id": "163",
+      "title": "Gradient Bandit Action Selection",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/163",
+      "path": "problems/0163-gradient-bandit-action-selection",
+      "first_solved_at": "2026-12-20T02:30:27.977Z",
+      "last_pushed_at": "2026-12-20T02:30:27.977Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
