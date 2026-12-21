@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**185** solved · 124 problems · 1 labs · 59 math · 1 intuition
+**186** solved · 125 problems · 1 labs · 59 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -87,6 +87,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Byte Pair Encoding (BPE) Tokenizer](https://www.deep-ml.com/problems/380) | medium | 2026-12-06 | [solution](problems/0380-byte-pair-encoding-bpe-tokenizer) |
 | [Calculate BIC/AIC for Model Selection](https://www.deep-ml.com/problems/368) | medium | 2026-12-03 | [solution](problems/0368-calculate-bic-aic-for-model-selection) |
 | [Calculate Eigenvalues of a Matrix](https://www.deep-ml.com/problems/6) | medium | 2025-09-01 | [solution](problems/0006-calculate-eigenvalues-of-a-matrix) |
+| [Comprehensive Bandit Algorithm Comparison](https://www.deep-ml.com/problems/544) | medium | 2026-12-21 | [solution](problems/0544-comprehensive-bandit-algorithm-comparison) |
 | [Confidence Intervals versus Prediction Intervals](https://www.deep-ml.com/problems/1362) | medium | 2026-12-01 | [solution](problems/1362-confidence-intervals-versus-prediction-intervals) |
 | [Cross-Validated Prediction with K-Fold Linear Regression](https://www.deep-ml.com/problems/839) | medium | 2026-12-02 | [solution](problems/0839-cross-validated-prediction-with-k-fold-linear-regression) |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-12-06 | [solution](problems/0151-dropout-layer) |
