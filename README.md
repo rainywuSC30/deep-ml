@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**186** solved · 125 problems · 1 labs · 59 math · 1 intuition
+**187** solved · 125 problems · 1 labs · 60 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -153,6 +153,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Bootstrap Resampling: $(1-1/n)^n$ and Out-of-Bag Points](https://www.deep-ml.com/math-problems/82) | easy | 2026-12-02 | [solution](math/0082-bootstrap-resampling-1-1-n-n-and-out-of-bag-points) |
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-12-02 | [solution](math/0001-derivatives-and-gradients) |
 | [Descriptive Statistics](https://www.deep-ml.com/math-problems/18) | easy | 2026-12-02 | [solution](math/0018-descriptive-statistics) |
+| [Discounted Return and the Geometric Series](https://www.deep-ml.com/math-problems/54) | easy | 2026-12-21 | [solution](math/0054-discounted-return-and-the-geometric-series) |
 | [Expectation and Variance Algebra](https://www.deep-ml.com/math-problems/33) | easy | 2026-12-02 | [solution](math/0033-expectation-and-variance-algebra) |
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-09-24 | [solution](math/0009-matrix-basics) |
 | [Model Selection: CV, AIC, and BIC](https://www.deep-ml.com/math-problems/43) | easy | 2026-12-03 | [solution](math/0043-model-selection-cv-aic-and-bic) |
