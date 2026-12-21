@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:05:39.999Z",
+  "generated_at": "2026-12-21T02:39:22.849Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -2276,6 +2276,17 @@
       "path": "math/0028-bayesian-methods",
       "first_solved_at": "2026-12-20T12:05:39.305Z",
       "last_pushed_at": "2026-12-20T12:05:39.305Z"
+    },
+    "math:183": {
+      "kind": "math",
+      "id": "183",
+      "title": "Thompson Sampling: Beta-Bernoulli Posteriors and Exploration by Sampling",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/math-problems/183",
+      "path": "math/0183-thompson-sampling-beta-bernoulli-posteriors-and-exploration-by-sampling",
+      "first_solved_at": "2026-12-21T02:39:20.527Z",
+      "last_pushed_at": "2026-12-21T02:39:20.527Z"
     }
   }
 }
