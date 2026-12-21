@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:20:34.829Z",
+  "generated_at": "2026-12-21T07:40:21.421Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -2350,6 +2350,17 @@
       "last_pushed_at": "2026-12-21T04:20:33.004Z",
       "language": "python",
       "lines": 42
+    },
+    "math:55": {
+      "kind": "math",
+      "id": "55",
+      "title": "Bellman Expectation for State and Action Values",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/55",
+      "path": "math/0055-bellman-expectation-for-state-and-action-values",
+      "first_solved_at": "2026-12-21T07:40:19.582Z",
+      "last_pushed_at": "2026-12-21T07:40:19.582Z"
     }
   }
 }
