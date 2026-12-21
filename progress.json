@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:40:28.402Z",
+  "generated_at": "2026-12-21T03:46:27.195Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -2322,6 +2322,19 @@
       "path": "problems/0165-compute-discounted-return",
       "first_solved_at": "2026-12-21T03:40:26.318Z",
       "last_pushed_at": "2026-12-21T03:40:26.318Z",
+      "language": "python",
+      "lines": 15
+    },
+    "problem:167": {
+      "kind": "problem",
+      "id": "167",
+      "title": "Calculate the Discounted Return for a Given Trajectory",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/167",
+      "path": "problems/0167-calculate-the-discounted-return-for-a-given-trajectory",
+      "first_solved_at": "2026-12-21T03:46:25.070Z",
+      "last_pushed_at": "2026-12-21T03:46:25.070Z",
       "language": "python",
       "lines": 15
     }
