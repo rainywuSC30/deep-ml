@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**199** solved · 134 problems · 1 labs · 63 math · 1 intuition
+**200** solved · 135 problems · 1 labs · 63 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -26,6 +26,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Calculate Root Mean Square Error (RMSE)](https://www.deep-ml.com/problems/71) | easy | 2026-11-17 | [solution](problems/0071-calculate-root-mean-square-error-rmse) |
 | [Calculate the Discounted Return for a Given Trajectory](https://www.deep-ml.com/problems/167) | easy | 2026-12-21 | [solution](problems/0167-calculate-the-discounted-return-for-a-given-trajectory) |
 | [Compare Naive vs Stable Softmax for Attention Scores](https://www.deep-ml.com/problems/962) | easy | 2026-12-04 | [solution](problems/0962-compare-naive-vs-stable-softmax-for-attention-scores) |
+| [Compare Update Strategies in Policy Evaluation](https://www.deep-ml.com/problems/545) | easy | 2026-12-22 | [solution](problems/0545-compare-update-strategies-in-policy-evaluation) |
 | [Compute Discounted Return](https://www.deep-ml.com/problems/165) | easy | 2026-12-21 | [solution](problems/0165-compute-discounted-return) |
 | [Construct Causal Attention Mask via tril and triu Methods](https://www.deep-ml.com/problems/965) | easy | 2026-12-04 | [solution](problems/0965-construct-causal-attention-mask-via-tril-and-triu-methods) |
 | [Convert Vector to Diagonal Matrix](https://www.deep-ml.com/problems/35) | easy | 2026-11-17 | [solution](problems/0035-convert-vector-to-diagonal-matrix) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:58:45.407Z",
+  "generated_at": "2026-12-22T08:14:32.343Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -2461,6 +2461,19 @@
       "last_pushed_at": "2026-12-22T07:58:42.982Z",
       "language": "python",
       "lines": 34
+    },
+    "problem:545": {
+      "kind": "problem",
+      "id": "545",
+      "title": "Compare Update Strategies in Policy Evaluation",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/545",
+      "path": "problems/0545-compare-update-strategies-in-policy-evaluation",
+      "first_solved_at": "2026-12-22T08:14:31.035Z",
+      "last_pushed_at": "2026-12-22T08:14:31.035Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }
