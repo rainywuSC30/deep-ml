@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**193** solved · 129 problems · 1 labs · 62 math · 1 intuition
+**194** solved · 130 problems · 1 labs · 62 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -98,6 +98,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Encoder-Decoder Cross-Attention](https://www.deep-ml.com/problems/1531) | medium | 2026-12-05 | [solution](problems/1531-encoder-decoder-cross-attention) |
 | [Evaluate Expected Value in a Markov Decision Process](https://www.deep-ml.com/problems/166) | medium | 2026-12-21 | [solution](problems/0166-evaluate-expected-value-in-a-markov-decision-process) |
 | [Forward Stepwise Selection Scored by Cp, AIC and BIC](https://www.deep-ml.com/problems/1415) | medium | 2026-12-03 | [solution](problems/1415-forward-stepwise-selection-scored-by-cp-aic-and-bic) |
+| [Gaussian Elimination for Solving Linear Systems](https://www.deep-ml.com/problems/58) | medium | 2026-12-22 | [solution](problems/0058-gaussian-elimination-for-solving-linear-systems) |
 | [Gradient Bandit Action Selection](https://www.deep-ml.com/problems/163) | medium | 2026-12-20 | [solution](problems/0163-gradient-bandit-action-selection) |
 | [Gradient of a Weighted Sum of Squares](https://www.deep-ml.com/problems/1223) | medium | 2026-12-03 | [solution](problems/1223-gradient-of-a-weighted-sum-of-squares) |
 | [Image Segmentation via K-Means Clustering](https://www.deep-ml.com/problems/832) | medium | 2026-11-16 | [solution](problems/0832-image-segmentation-via-k-means-clustering) |
