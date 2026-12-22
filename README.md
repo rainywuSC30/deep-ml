@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**192** solved · 129 problems · 1 labs · 61 math · 1 intuition
+**193** solved · 129 problems · 1 labs · 62 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -202,6 +202,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Scaled Dot-Product Variance: Why Divide by the Square Root of d](https://www.deep-ml.com/math-problems/134) | medium | 2026-12-04 | [solution](math/0134-scaled-dot-product-variance-why-divide-by-the-square-root-of-d) |
 | [Sinusoidal Positional Encodings](https://www.deep-ml.com/math-problems/232) | medium | 2026-12-06 | [solution](math/0232-sinusoidal-positional-encodings) |
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-02 | [solution](math/0032-softmax-and-cross-entropy) |
+| [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-12-22 | [solution](math/0013-solving-linear-systems) |
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-12-03 | [solution](math/0027-statistical-inference) |
 | [The Bootstrap: a Standard Error Without a Formula](https://www.deep-ml.com/math-problems/81) | medium | 2026-12-02 | [solution](math/0081-the-bootstrap-a-standard-error-without-a-formula) |
 | [Thompson Sampling: Beta-Bernoulli Posteriors and Exploration by Sampling](https://www.deep-ml.com/math-problems/183) | medium | 2026-12-21 | [solution](math/0183-thompson-sampling-beta-bernoulli-posteriors-and-exploration-by-sampling) |
