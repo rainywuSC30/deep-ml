@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:03:46.314Z",
+  "generated_at": "2026-12-22T07:14:39.760Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -2435,6 +2435,19 @@
       "path": "math/0056-bellman-optimality-and-the-greedy-policy",
       "first_solved_at": "2026-12-22T07:03:44.553Z",
       "last_pushed_at": "2026-12-22T07:03:44.553Z"
+    },
+    "problem:466": {
+      "kind": "problem",
+      "id": "466",
+      "title": "Optimal Policy Extraction from Q-Values",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/466",
+      "path": "problems/0466-optimal-policy-extraction-from-q-values",
+      "first_solved_at": "2026-12-22T07:14:38.529Z",
+      "last_pushed_at": "2026-12-22T07:14:38.529Z",
+      "language": "python",
+      "lines": 24
     }
   }
 }
