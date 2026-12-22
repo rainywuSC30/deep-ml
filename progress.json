@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:51:20.332Z",
+  "generated_at": "2026-12-22T03:20:57.197Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -2398,6 +2398,19 @@
       "last_pushed_at": "2026-12-22T02:51:19.057Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:464": {
+      "kind": "problem",
+      "id": "464",
+      "title": "Bellman Expectation Equation for State-Value Function",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/464",
+      "path": "problems/0464-bellman-expectation-equation-for-state-value-function",
+      "first_solved_at": "2026-12-22T03:20:55.012Z",
+      "last_pushed_at": "2026-12-22T03:20:55.012Z",
+      "language": "python",
+      "lines": 29
     }
   }
 }
