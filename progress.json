@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:01:12.189Z",
+  "generated_at": "2026-12-22T07:03:46.314Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -2424,6 +2424,17 @@
       "last_pushed_at": "2026-12-22T04:01:10.957Z",
       "language": "python",
       "lines": 38
+    },
+    "math:56": {
+      "kind": "math",
+      "id": "56",
+      "title": "Bellman Optimality and the Greedy Policy",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/56",
+      "path": "math/0056-bellman-optimality-and-the-greedy-policy",
+      "first_solved_at": "2026-12-22T07:03:44.553Z",
+      "last_pushed_at": "2026-12-22T07:03:44.553Z"
     }
   }
 }
