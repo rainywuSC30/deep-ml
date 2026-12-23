@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:14:32.343Z",
+  "generated_at": "2026-12-23T03:36:54.768Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -2474,6 +2474,17 @@
       "last_pushed_at": "2026-12-22T08:14:31.035Z",
       "language": "python",
       "lines": 27
+    },
+    "math:221": {
+      "kind": "math",
+      "id": "221",
+      "title": "The Policy Improvement Theorem",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/221",
+      "path": "math/0221-the-policy-improvement-theorem",
+      "first_solved_at": "2026-12-23T03:36:53.886Z",
+      "last_pushed_at": "2026-12-23T03:36:53.886Z"
     }
   }
 }
