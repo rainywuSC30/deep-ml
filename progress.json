@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:26:24.112Z",
+  "generated_at": "2026-12-24T04:34:06.533Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -2498,6 +2498,19 @@
       "last_pushed_at": "2026-12-24T03:26:22.594Z",
       "language": "python",
       "lines": 29
+    },
+    "problem:467": {
+      "kind": "problem",
+      "id": "467",
+      "title": "Policy Iteration for Markov Decision Processes",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/467",
+      "path": "problems/0467-policy-iteration-for-markov-decision-processes",
+      "first_solved_at": "2026-12-24T04:34:05.795Z",
+      "last_pushed_at": "2026-12-24T04:34:05.795Z",
+      "language": "python",
+      "lines": 54
     }
   }
 }
