@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**415** solved · 314 problems · 4 labs · 93 math · 4 intuition
+**416** solved · 314 problems · 4 labs · 94 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -373,6 +373,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Common Distributions I: Bernoulli, Binomial, Uniform](https://www.deep-ml.com/math-problems/21) | medium | 2026-12-02 | [solution](math/0021-common-distributions-i-bernoulli-binomial-uniform) |
 | [Common Distributions II: Normal, Poisson, Exponential](https://www.deep-ml.com/math-problems/22) | medium | 2026-12-02 | [solution](math/0022-common-distributions-ii-normal-poisson-exponential) |
 | [Confidence Intervals vs Prediction Intervals](https://www.deep-ml.com/math-problems/77) | medium | 2026-12-01 | [solution](math/0077-confidence-intervals-vs-prediction-intervals) |
+| [Contraction of the Bellman Operators and Value-Iteration Error](https://www.deep-ml.com/math-problems/220) | medium | 2026-12-25 | [solution](math/0220-contraction-of-the-bellman-operators-and-value-iteration-error) |
 | [Contrastive, Triplet and N-Pairs Losses: One Family, Three Margins](https://www.deep-ml.com/math-problems/426) | medium | 2026-12-14 | [solution](math/0426-contrastive-triplet-and-n-pairs-losses-one-family-three-margins) |
 | [Determinants and Trace](https://www.deep-ml.com/math-problems/11) | medium | 2026-12-02 | [solution](math/0011-determinants-and-trace) |
 | [ELBO Decomposition with Gaussian KL](https://www.deep-ml.com/math-problems/136) | medium | 2026-12-13 | [solution](math/0136-elbo-decomposition-with-gaussian-kl) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:11:06.116Z",
+  "generated_at": "2026-12-25T08:31:42.292Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5209,6 +5209,17 @@
       "last_pushed_at": "2026-12-18T11:34:23.612Z",
       "language": "python",
       "lines": 61
+    },
+    "math:220": {
+      "kind": "math",
+      "id": "220",
+      "title": "Contraction of the Bellman Operators and Value-Iteration Error",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/220",
+      "path": "math/0220-contraction-of-the-bellman-operators-and-value-iteration-error",
+      "first_solved_at": "2026-12-25T08:31:41.664Z",
+      "last_pushed_at": "2026-12-25T08:31:41.664Z"
     }
   }
 }
