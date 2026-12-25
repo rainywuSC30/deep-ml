@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:34:06.533Z",
+  "generated_at": "2026-12-25T03:31:33.678Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -2511,6 +2511,19 @@
       "last_pushed_at": "2026-12-24T04:34:05.795Z",
       "language": "python",
       "lines": 54
+    },
+    "problem:546": {
+      "kind": "problem",
+      "id": "546",
+      "title": "Policy Iteration on Jack's Car Rental",
+      "difficulty": "hard",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/546",
+      "path": "problems/0546-policy-iteration-on-jack-s-car-rental",
+      "first_solved_at": "2026-12-25T03:31:32.714Z",
+      "last_pushed_at": "2026-12-25T03:31:32.714Z",
+      "language": "python",
+      "lines": 99
     }
   }
 }
