@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:31:42.292Z",
+  "generated_at": "2026-12-25T08:54:49.989Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5220,6 +5220,19 @@
       "path": "math/0220-contraction-of-the-bellman-operators-and-value-iteration-error",
       "first_solved_at": "2026-12-25T08:31:41.664Z",
       "last_pushed_at": "2026-12-25T08:31:41.664Z"
+    },
+    "problem:157": {
+      "kind": "problem",
+      "id": "157",
+      "title": "Implement the Bellman Equation for Value Iteration",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/157",
+      "path": "problems/0157-implement-the-bellman-equation-for-value-iteration",
+      "first_solved_at": "2026-12-25T08:54:49.318Z",
+      "last_pushed_at": "2026-12-25T08:54:49.318Z",
+      "language": "python",
+      "lines": 24
     }
   }
 }
