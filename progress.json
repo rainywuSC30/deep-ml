@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:43:10.713Z",
+  "generated_at": "2026-12-25T09:43:13.442Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5360,7 +5360,7 @@
       "url": "https://www.deep-ml.com/math-problems/218",
       "path": "math/0218-sample-averages-vs-constant-step-size-recency-weighting",
       "first_solved_at": "2026-12-19T10:04:48.920Z",
-      "last_pushed_at": "2026-12-19T10:04:48.920Z"
+      "last_pushed_at": "2026-12-25T09:43:13.437Z"
     },
     "problem:161": {
       "kind": "problem",
