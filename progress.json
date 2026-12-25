@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:54:49.989Z",
+  "generated_at": "2026-12-25T09:41:04.098Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5233,6 +5233,19 @@
       "last_pushed_at": "2026-12-25T08:54:49.318Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:164": {
+      "kind": "problem",
+      "id": "164",
+      "title": "Gambler's Problem: Value Iteration",
+      "difficulty": "hard",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/164",
+      "path": "problems/0164-gambler-s-problem-value-iteration",
+      "first_solved_at": "2026-12-25T09:41:03.354Z",
+      "last_pushed_at": "2026-12-25T09:41:03.354Z",
+      "language": "python",
+      "lines": 36
     }
   }
 }
