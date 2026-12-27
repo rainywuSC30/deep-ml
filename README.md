@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**435** solved · 331 problems · 4 labs · 96 math · 4 intuition
+**436** solved · 332 problems · 4 labs · 96 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -208,6 +208,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Encoder-Decoder Cross-Attention](https://www.deep-ml.com/problems/1531) | medium | 2026-12-05 | [solution](problems/1531-encoder-decoder-cross-attention) |
 | [Epsilon-Greedy Action Selection for n-Armed Bandit](https://www.deep-ml.com/problems/158) | medium | 2026-12-19 | [solution](problems/0158-epsilon-greedy-action-selection-for-n-armed-bandit) |
 | [Evaluate Expected Value in a Markov Decision Process](https://www.deep-ml.com/problems/166) | medium | 2026-12-21 | [solution](problems/0166-evaluate-expected-value-in-a-markov-decision-process) |
+| [Every-Visit Monte Carlo Prediction](https://www.deep-ml.com/problems/512) | medium | 2026-12-27 | [solution](problems/0512-every-visit-monte-carlo-prediction) |
 | [Feature Density and Approximation Quality](https://www.deep-ml.com/problems/607) | medium | 2026-11-27 | [solution](problems/0607-feature-density-and-approximation-quality) |
 | [Find Captain Redbeard's Hidden Treasure](https://www.deep-ml.com/problems/127) | medium | 2026-11-28 | [solution](problems/0127-find-captain-redbeard-s-hidden-treasure) |
 | [Find the Best Gini-Based Split for a Binary Decision Tree](https://www.deep-ml.com/problems/138) | medium | 2026-11-22 | [solution](problems/0138-find-the-best-gini-based-split-for-a-binary-decision-tree) |

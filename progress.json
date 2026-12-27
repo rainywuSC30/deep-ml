@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:51:57.104Z",
+  "generated_at": "2026-12-27T13:57:24.446Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5463,6 +5463,19 @@
       "last_pushed_at": "2026-12-27T13:51:55.864Z",
       "language": "python",
       "lines": 47
+    },
+    "problem:512": {
+      "kind": "problem",
+      "id": "512",
+      "title": "Every-Visit Monte Carlo Prediction",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/512",
+      "path": "problems/0512-every-visit-monte-carlo-prediction",
+      "first_solved_at": "2026-12-27T13:57:23.440Z",
+      "last_pushed_at": "2026-12-27T13:57:23.440Z",
+      "language": "python",
+      "lines": 44
     }
   }
 }
