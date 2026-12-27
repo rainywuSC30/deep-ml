@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**433** solved · 330 problems · 4 labs · 95 math · 4 intuition
+**434** solved · 330 problems · 4 labs · 96 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -363,6 +363,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Descriptive Statistics](https://www.deep-ml.com/math-problems/18) | easy | 2026-12-02 | [solution](math/0018-descriptive-statistics) |
 | [Discounted Return and the Geometric Series](https://www.deep-ml.com/math-problems/54) | easy | 2026-12-21 | [solution](math/0054-discounted-return-and-the-geometric-series) |
 | [Expectation and Variance Algebra](https://www.deep-ml.com/math-problems/33) | easy | 2026-12-02 | [solution](math/0033-expectation-and-variance-algebra) |
+| [First-Visit vs Every-Visit Monte Carlo: Bias and Standard Error](https://www.deep-ml.com/math-problems/222) | easy | 2026-12-27 | [solution](math/0222-first-visit-vs-every-visit-monte-carlo-bias-and-standard-error) |
 | [Gradient Descent Updates](https://www.deep-ml.com/math-problems/5) | easy | 2026-12-11 | [solution](math/0005-gradient-descent-updates) |
 | [Greedy Decoding versus Beam Search: the Worked Example](https://www.deep-ml.com/math-problems/483) | easy | 2026-12-06 | [solution](math/0483-greedy-decoding-versus-beam-search-the-worked-example) |
 | [LSTM Parameter Count and Gate Arithmetic](https://www.deep-ml.com/math-problems/159) | easy | 2026-12-17 | [solution](math/0159-lstm-parameter-count-and-gate-arithmetic) |

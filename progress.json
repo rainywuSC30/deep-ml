@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:25:07.900Z",
+  "generated_at": "2026-12-27T13:24:59.688Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5439,6 +5439,17 @@
       "last_pushed_at": "2026-12-27T08:25:07.061Z",
       "language": "python",
       "lines": 62
+    },
+    "math:222": {
+      "kind": "math",
+      "id": "222",
+      "title": "First-Visit vs Every-Visit Monte Carlo: Bias and Standard Error",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/222",
+      "path": "math/0222-first-visit-vs-every-visit-monte-carlo-bias-and-standard-error",
+      "first_solved_at": "2026-12-27T13:24:58.472Z",
+      "last_pushed_at": "2026-12-27T13:24:58.472Z"
     }
   }
 }
