@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**431** solved · 328 problems · 4 labs · 95 math · 4 intuition
+**432** solved · 329 problems · 4 labs · 95 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -45,6 +45,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Compare Update Strategies in Policy Evaluation](https://www.deep-ml.com/problems/545) | easy | 2026-12-22 | [solution](problems/0545-compare-update-strategies-in-policy-evaluation) |
 | [Compute Discounted Return](https://www.deep-ml.com/problems/165) | easy | 2026-12-21 | [solution](problems/0165-compute-discounted-return) |
 | [Compute Multi-class Cross-Entropy Loss](https://www.deep-ml.com/problems/134) | easy | 2026-11-18 | [solution](problems/0134-compute-multi-class-cross-entropy-loss) |
+| [Compute RL Backup Operations for Value Functions](https://www.deep-ml.com/problems/558) | easy | 2026-12-27 | [solution](problems/0558-compute-rl-backup-operations-for-value-functions) |
 | [Compute the Cross Product of Two 3D Vectors](https://www.deep-ml.com/problems/118) | easy | 2026-11-18 | [solution](problems/0118-compute-the-cross-product-of-two-3d-vectors) |
 | [Construct Causal Attention Mask via tril and triu Methods](https://www.deep-ml.com/problems/965) | easy | 2026-12-04 | [solution](problems/0965-construct-causal-attention-mask-via-tril-and-triu-methods) |
 | [Convert Vector to Diagonal Matrix](https://www.deep-ml.com/problems/35) | easy | 2026-11-17 | [solution](problems/0035-convert-vector-to-diagonal-matrix) |
