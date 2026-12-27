@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:45:12.927Z",
+  "generated_at": "2026-12-27T07:18:56.189Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5400,6 +5400,19 @@
       "last_pushed_at": "2026-12-27T06:45:12.037Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:469": {
+      "kind": "problem",
+      "id": "469",
+      "title": "Generalized Policy Iteration (GPI) Simulation",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/469",
+      "path": "problems/0469-generalized-policy-iteration-gpi-simulation",
+      "first_solved_at": "2026-12-27T07:18:55.353Z",
+      "last_pushed_at": "2026-12-27T07:18:55.353Z",
+      "language": "python",
+      "lines": 45
     }
   }
 }
