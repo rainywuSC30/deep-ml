@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:57:24.446Z",
+  "generated_at": "2026-12-27T13:57:40.620Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5473,7 +5473,7 @@
       "url": "https://www.deep-ml.com/problems/512",
       "path": "problems/0512-every-visit-monte-carlo-prediction",
       "first_solved_at": "2026-12-27T13:57:23.440Z",
-      "last_pushed_at": "2026-12-27T13:57:23.440Z",
+      "last_pushed_at": "2026-12-27T13:57:39.593Z",
       "language": "python",
       "lines": 44
     }
