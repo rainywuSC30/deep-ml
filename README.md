@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**429** solved · 326 problems · 4 labs · 95 math · 4 intuition
+**430** solved · 327 problems · 4 labs · 95 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -153,6 +153,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Vector Norms (L1/L2/L-inf) and the Frobenius Norm](https://www.deep-ml.com/problems/328) | easy | 2026-09-24 | [solution](problems/0328-vector-norms-l1-l2-l-inf-and-the-frobenius-norm) |
 | [Apriori Frequent Itemset Mining](https://www.deep-ml.com/problems/144) | medium | 2026-11-23 | [solution](problems/0144-apriori-frequent-itemset-mining) |
 | [Associative Search: Contextual Bandits](https://www.deep-ml.com/problems/1686) | medium | 2026-12-20 | [solution](problems/1686-associative-search-contextual-bandits) |
+| [Asynchronous Dynamic Programming for Value Iteration](https://www.deep-ml.com/problems/468) | medium | 2026-12-27 | [solution](problems/0468-asynchronous-dynamic-programming-for-value-iteration) |
 | [Backpropagation Gradients for a Dense Layer](https://www.deep-ml.com/problems/1076) | medium | 2026-12-16 | [solution](problems/1076-backpropagation-gradients-for-a-dense-layer) |
 | [Bahdanau Additive Attention](https://www.deep-ml.com/problems/1383) | medium | 2026-12-04 | [solution](problems/1383-bahdanau-additive-attention) |
 | [Batched Attention Score Computation for Multiple Heads](https://www.deep-ml.com/problems/966) | medium | 2026-12-04 | [solution](problems/0966-batched-attention-score-computation-for-multiple-heads) |

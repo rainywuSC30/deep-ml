@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:43:13.442Z",
+  "generated_at": "2026-12-27T06:45:12.927Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5387,6 +5387,19 @@
       "last_pushed_at": "2026-12-19T10:32:26.444Z",
       "language": "python",
       "lines": 31
+    },
+    "problem:468": {
+      "kind": "problem",
+      "id": "468",
+      "title": "Asynchronous Dynamic Programming for Value Iteration",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/468",
+      "path": "problems/0468-asynchronous-dynamic-programming-for-value-iteration",
+      "first_solved_at": "2026-12-27T06:45:12.037Z",
+      "last_pushed_at": "2026-12-27T06:45:12.037Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
