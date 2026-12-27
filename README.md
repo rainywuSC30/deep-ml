@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**432** solved · 329 problems · 4 labs · 95 math · 4 intuition
+**433** solved · 330 problems · 4 labs · 95 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -297,6 +297,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Proximity Matrices and Their Low-Rank Factorizations: Common Neighbours, Adamic-Adar, Katz and GraRep](https://www.deep-ml.com/problems/1902) | medium | 2026-12-11 | [solution](problems/1902-proximity-matrices-and-their-low-rank-factorizations-common-neighbours-adamic-adar-katz-and-grarep) |
 | [Quadratic Discriminant Analysis (QDA) Classifier](https://www.deep-ml.com/problems/799) | medium | 2026-12-02 | [solution](problems/0799-quadratic-discriminant-analysis-qda-classifier) |
 | [Quotient Rule for Derivatives](https://www.deep-ml.com/problems/312) | medium | 2026-11-28 | [solution](problems/0312-quotient-rule-for-derivatives) |
+| [RL Backup Diagram Generator](https://www.deep-ml.com/problems/613) | medium | 2026-12-27 | [solution](problems/0613-rl-backup-diagram-generator) |
 | [RSE, R-Squared and the F-Statistic](https://www.deep-ml.com/problems/1361) | medium | 2026-12-01 | [solution](problems/1361-rse-r-squared-and-the-f-statistic) |
 | [Silhouette Score for Clustering Evaluation](https://www.deep-ml.com/problems/254) | medium | 2026-11-24 | [solution](problems/0254-silhouette-score-for-clustering-evaluation) |
 | [Simple Convolutional 2D Layer](https://www.deep-ml.com/problems/41) | medium | 2026-11-28 | [solution](problems/0041-simple-convolutional-2d-layer) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:36:33.545Z",
+  "generated_at": "2026-12-27T08:25:07.900Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5426,6 +5426,19 @@
       "last_pushed_at": "2026-12-27T07:36:32.719Z",
       "language": "python",
       "lines": 37
+    },
+    "problem:613": {
+      "kind": "problem",
+      "id": "613",
+      "title": "RL Backup Diagram Generator",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/613",
+      "path": "problems/0613-rl-backup-diagram-generator",
+      "first_solved_at": "2026-12-27T08:25:07.061Z",
+      "last_pushed_at": "2026-12-27T08:25:07.061Z",
+      "language": "python",
+      "lines": 62
     }
   }
 }
