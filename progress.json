@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:24:59.688Z",
+  "generated_at": "2026-12-27T13:51:57.104Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5450,6 +5450,19 @@
       "path": "math/0222-first-visit-vs-every-visit-monte-carlo-bias-and-standard-error",
       "first_solved_at": "2026-12-27T13:24:58.472Z",
       "last_pushed_at": "2026-12-27T13:24:58.472Z"
+    },
+    "problem:272": {
+      "kind": "problem",
+      "id": "272",
+      "title": "First-Visit Monte Carlo Prediction",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/272",
+      "path": "problems/0272-first-visit-monte-carlo-prediction",
+      "first_solved_at": "2026-12-27T13:51:55.864Z",
+      "last_pushed_at": "2026-12-27T13:51:55.864Z",
+      "language": "python",
+      "lines": 47
     }
   }
 }

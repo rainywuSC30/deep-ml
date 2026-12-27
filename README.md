@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**434** solved · 330 problems · 4 labs · 96 math · 4 intuition
+**435** solved · 331 problems · 4 labs · 96 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -211,6 +211,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Feature Density and Approximation Quality](https://www.deep-ml.com/problems/607) | medium | 2026-11-27 | [solution](problems/0607-feature-density-and-approximation-quality) |
 | [Find Captain Redbeard's Hidden Treasure](https://www.deep-ml.com/problems/127) | medium | 2026-11-28 | [solution](problems/0127-find-captain-redbeard-s-hidden-treasure) |
 | [Find the Best Gini-Based Split for a Binary Decision Tree](https://www.deep-ml.com/problems/138) | medium | 2026-11-22 | [solution](problems/0138-find-the-best-gini-based-split-for-a-binary-decision-tree) |
+| [First-Visit Monte Carlo Prediction](https://www.deep-ml.com/problems/272) | medium | 2026-12-27 | [solution](problems/0272-first-visit-monte-carlo-prediction) |
 | [Forget-Gate Bias and the Gradient Horizon](https://www.deep-ml.com/problems/1433) | medium | 2026-12-17 | [solution](problems/1433-forget-gate-bias-and-the-gradient-horizon) |
 | [Forward Stepwise Selection Scored by Cp, AIC and BIC](https://www.deep-ml.com/problems/1415) | medium | 2026-12-03 | [solution](problems/1415-forward-stepwise-selection-scored-by-cp-aic-and-bic) |
 | [Gaussian Elimination for Solving Linear Systems](https://www.deep-ml.com/problems/58) | medium | 2026-12-22 | [solution](problems/0058-gaussian-elimination-for-solving-linear-systems) |
