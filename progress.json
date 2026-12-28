@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:32:07.622Z",
+  "generated_at": "2026-12-28T05:24:34.636Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5515,6 +5515,19 @@
       "last_pushed_at": "2026-12-28T04:32:06.130Z",
       "language": "python",
       "lines": 47
+    },
+    "problem:471": {
+      "kind": "problem",
+      "id": "471",
+      "title": "Epsilon-Soft On-Policy Monte Carlo Control",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/471",
+      "path": "problems/0471-epsilon-soft-on-policy-monte-carlo-control",
+      "first_solved_at": "2026-12-28T05:24:33.174Z",
+      "last_pushed_at": "2026-12-28T05:24:33.174Z",
+      "language": "python",
+      "lines": 51
     }
   }
 }

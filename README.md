@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**439** solved · 335 problems · 4 labs · 96 math · 4 intuition
+**440** solved · 336 problems · 4 labs · 96 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -208,6 +208,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Embedded Reber Grammar: Generator and Checker](https://www.deep-ml.com/problems/1432) | medium | 2026-12-19 | [solution](problems/1432-embedded-reber-grammar-generator-and-checker) |
 | [Encoder-Decoder Cross-Attention](https://www.deep-ml.com/problems/1531) | medium | 2026-12-05 | [solution](problems/1531-encoder-decoder-cross-attention) |
 | [Epsilon-Greedy Action Selection for n-Armed Bandit](https://www.deep-ml.com/problems/158) | medium | 2026-12-19 | [solution](problems/0158-epsilon-greedy-action-selection-for-n-armed-bandit) |
+| [Epsilon-Soft On-Policy Monte Carlo Control](https://www.deep-ml.com/problems/471) | medium | 2026-12-28 | [solution](problems/0471-epsilon-soft-on-policy-monte-carlo-control) |
 | [Evaluate Expected Value in a Markov Decision Process](https://www.deep-ml.com/problems/166) | medium | 2026-12-21 | [solution](problems/0166-evaluate-expected-value-in-a-markov-decision-process) |
 | [Every-Visit Monte Carlo Prediction](https://www.deep-ml.com/problems/512) | medium | 2026-12-27 | [solution](problems/0512-every-visit-monte-carlo-prediction) |
 | [Feature Density and Approximation Quality](https://www.deep-ml.com/problems/607) | medium | 2026-11-27 | [solution](problems/0607-feature-density-and-approximation-quality) |
