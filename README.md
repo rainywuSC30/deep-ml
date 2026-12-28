@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**436** solved · 332 problems · 4 labs · 96 math · 4 intuition
+**437** solved · 333 problems · 4 labs · 96 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -169,6 +169,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Binary Cross-Entropy from Logits](https://www.deep-ml.com/problems/1229) | medium | 2026-12-13 | [solution](problems/1229-binary-cross-entropy-from-logits) |
 | [Binomial Distribution Probability](https://www.deep-ml.com/problems/79) | medium | 2026-11-27 | [solution](problems/0079-binomial-distribution-probability) |
 | [Birthday Problem Probability](https://www.deep-ml.com/problems/246) | medium | 2026-11-27 | [solution](problems/0246-birthday-problem-probability) |
+| [Blackjack with Monte Carlo Prediction](https://www.deep-ml.com/problems/513) | medium | 2026-12-28 | [solution](problems/0513-blackjack-with-monte-carlo-prediction) |
 | [BLEU Score for Text Generation](https://www.deep-ml.com/problems/321) | medium | 2026-12-07 | [solution](problems/0321-bleu-score-for-text-generation) |
 | [Build Scaled Dot-Product Attention](https://www.deep-ml.com/problems/490) | medium | 2026-12-04 | [solution](problems/0490-build-scaled-dot-product-attention) |
 | [Byte Pair Encoding (BPE) Tokenizer](https://www.deep-ml.com/problems/380) | medium | 2026-12-06 | [solution](problems/0380-byte-pair-encoding-bpe-tokenizer) |

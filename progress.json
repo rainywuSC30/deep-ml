@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:57:40.620Z",
+  "generated_at": "2026-12-28T03:22:36.327Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5476,6 +5476,19 @@
       "last_pushed_at": "2026-12-27T13:57:39.593Z",
       "language": "python",
       "lines": 44
+    },
+    "problem:513": {
+      "kind": "problem",
+      "id": "513",
+      "title": "Blackjack with Monte Carlo Prediction",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/513",
+      "path": "problems/0513-blackjack-with-monte-carlo-prediction",
+      "first_solved_at": "2026-12-28T03:22:34.917Z",
+      "last_pushed_at": "2026-12-28T03:22:34.917Z",
+      "language": "python",
+      "lines": 72
     }
   }
 }
