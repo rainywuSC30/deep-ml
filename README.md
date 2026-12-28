@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**437** solved · 333 problems · 4 labs · 96 math · 4 intuition
+**438** solved · 334 problems · 4 labs · 96 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -282,6 +282,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Message Passing with Edge Features and Scatter Aggregation](https://www.deep-ml.com/problems/1478) | medium | 2026-12-12 | [solution](problems/1478-message-passing-with-edge-features-and-scatter-aggregation) |
 | [Mixed Precision Training](https://www.deep-ml.com/problems/160) | medium | 2026-11-24 | [solution](problems/0160-mixed-precision-training) |
 | [Monte Carlo Estimate of Expected Value in a Bidding Game](https://www.deep-ml.com/problems/1146) | medium | 2026-11-27 | [solution](problems/1146-monte-carlo-estimate-of-expected-value-in-a-bidding-game) |
+| [Monte Carlo Q-Value Estimation](https://www.deep-ml.com/problems/547) | medium | 2026-12-28 | [solution](problems/0547-monte-carlo-q-value-estimation) |
 | [Multi-Head Attention via Head Stacking](https://www.deep-ml.com/problems/958) | medium | 2026-12-04 | [solution](problems/0958-multi-head-attention-via-head-stacking) |
 | [Multi-Head Attention with Combined QKV Weight Matrix](https://www.deep-ml.com/problems/959) | medium | 2026-12-04 | [solution](problems/0959-multi-head-attention-with-combined-qkv-weight-matrix) |
 | [Multinomial Logistic Regression with a Baseline Category](https://www.deep-ml.com/problems/1368) | medium | 2026-12-02 | [solution](problems/1368-multinomial-logistic-regression-with-a-baseline-category) |

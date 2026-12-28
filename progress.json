@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T03:22:36.327Z",
+  "generated_at": "2026-12-28T03:58:48.086Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5489,6 +5489,19 @@
       "last_pushed_at": "2026-12-28T03:22:34.917Z",
       "language": "python",
       "lines": 72
+    },
+    "problem:547": {
+      "kind": "problem",
+      "id": "547",
+      "title": "Monte Carlo Q-Value Estimation",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/547",
+      "path": "problems/0547-monte-carlo-q-value-estimation",
+      "first_solved_at": "2026-12-28T03:58:42.450Z",
+      "last_pushed_at": "2026-12-28T03:58:42.450Z",
+      "language": "python",
+      "lines": 43
     }
   }
 }
