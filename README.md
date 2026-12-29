@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**441** solved · 336 problems · 4 labs · 97 math · 4 intuition
+**442** solved · 336 problems · 4 labs · 98 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -456,6 +456,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Interpolation and Double Descent](https://www.deep-ml.com/math-problems/118) | hard | 2026-12-01 | [solution](math/0118-interpolation-and-double-descent) |
 | [KL Divergence](https://www.deep-ml.com/math-problems/25) | hard | 2026-12-13 | [solution](math/0025-kl-divergence) |
 | [Maximum Likelihood and MAP](https://www.deep-ml.com/math-problems/26) | hard | 2026-12-03 | [solution](math/0026-maximum-likelihood-and-map) |
+| [Ordinary vs Weighted Importance Sampling](https://www.deep-ml.com/math-problems/223) | hard | 2026-12-29 | [solution](math/0223-ordinary-vs-weighted-importance-sampling) |
 | [Recurrent Networks, Weight Sharing and Vanishing Gradients](https://www.deep-ml.com/math-problems/117) | hard | 2026-12-15 | [solution](math/0117-recurrent-networks-weight-sharing-and-vanishing-gradients) |
 | [Ridge vs Lasso: Constraint Geometry and Soft-Thresholding](https://www.deep-ml.com/math-problems/94) | hard | 2026-12-03 | [solution](math/0094-ridge-vs-lasso-constraint-geometry-and-soft-thresholding) |
 | [Spectral Graph Convolution and Chebyshev Filters](https://www.deep-ml.com/math-problems/193) | hard | 2026-12-11 | [solution](math/0193-spectral-graph-convolution-and-chebyshev-filters) |

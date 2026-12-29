@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:35:58.308Z",
+  "generated_at": "2026-12-29T06:20:06.373Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5539,6 +5539,17 @@
       "path": "math/0060-importance-sampling-ratios-for-off-policy-evaluation",
       "first_solved_at": "2026-12-29T03:35:56.621Z",
       "last_pushed_at": "2026-12-29T03:35:56.621Z"
+    },
+    "math:223": {
+      "kind": "math",
+      "id": "223",
+      "title": "Ordinary vs Weighted Importance Sampling",
+      "difficulty": "hard",
+      "category": "Reinforcement Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/223",
+      "path": "math/0223-ordinary-vs-weighted-importance-sampling",
+      "first_solved_at": "2026-12-29T06:20:04.594Z",
+      "last_pushed_at": "2026-12-29T06:20:04.594Z"
     }
   }
 }
