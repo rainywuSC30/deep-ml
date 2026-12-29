@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:24:34.636Z",
+  "generated_at": "2026-12-29T03:35:58.308Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5528,6 +5528,17 @@
       "last_pushed_at": "2026-12-28T05:24:33.174Z",
       "language": "python",
       "lines": 51
+    },
+    "math:60": {
+      "kind": "math",
+      "id": "60",
+      "title": "Importance Sampling Ratios for Off-Policy Evaluation",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/60",
+      "path": "math/0060-importance-sampling-ratios-for-off-policy-evaluation",
+      "first_solved_at": "2026-12-29T03:35:56.621Z",
+      "last_pushed_at": "2026-12-29T03:35:56.621Z"
     }
   }
 }

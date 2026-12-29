@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**440** solved · 336 problems · 4 labs · 96 math · 4 intuition
+**441** solved · 336 problems · 4 labs · 97 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -405,6 +405,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gradient Bandits as Stochastic Gradient Ascent](https://www.deep-ml.com/math-problems/219) | medium | 2026-12-20 | [solution](math/0219-gradient-bandits-as-stochastic-gradient-ascent) |
 | [Graph Auto-Encoder Losses: Reconstruction BCE, Positive Reweighting and the VGAE KL](https://www.deep-ml.com/math-problems/540) | medium | 2026-12-13 | [solution](math/0540-graph-auto-encoder-losses-reconstruction-bce-positive-reweighting-and-the-vgae-kl) |
 | [GraphEDM: One Loss Behind Every Graph Embedding Method](https://www.deep-ml.com/math-problems/537) | medium | 2026-12-10 | [solution](math/0537-graphedm-one-loss-behind-every-graph-embedding-method) |
+| [Importance Sampling Ratios for Off-Policy Evaluation](https://www.deep-ml.com/math-problems/60) | medium | 2026-12-29 | [solution](math/0060-importance-sampling-ratios-for-off-policy-evaluation) |
 | [Information Theory: Entropy](https://www.deep-ml.com/math-problems/24) | medium | 2026-12-13 | [solution](math/0024-information-theory-entropy) |
 | [Instrumental Variables and the Wald Estimator](https://www.deep-ml.com/math-problems/177) | medium | 2026-11-30 | [solution](math/0177-instrumental-variables-and-the-wald-estimator) |
 | [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-12-02 | [solution](math/0012-inverse-and-rank) |
