@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:37:26.521Z",
+  "generated_at": "2026-12-30T03:47:46.583Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5560,9 +5560,9 @@
       "url": "https://www.deep-ml.com/problems/472",
       "path": "problems/0472-off-policy-monte-carlo-prediction-with-importance-sampling",
       "first_solved_at": "2026-12-30T03:37:25.469Z",
-      "last_pushed_at": "2026-12-30T03:37:25.469Z",
+      "last_pushed_at": "2026-12-30T03:47:45.633Z",
       "language": "python",
-      "lines": 47
+      "lines": 48
     }
   }
 }

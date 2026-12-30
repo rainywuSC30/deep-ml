@@ -14,34 +14,34 @@ def off_policy_mc_prediction(episodes, target_policy, behavior_policy, gamma, st
     Returns:
         Tuple of (ordinary_is_estimate, weighted_is_estimate), both rounded to 4 decimals
     """
-    Vs, rho = [], []
+    weighted_sum, weight_sum = 0, 0
+    n = 0
     for episode in episodes:
-        G = []
-        mp = {}
-        for i, (s, a, r) in enumerate(episode):
-            G.append(r)
-            if s not in mp:
-                mp[s] = i 
-        g = 0
-        for t in range(len(G) - 1, -1, -1):
-            G[t] += gamma * g 
-            g = G[t]
-        if state in mp:
-            Vs.append(G[mp[state]])  
-        else: 
+        start = next(
+            (i for i, (s, _, _) in enumerate(episode) if s == state),
+            None
+        )
+        if start is None:
             continue
-        ins = 1
-        for i in range(len(episode) - 1, -1, -1):
-            s, a, r = episode[i]
-            if i < mp[state]:
-                break
-            ins *= target_policy[(s, a)] / behavior_policy[(s, a)] if (s, a) in target_policy else 0
-        rho.append(ins)
-    if len(Vs) == 0: 
-        return 0, 0
-    ordinary_IS = sum([p * g for p, g in zip(rho, Vs)]) / len(Vs)
-    if sum(rho) == 0:
-        weighted_IS = 0
-    else:
-        weighted_IS = sum([p * g for p, g in zip(rho, Vs)]) / sum(rho)
+        G, rho = 0, 1
+        for t in range(len(episode) - 1, start - 1, -1):
+            s, a, r = episode[t]
+            G = r + gamma * G 
+            rho *= target_policy.get((s, a), 0) / behavior_policy[(s, a)]
+        weight_sum += rho 
+        weighted_sum += rho *  G 
+        n += 1
+    ordinary_IS = weighted_sum / n if n else 0
+    weighted_IS = weighted_sum / weight_sum if weight_sum  else 0
     return round(ordinary_IS, 4), round(weighted_IS, 4)
+
+
+
+
+
+
+
+
+
+
+
