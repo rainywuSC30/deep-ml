@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**443** solved · 337 problems · 4 labs · 98 math · 4 intuition
+**444** solved · 338 problems · 4 labs · 98 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -320,6 +320,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Truncated SVD Rank-r Approximation of Weight Updates](https://www.deep-ml.com/problems/872) | medium | 2026-12-11 | [solution](problems/0872-truncated-svd-rank-r-approximation-of-weight-updates) |
 | [Variance Inflation Factors](https://www.deep-ml.com/problems/1364) | medium | 2026-12-01 | [solution](problems/1364-variance-inflation-factors) |
 | [Vectorized K-Means with Broadcasting](https://www.deep-ml.com/problems/1465) | medium | 2026-11-16 | [solution](problems/1465-vectorized-k-means-with-broadcasting) |
+| [Weighted Importance Sampling for Off-Policy Estimation](https://www.deep-ml.com/problems/473) | medium | 2026-12-30 | [solution](problems/0473-weighted-importance-sampling-for-off-policy-estimation) |
 | [Word2Vec Skip-Gram with Negative Sampling](https://www.deep-ml.com/problems/1398) | medium | 2026-12-10 | [solution](problems/1398-word2vec-skip-gram-with-negative-sampling) |
 | [Build a Transformer Encoder Layer](https://www.deep-ml.com/problems/491) | hard | 2026-11-22 | [solution](problems/0491-build-a-transformer-encoder-layer) |
 | [Causal and Padding Masks with scaled_dot_product_attention](https://www.deep-ml.com/problems/1346) | hard | 2026-12-05 | [solution](problems/1346-causal-and-padding-masks-with-scaled-dot-product-attention) |

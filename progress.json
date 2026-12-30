@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:47:46.583Z",
+  "generated_at": "2026-12-30T04:04:51.493Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5563,6 +5563,19 @@
       "last_pushed_at": "2026-12-30T03:47:45.633Z",
       "language": "python",
       "lines": 48
+    },
+    "problem:473": {
+      "kind": "problem",
+      "id": "473",
+      "title": "Weighted Importance Sampling for Off-Policy Estimation",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/473",
+      "path": "problems/0473-weighted-importance-sampling-for-off-policy-estimation",
+      "first_solved_at": "2026-12-30T04:04:49.939Z",
+      "last_pushed_at": "2026-12-30T04:04:49.939Z",
+      "language": "python",
+      "lines": 36
     }
   }
 }
