@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**442** solved · 336 problems · 4 labs · 98 math · 4 intuition
+**443** solved · 337 problems · 4 labs · 98 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -291,6 +291,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Newton's Method for Optimization](https://www.deep-ml.com/problems/221) | medium | 2026-11-26 | [solution](problems/0221-newton-s-method-for-optimization) |
 | [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2026-11-27 | [solution](problems/0080-normal-distribution-pdf-calculator) |
 | [Numerically Stable Softmax](https://www.deep-ml.com/problems/1227) | medium | 2026-12-05 | [solution](problems/1227-numerically-stable-softmax) |
+| [Off-Policy Monte Carlo Prediction with Importance Sampling](https://www.deep-ml.com/problems/472) | medium | 2026-12-30 | [solution](problems/0472-off-policy-monte-carlo-prediction-with-importance-sampling) |
 | [Omitted-Variable Bias](https://www.deep-ml.com/problems/1358) | medium | 2026-12-01 | [solution](problems/1358-omitted-variable-bias) |
 | [Order-n Polynomial Basis for Value Prediction](https://www.deep-ml.com/problems/1690) | medium | 2026-11-16 | [solution](problems/1690-order-n-polynomial-basis-for-value-prediction) |
 | [Parallel K-Means with Map-Reduce Assignment](https://www.deep-ml.com/problems/1396) | medium | 2026-11-16 | [solution](problems/1396-parallel-k-means-with-map-reduce-assignment) |

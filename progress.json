@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:20:06.373Z",
+  "generated_at": "2026-12-30T03:37:26.521Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5550,6 +5550,19 @@
       "path": "math/0223-ordinary-vs-weighted-importance-sampling",
       "first_solved_at": "2026-12-29T06:20:04.594Z",
       "last_pushed_at": "2026-12-29T06:20:04.594Z"
+    },
+    "problem:472": {
+      "kind": "problem",
+      "id": "472",
+      "title": "Off-Policy Monte Carlo Prediction with Importance Sampling",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/472",
+      "path": "problems/0472-off-policy-monte-carlo-prediction-with-importance-sampling",
+      "first_solved_at": "2026-12-30T03:37:25.469Z",
+      "last_pushed_at": "2026-12-30T03:37:25.469Z",
+      "language": "python",
+      "lines": 47
     }
   }
 }
