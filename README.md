@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**445** solved · 339 problems · 4 labs · 98 math · 4 intuition
+**446** solved · 339 problems · 4 labs · 99 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -455,6 +455,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Word2Vec Negative Sampling Objective](https://www.deep-ml.com/math-problems/147) | medium | 2026-12-10 | [solution](math/0147-word2vec-negative-sampling-objective) |
 | [Bayesian Methods](https://www.deep-ml.com/math-problems/28) | hard | 2026-12-20 | [solution](math/0028-bayesian-methods) |
 | [DeepWalk Is Implicit Matrix Factorization](https://www.deep-ml.com/math-problems/539) | hard | 2026-12-10 | [solution](math/0539-deepwalk-is-implicit-matrix-factorization) |
+| [Discounting-Aware and Per-Decision Importance Sampling](https://www.deep-ml.com/math-problems/342) | hard | 2026-12-31 | [solution](math/0342-discounting-aware-and-per-decision-importance-sampling) |
 | [Eigendecomposition and SVD](https://www.deep-ml.com/math-problems/16) | hard | 2026-12-09 | [solution](math/0016-eigendecomposition-and-svd) |
 | [Interpolation and Double Descent](https://www.deep-ml.com/math-problems/118) | hard | 2026-12-01 | [solution](math/0118-interpolation-and-double-descent) |
 | [KL Divergence](https://www.deep-ml.com/math-problems/25) | hard | 2026-12-13 | [solution](math/0025-kl-divergence) |

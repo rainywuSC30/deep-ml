@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:15:46.416Z",
+  "generated_at": "2026-12-31T03:46:18.448Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5589,6 +5589,17 @@
       "last_pushed_at": "2026-12-31T03:15:45.271Z",
       "language": "python",
       "lines": 29
+    },
+    "math:342": {
+      "kind": "math",
+      "id": "342",
+      "title": "Discounting-Aware and Per-Decision Importance Sampling",
+      "difficulty": "hard",
+      "category": "Reinforcement Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/342",
+      "path": "math/0342-discounting-aware-and-per-decision-importance-sampling",
+      "first_solved_at": "2026-12-31T03:46:14.966Z",
+      "last_pushed_at": "2026-12-31T03:46:14.966Z"
     }
   }
 }
