@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**446** solved · 339 problems · 4 labs · 99 math · 4 intuition
+**447** solved · 340 problems · 4 labs · 99 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -327,6 +327,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Chebyshev Spectral Graph Filters](https://www.deep-ml.com/problems/1484) | hard | 2026-12-12 | [solution](problems/1484-chebyshev-spectral-graph-filters) |
 | [Coefficient Standard Errors, t-Statistics and p-Values](https://www.deep-ml.com/problems/1360) | hard | 2026-12-01 | [solution](problems/1360-coefficient-standard-errors-t-statistics-and-p-values) |
 | [Decision Tree Learning](https://www.deep-ml.com/problems/20) | hard | 2026-11-20 | [solution](problems/0020-decision-tree-learning) |
+| [Discounting-Aware Importance Sampling](https://www.deep-ml.com/problems/1687) | hard | 2026-12-31 | [solution](problems/1687-discounting-aware-importance-sampling) |
 | [First-Visit Monte Carlo Control with Exploring Starts](https://www.deep-ml.com/problems/470) | hard | 2026-12-28 | [solution](problems/0470-first-visit-monte-carlo-control-with-exploring-starts) |
 | [Gambler's Problem: Value Iteration](https://www.deep-ml.com/problems/164) | hard | 2026-12-25 | [solution](problems/0164-gambler-s-problem-value-iteration) |
 | [Implement a Simple RNN with Backpropagation Through Time (BPTT)](https://www.deep-ml.com/problems/62) | hard | 2026-12-16 | [solution](problems/0062-implement-a-simple-rnn-with-backpropagation-through-time-bptt) |
