@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T04:04:51.493Z",
+  "generated_at": "2026-12-31T03:15:46.416Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -5576,6 +5576,19 @@
       "last_pushed_at": "2026-12-30T04:04:49.939Z",
       "language": "python",
       "lines": 36
+    },
+    "problem:474": {
+      "kind": "problem",
+      "id": "474",
+      "title": "Off-Policy Monte Carlo Control with Weighted Importance Sampling",
+      "difficulty": "hard",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/474",
+      "path": "problems/0474-off-policy-monte-carlo-control-with-weighted-importance-sampling",
+      "first_solved_at": "2026-12-31T03:15:45.271Z",
+      "last_pushed_at": "2026-12-31T03:15:45.271Z",
+      "language": "python",
+      "lines": 29
     }
   }
 }

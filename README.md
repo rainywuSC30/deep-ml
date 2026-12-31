@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**444** solved · 338 problems · 4 labs · 98 math · 4 intuition
+**445** solved · 339 problems · 4 labs · 98 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -339,6 +339,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Laplacian Positional Encodings](https://www.deep-ml.com/problems/1485) | hard | 2026-12-10 | [solution](problems/1485-laplacian-positional-encodings) |
 | [Leverage, Studentized Residuals and Cook's Distance](https://www.deep-ml.com/problems/1363) | hard | 2026-12-01 | [solution](problems/1363-leverage-studentized-residuals-and-cook-s-distance) |
 | [LSTM Backpropagation Through Time by Hand](https://www.deep-ml.com/problems/1429) | hard | 2026-12-18 | [solution](problems/1429-lstm-backpropagation-through-time-by-hand) |
+| [Off-Policy Monte Carlo Control with Weighted Importance Sampling](https://www.deep-ml.com/problems/474) | hard | 2026-12-31 | [solution](problems/0474-off-policy-monte-carlo-control-with-weighted-importance-sampling) |
 | [Pegasos Kernel SVM Implementation](https://www.deep-ml.com/problems/21) | hard | 2026-11-20 | [solution](problems/0021-pegasos-kernel-svm-implementation) |
 | [Poincare Embeddings: Distance, Riemannian Gradient and Projection](https://www.deep-ml.com/problems/1903) | hard | 2026-12-11 | [solution](problems/1903-poincare-embeddings-distance-riemannian-gradient-and-projection) |
 | [Poisson Regression by Iteratively Reweighted Least Squares](https://www.deep-ml.com/problems/1365) | hard | 2026-12-02 | [solution](problems/1365-poisson-regression-by-iteratively-reweighted-least-squares) |
